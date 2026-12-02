@@ -1,4 +1,249 @@
 proxies:
+  - name: "🇺🇸US-38.11.7.80-1560"
+    type: vmess
+    server: vsg1.0bad.com
+    port: 443
+    uuid: 927094d3-d678-4763-8591-e240d0bcae87
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: vsg1.0bad.com
+    ws-opts:
+      path: /chat
+      headers:
+        Host: vsg1.0bad.com
+  - name: "🏁RELAY-0.0.0.0-1561"
+    type: vmess
+    server: f1f3227.u1.glados-config.net
+    port: 3331
+    uuid: 57e0cb4d-eae5-48ec-8091-149dc2b309e0
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: f1f3227.u1.glados-config.net
+    ws-opts:
+      path: /s/f1f3227.fm.apple.com:111548
+      headers:
+        Host: f1f3227.u1.glados-config.net
+  - name: "🇭🇰HK-8.210.131.2-1562"
+    type: vmess
+    server: 8.210.131.2
+    port: 31357
+    uuid: 618c0914-e31e-4b82-8289-2e7a47e48dfd
+    alterId: 0
+    cipher: auto
+    network: http
+  - name: "🇭🇰HK-47.242.69.124-1563"
+    type: vmess
+    server: 47.242.69.124
+    port: 54620
+    uuid: 7c3008e5-9665-4319-a2b9-ac7370665f1a
+    alterId: 0
+    cipher: auto
+    network: http
+  - name: "🇦🇺AU-162.4.84.241-1564"
+    type: vmess
+    server: de-2.sharecentre.online
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: de-2.sharecentre.online
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: de-2.sharecentre.online
+  - name: "🇨🇿CZ-46.8.8.220-1565"
+    type: vmess
+    server: sg1-v.sshmax.xyz
+    port: 443
+    uuid: b655be0e-4b1a-4e3e-b63f-22a928a6e808
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: sg1-v.sshmax.xyz
+    ws-opts:
+      path: /vmess
+      headers:
+        Host: sg1-v.sshmax.xyz
+  - name: "🇦🇺AU-162.4.84.247-1566"
+    type: vmess
+    server: steam.dnspro.icu
+    port: 5001
+    uuid: d4c93465-70f0-30d5-ab5f-a8881f3f49e7
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: steam.dnspro.icu
+    ws-opts:
+      path: /iso
+      headers:
+        Host: steam.dnspro.icu
+  - name: "🇭🇰HK-47.243.230.222-1567"
+    type: vmess
+    server: 47.243.230.222
+    port: 35668
+    uuid: ab4df3ef-e77f-4f2a-bfb8-63604412f73b
+    alterId: 0
+    cipher: auto
+    network: http
+  - name: "🇦🇺AU-162.4.84.241-1568"
+    type: vmess
+    server: sg-gcore.sharecentre.online
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: sg-gcore.sharecentre.online
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: sg-gcore.sharecentre.online
+  - name: "🇦🇺AU-162.4.84.247-1569"
+    type: vmess
+    server: st-1.dnspro.icu
+    port: 9111
+    uuid: 13ef5f2c-d002-36a2-9e96-a13d5e3ae03b
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: st-1.dnspro.icu
+    ws-opts:
+      path: /iso
+      headers:
+        Host: st-1.dnspro.icu
+  - name: "🇦🇺AU-162.4.84.247-1570"
+    type: vmess
+    server: st-2.dnspro.icu
+    port: 5100
+    uuid: 13ef5f2c-d002-36a2-9e96-a13d5e3ae03b
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: st-2.dnspro.icu
+    ws-opts:
+      path: /iso
+      headers:
+        Host: st-2.dnspro.icu
+  - name: "🇭🇰HK-47.243.187.171-1571"
+    type: vmess
+    server: 47.243.187.171
+    port: 60808
+    uuid: 99c3c1c3-c27c-49a0-9c2c-7c77c3d92bf6
+    alterId: 0
+    cipher: auto
+    network: http
+  - name: "🇦🇺AU-162.4.84.247-1572"
+    type: vmess
+    server: sh-cn-1.dnspro.icu
+    port: 20025
+    uuid: 13ef5f2c-d002-36a2-9e96-a13d5e3ae03b
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: sh-cn-1.dnspro.icu
+    ws-opts:
+      path: /iso
+      headers:
+        Host: sh-cn-1.dnspro.icu
+  - name: "🇭🇰HK-47.243.185.128-1573"
+    type: vmess
+    server: 47.243.185.128
+    port: 47365
+    uuid: fb695171-6b24-4255-9893-8921f53a0548
+    alterId: 0
+    cipher: auto
+    network: http
+  - name: "🇺🇸US-49.51.180.214-1574"
+    type: vmess
+    server: 0121136175176168.xhtk.cc
+    port: 443
+    uuid: 286ff9bd-26b8-39c2-d85e-ba20dc1a7e75
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: 0121136175176168.xhtk.cc
+    ws-opts:
+      path: /fkcgvws
+      headers:
+        Host: 0121136175176168.xhtk.cc
+  - name: "🇺🇸US-38.11.7.80-1575"
+    type: vmess
+    server: vjp3.0bad.com
+    port: 443
+    uuid: 927094d3-d678-4763-8591-e240d0bcae87
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: vjp3.0bad.com
+    ws-opts:
+      path: /chat
+      headers:
+        Host: vjp3.0bad.com
+  - name: "🇦🇺AU-162.4.84.241-1576"
+    type: vmess
+    server: us-dp2.sharecentre.online
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: us-dp2.sharecentre.online
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: us-dp2.sharecentre.online
+  - name: "🇦🇺AU-162.4.84.241-1577"
+    type: vmess
+    server: opc-jp.sharecentre.online
+    port: 443
+    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: opc-jp.sharecentre.online
+    ws-opts:
+      path: /shirker
+      headers:
+        Host: opc-jp.sharecentre.online
+  - name: "🏁RELAY-104.21.90.210-1578"
+    type: vmess
+    server: icook.hk
+    port: 80
+    uuid: 3eb05cb6-d2e1-4a31-9f82-514cfa98fe15
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: icook.hk
+    ws-opts:
+      path: /ray?ed=2048
+      headers:
+        Host: icook.hk
+  - name: "🇺🇸US-38.11.7.80-1579"
+    type: vmess
+    server: vjp2.0bad.com
+    port: 443
+    uuid: 927094d3-d678-4763-8591-e240d0bcae87
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: vjp2.0bad.com
+    ws-opts:
+      path: /chat
+      headers:
+        Host: vjp2.0bad.com
   - name: "🇭🇰HK-8.210.15.231-1580"
     type: vmess
     server: 8.210.15.231
@@ -878,271 +1123,3 @@ proxies:
       path: /
       headers:
         Host: tw-1.qwqjsq.top
-  - name: "🇹🇼TW-61.216.85.68-1660"
-    type: vmess
-    server: 61.216.85.68
-    port: 443
-    uuid: 5ba738e7-0abf-4935-b67e-d404a083d6a6
-    alterId: 64
-    cipher: auto
-    network: ws
-    servername: www.88612860.xyz
-    ws-opts:
-      path: /path/243535322906
-      headers:
-        Host: www.88612860.xyz
-  - name: "🏁RELAY-104.21.16.156-1661"
-    type: vmess
-    server: tw.xlkjjs.top
-    port: 443
-    uuid: 0a6b7226-2f9c-393c-bc94-5a34859250c0
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: tw.xlkjjs.top
-    ws-opts:
-      path: /
-      headers:
-        Host: tw.xlkjjs.top
-  - name: "🇹🇼TW-165.154.246.107-1662"
-    type: vmess
-    server: 165.154.246.107
-    port: 80
-    uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: tms.dingtalk.com
-    ws-opts:
-      path: /
-      headers:
-        Host: tms.dingtalk.com
-  - name: "🇹🇼TW-104.29.64.30-1663"
-    type: vmess
-    server: 104.29.64.30
-    port: 443
-    uuid: a2c5ba68-e86a-4959-b7f3-8f8801d6370e
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: de1.kuainiao.buzz
-    ws-opts:
-      path: /kuainiao/de1
-      headers:
-        Host: de1.kuainiao.buzz
-  - name: "🇹🇼TW-104.29.64.36-1664"
-    type: vmess
-    server: 104.29.64.36
-    port: 443
-    uuid: a2c5ba68-e86a-4959-b7f3-8f8801d6370e
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: de1.kuainiao.buzz
-    ws-opts:
-      path: /kuainiao/de1
-      headers:
-        Host: de1.kuainiao.buzz
-  - name: "🇺🇸US-38.173.110.65-1665"
-    type: vmess
-    server: tw02.nttkk.com
-    port: 443
-    uuid: 3a9c0d0c-e0fd-3145-a414-ec265e7010b7
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: tw02.nttkk.com
-    ws-opts:
-      path: /
-      headers:
-        Host: tw02.nttkk.com
-  - name: "🏁RELAY-104.21.5.27-1666"
-    type: vmess
-    server: tw01.henet.top
-    port: 20000
-    uuid: f522480e-f7e9-4db9-bc4f-d0bd59ebd000
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: cctv.com
-    ws-opts:
-      path: /live
-      headers:
-        Host: cctv.com
-  - name: "🇹🇼TW-36.224.168.226-1667"
-    type: vmess
-    server: tw4.594888.xyz
-    port: 11463
-    uuid: dd7639cf-66dd-3038-ab0e-cefe7e9ef9fb
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: tw4.594888.xyz
-    ws-opts:
-      path: /v2ray
-      headers:
-        Host: tw4.594888.xyz
-  - name: "🇹🇼TW-104.29.64.25-1668"
-    type: vmess
-    server: 104.29.64.25
-    port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🇹🇼TW-104.29.64.5-1669"
-    type: vmess
-    server: 104.29.64.5
-    port: 443
-    uuid: a1b16d10-4f43-4dd9-8c4f-52065b2b0910
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: us3.guolicheng.cyou
-    ws-opts:
-      path: /suti/us3?ed=2048
-      headers:
-        Host: us3.guolicheng.cyou
-  - name: "🇩🇪DE-64.190.63.111-1670"
-    type: vmess
-    server: gg1.tanglu.xyz
-    port: 80
-    uuid: 0db0a479-8993-4e5b-a002-629e9e0b40e5
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: o07.tgfaka.com
-    ws-opts:
-      path: /api/v3/download.getFile
-      headers:
-        Host: o07.tgfaka.com
-  - name: "🇮🇳IN-129.227.201.234-1671"
-    type: vmess
-    server: 129.227.201.234
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: aicoo6du.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: aicoo6du.com
-  - name: "🇺🇸US-173.82.226.27-1672"
-    type: vmess
-    server: 173.82.226.27
-    port: 23662
-    uuid: efa2ab76-539d-4b6a-9572-24ba709fb81b
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 173.82.226.27
-    ws-opts:
-      path: /
-      headers:
-        Host: 173.82.226.27
-  - name: "🇺🇸US-13.248.169.48-1673"
-    type: vmess
-    server: 422wkl.fans8.xyz
-    port: 443
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 422wkl.fans8.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: 422wkl.fans8.xyz
-  - name: "🇻🇳VN-103.176.111.247-1674"
-    type: vmess
-    server: 103.176.111.247
-    port: 80
-    uuid: e982184f-c6e0-4ba4-91cc-71eb6c702588
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: nkpvpn.akamaized.net
-    ws-opts:
-      path: /
-      headers:
-        Host: nkpvpn.akamaized.net
-  - name: "🇺🇸US-45.35.84.162-1675"
-    type: vmess
-    server: 45.35.84.162
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: usa-dallas.lvuft.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: usa-dallas.lvuft.com
-  - name: "🇺🇸US-208.98.48.2-1676"
-    type: vmess
-    server: 208.98.48.2
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: iesei1ei.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: iesei1ei.com
-  - name: "🇬🇧GB-146.70.46.68-1677"
-    type: vmess
-    server: 146.70.46.68
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: uk-manchester.eiw2eemo.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: uk-manchester.eiw2eemo.com
-  - name: "🇸🇬SG-103.253.26.134-1678"
-    type: vmess
-    server: 103.253.26.134
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: eeh7iewe.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: eeh7iewe.com
-  - name: "🇺🇸US-192.186.129.66-1679"
-    type: vmess
-    server: 192.186.129.66
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: usa-buffalo.lvuft.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: usa-buffalo.lvuft.com

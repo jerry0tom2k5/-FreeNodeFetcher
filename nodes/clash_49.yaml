@@ -1,226 +1,171 @@
 proxies:
-  - name: "未知 SS-11 | free-nodes"
-    type: ss
-    server: 202.50.253.90
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "未知 SS-12 | free-nodes"
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "未知 VLESS-13 | free-nodes"
-    type: vless
-    server: 83.141.70.167
+  - name: "🏁RELAY-104.16.183.101-8687"
+    type: trojan
+    server: 104.16.183.101
     port: 443
-    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+    password: a0514d9b-d109-47fd-b173-1e7f83268f21
     udp: true
-  - name: "未知 VLESS-14 | free-nodes"
-    type: vless
-    server: 194.58.60.228
-    port: 443
-    uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
-    udp: true
-  - name: "未知_VMESS-15_|_free-nodes"
+    sni: tws23.kallepache.store
+  - name: "🏁RELAY-104.16.180.79-8688"
     type: vmess
-    server: 194.58.44.106
+    server: 104.16.180.79
     port: 443
-    uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+    uuid: 43AE625A-F929-4B61-97AD-7CA94C1BCAC0
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: cg1c13.waimaojd.com
     ws-opts:
-      path: /api/v1/graphql
+      path: /speedtest
       headers:
-        Host: cg1c13.waimaojd.com
-  - name: "JP_VMESS-16_|_free-nodes"
+        Host: 
+  - name: "🏁RELAY-104.16.176.44-8689"
     type: vmess
-    server: liqzf4z-g05.jp05-h6-vm0.entry.fr0528.art
-    port: 46486
-    uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-    alterId: 1
-    cipher: auto
-    network: tcp
-  - name: "US_VMESS-17_|_free-nodes"
-    type: vmess
-    server: 166.1.18.220
+    server: 104.16.176.44
     port: 443
-    uuid: 598395e6-f4e3-46fa-ba85-0a8e48c9d677
+    uuid: 2cd39102-0799-4c61-abb6-2e7a258f0397
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: cg1c16.waimaojd.com
     ws-opts:
-      path: /api/v1/graphql
+      path: /vmess
       headers:
-        Host: cg1c16.waimaojd.com
-  - name: "HK_VMESS-18_|_free-nodes"
+        Host: 
+  - name: "🏁RELAY-104.16.108.100-8690"
     type: vmess
-    server: m.cnmjin.net
-    port: 16622
-    uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+    server: 104.16.108.100
+    port: 8880
+    uuid: 4b5e4565-322f-4223-a891-78a84f189726
     alterId: 0
     cipher: auto
     network: ws
-    servername: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
     ws-opts:
-      path: /
+      path: /RpT6kZjkw45EenmTcDYWs
       headers:
-        Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-  - name: "HK VLESS-19 | free-nodes"
-    type: vless
-    server: free.fugui.lol
-    port: 47396
-    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+        Host: 
+  - name: "🇻🇳VN-103.82.25.106-8691"
+    type: vmess
+    server: 103.82.25.106
+    port: 80
+    uuid: ec7c94b5-6ca6-4289-b44b-c6583f2c5f6c
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /fuzzyng?ed=2048
+      headers:
+        Host: 
+  - name: "🇯🇵JP-103.75.118.27-8692"
+    type: ss
+    server: 103.75.118.27
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇭🇰HK-103.234.53.23-8693"
+    type: trojan
+    server: 103.234.53.23
+    port: 50014
+    password: 73658d71-be45-4495-bc3e-e69d36ce73b5
     udp: true
-  - name: "未知 VLESS-20 | free-nodes"
-    type: vless
-    server: 31.58.212.76
-    port: 8443
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    udp: true
-  - name: "未知 VLESS-21 | free-nodes"
-    type: vless
-    server: 83.141.70.167
-    port: 443
-    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-    udp: true
-  - name: "未知 VLESS-22 | free-nodes"
+    sni: telewebion.com
+  - name: "🇸🇬SG-103.172.116.79-8721"
+    type: ss
+    server: 103.172.116.79
+    port: 9044
+    cipher: aes-256-cfb
+    password: KBGjZYcy4SyRShmA
+  - name: "🇻🇳VN-103.163.218.2-8722"
+    type: ss
+    server: 103.163.218.2
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇵🇰PK-103.125.147.48-8723"
+    type: ss
+    server: 103.125.147.48
+    port: 51348
+    cipher: chacha20-ietf-poly1305
+    password: qe6peFG54F9n4u3x3
+  - name: "未知 VLESS-01 | free-nodes"
     type: vless
     server: 217.60.57.76
     port: 8443
     uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
     udp: true
-  - name: "HK VLESS-23 | free-nodes"
-    type: vless
-    server: free.fugui.lol
-    port: 47396
-    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-    udp: true
-  - name: "US VLESS-24 | free-nodes"
-    type: vless
-    server: minimize-evenness.cdn-content.com
-    port: 443
-    uuid: a7e36fd2-f69b-476f-b24e-6e9dd8dd1da4
-    udp: true
-    tls: true
-    servername: minimize-evenness.cdn-content.com
-  - name: "未知 VLESS-25 | free-nodes"
-    type: vless
-    server: 196.240.125.14
-    port: 8443
-    uuid: d681bcb3-19d0-42f1-abd2-e5fbbffe5839
-    udp: true
-    tls: true
-    servername: api-v1-6b0d4a53.vmagnum.win
-  - name: "US VLESS-26 | free-nodes"
-    type: vless
-    server: bounded-crammed.video-streams.org
-    port: 443
-    uuid: d8bd58b6-1e00-458a-bcc9-bf598ccc00f0
-    udp: true
-    tls: true
-    servername: bounded-crammed.video-streams.org
-  - name: "DE VLESS-27 | free-nodes"
-    type: vless
-    server: 109.176.229.61
-    port: 4216
-    uuid: 81fca083-427c-4832-b8c8-b6186ce544ee
-    udp: true
-  - name: "HK VLESS-28 | free-nodes"
-    type: vless
-    server: 162.159.141.236
-    port: 8443
-    uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
-    udp: true
-    tls: true
-    servername: hktk.210z.dev
-  - name: "未知 VLESS-29 | free-nodes"
-    type: vless
-    server: 107.189.16.132
-    port: 443
-    uuid: 86baf393-1d50-44f2-ad6e-0bf0089fd334
-    udp: true
-    tls: true
-    servername: ee10.vpspanel.shop
-  - name: "DE SS-30 | free-nodes"
+  - name: "DE SS-02 | free-nodes"
     type: ss
     server: 202.50.253.45
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-31 | free-nodes"
+  - name: "DE SS-03 | free-nodes"
     type: ss
     server: 202.50.253.36
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-32 | free-nodes"
+  - name: "DE SS-04 | free-nodes"
     type: ss
     server: 202.50.253.90
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-33 | free-nodes"
+  - name: "DE SS-05 | free-nodes"
     type: ss
     server: 202.50.253.27
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-34 | free-nodes"
+  - name: "DE SS-06 | free-nodes"
     type: ss
     server: 202.50.253.63
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-35 | free-nodes"
+  - name: "DE SS-07 | free-nodes"
     type: ss
     server: 202.50.253.54
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-36 | free-nodes"
+  - name: "DE SS-08 | free-nodes"
     type: ss
     server: 202.50.253.72
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-37 | free-nodes"
+  - name: "DE SS-09 | free-nodes"
     type: ss
     server: 202.50.253.99
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-38 | free-nodes"
+  - name: "DE SS-10 | free-nodes"
     type: ss
     server: 202.50.253.81
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "DE SS-39 | free-nodes"
+  - name: "DE SS-11 | free-nodes"
     type: ss
     server: 202.50.253.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "US VLESS-40 | free-nodes"
+  - name: "US VLESS-12 | free-nodes"
     type: vless
     server: 104.160.44.254
     port: 443
     uuid: 0a3432cd-74b8-413a-896d-f51492b030bc
     udp: true
-  - name: "US VLESS-41 | free-nodes"
+  - name: "US VLESS-13 | free-nodes"
     type: vless
     server: 107.172.214.195
     port: 443
     uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
     udp: true
-  - name: "HK VLESS-42 | free-nodes"
+  - name: "HK VLESS-14 | free-nodes"
     type: vless
     server: 152.175.6.229
     port: 31884
@@ -228,13 +173,13 @@ proxies:
     udp: true
     tls: true
     servername: hk010.zestapp778.com
-  - name: "US VLESS-43 | free-nodes"
+  - name: "US VLESS-15 | free-nodes"
     type: vless
     server: swedenafteraventura.space
     port: 443
     uuid: 50a87e21-f0e2-4b53-a787-91adfe748f63
     udp: true
-  - name: "SG VLESS-44 | free-nodes"
+  - name: "SG VLESS-16 | free-nodes"
     type: vless
     server: 43.163.112.174
     port: 443
