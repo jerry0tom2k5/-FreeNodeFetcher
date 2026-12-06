@@ -1,10 +1,116 @@
 proxies:
-  - name: "意大利|@ripaojiedian"
+  - name: "立陶宛+V2CROSS.COM"
+    type: vless
+    server: 89.40.0.183
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+  - name: "美国+纽约(Prudential)"
+    type: hysteria2
+    server: 48.102.142.245
+    port: 443
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    udp: true
+  - name: "德国+阿里云"
+    type: ss
+    server: 47.254.149.216
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  - name: "北美地区+V2CROSS.COM"
+    type: hysteria2
+    server: 23.141.172.229
+    port: 50541
+    password: ePPsH1bMFD
+    udp: true
+  - name: "立陶宛+V2CROSS.COM"
+    type: vless
+    server: 89.40.0.183
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+  - name: "美国+V2CROSS.COM"
+    type: vless
+    server: 153.56.231.249
+    port: 443
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    udp: true
+  - name: "英国+V2CROSS.COM"
+    type: vless
+    server: xray-c02-3pkt1e.cranl.net
+    port: 443
+    uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
+    udp: true
+    tls: true
+    servername: xray-c02-3pkt1e.cranl.net
+  - name: "新西兰+V2CROSS.COM"
     type: ss
     server: 202.50.253.63
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "塞舌尔+V2CROSS.COM"
+    type: vless
+    server: nl.alpheratzz.org
+    port: 8443
+    uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+    udp: true
+    tls: true
+    servername: api-v1-6b10251e.vmagnum.win
+  - name: "新西兰+V2CROSS.COM"
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "美国+Xerox"
+    type: vless
+    server: 13.141.36.121
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+  - name: "德国+阿里云"
+    type: ss
+    server: 47.254.143.169
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  - name: "塞舌尔+V2CROSS.COM"
+    type: vless
+    server: nl.alpheratzz.org
+    port: 8443
+    uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+    udp: true
+    tls: true
+    servername: api-v1-6b10251e.vmagnum.win
+  - name: "西班牙+V2CROSS.COM"
+    type: vless
+    server: 196.196.149.18
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    udp: true
+  - name: "英国+V2CROSS.COM"
+    type: vless
+    server: xray-bzvhnc.cranl.net
+    port: 443
+    uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+    udp: true
+    tls: true
+    servername: xray-bzvhnc.cranl.net
+  - name: "美国+CloudFlare节点"
+    type: vless
+    server: 104.18.45.251
+    port: 2083
+    uuid: be0e2778-cf90-4b0f-8c62-455e7a4498e4
+    udp: true
+    tls: true
+    servername: duyl-vp.176192.xyz
+  - name: "爱沙尼亚+V2CROSS.COM"
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
   - name: "日本3|@ripaojiedian"
     type: vless
     server: 139.162.91.182
@@ -17,23 +123,17 @@ proxies:
     port: 443
     uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
     udp: true
-  - name: "意大利2|@ripaojiedian"
-    type: ss
-    server: 202.50.253.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "日本2|@ripaojiedian"
-    type: vless
-    server: 139.162.91.247
-    port: 443
-    uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-    udp: true
   - name: "日本4|@ripaojiedian"
     type: vless
     server: 172.105.197.24
     port: 443
     uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+    udp: true
+  - name: "日本2|@ripaojiedian"
+    type: vless
+    server: 139.162.91.247
+    port: 443
+    uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
     udp: true
   - name: "美国3|@ripaojiedian"
     type: vless
@@ -43,559 +143,469 @@ proxies:
     udp: true
   - name: "香港|@ripaojiedian"
     type: vless
-    server: 106.52.219.230
-    port: 20000
-    uuid: d1c0feb6-2823-40cd-a86c-e3ed55e73ff2
-    udp: true
-  - name: "香港1|@ripaojiedian"
-    type: vless
-    server: 103.234.53.85
+    server: 103.103.245.195
     port: 443
-    uuid: 6495846c-991c-4e99-a555-da4f06599c4b
+    uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
+    udp: true
+  - name: "台湾1|@ripaojiedian"
+    type: vless
+    server: sky2.tw.fastline0927.com
+    port: 443
+    uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
     udp: true
   - name: "台湾5|@ripaojiedian"
     type: vless
-    server: sky1.tw.fastline0927.com
+    server: xw1.tw.fastline0927.com
     port: 443
-    uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+    uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
     udp: true
-  - name: "美国2|@ripaojiedian"
+  - name: "台湾6|@ripaojiedian"
     type: vless
-    server: 143.203.81.123
+    server: se1.tw.fastline0927.com
     port: 443
-    uuid: 777a3ec8-ace1-4bc2-a904-f1151718a2f9
+    uuid: 9a5548a6-411f-40b0-884f-546e30771741
+    udp: true
+  - name: "台湾8|@ripaojiedian"
+    type: vless
+    server: xw600.tw.fastinterbf.com
+    port: 443
+    uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
+    udp: true
+  - name: "马来西亚|@ripaojiedian"
+    type: vless
+    server: 156.59.62.115
+    port: 443
+    uuid: 5deae1c9-3e07-49ad-b71c-41bcd526796d
     udp: true
   - name: "韩国|@ripaojiedian"
     type: vless
-    server: kd1.kr.fastline0927.com
+    server: se1.kr.fastline0927.com
     port: 443
-    uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+    uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
     udp: true
-  - name: "日本|@ripaojiedian"
-    type: vless
-    server: se1.jp.fastline0927.com
-    port: 443
-    uuid: 7858b795-6585-4b85-974b-2130209d16a8
-    udp: true
-  - name: "新加坡|@ripaojiedian"
-    type: vless
-    server: 156.59.254.122
-    port: 443
-    uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
-    udp: true
-  - name: "新西兰+V2CROSS.COM"
+  - name: "🇺🇸US-193.151.163.18-0164"
     type: ss
-    server: 202.50.253.72
+    server: 193.151.163.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "美国+Xerox"
-    type: vless
-    server: 13.141.36.121
-    port: 443
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    udp: true
-  - name: "北美地区+V2CROSS.COM"
-    type: hysteria2
-    server: 23.141.172.229
-    port: 50541
-    password: ePPsH1bMFD
-    udp: true
-  - name: "新西兰+V2CROSS.COM"
+  - name: "🇺🇸US-185.230.230.18-0162"
     type: ss
-    server: ywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond1amjayljuwlji1my4znjoxotk5oq==
-    port: None
+    server: 185.230.230.18
+    port: 19999
     cipher: aes-256-gcm
-    password: 
-  - name: "俄罗斯+V2CROSS.COM"
-    type: vless
-    server: 185.134.203.106
-    port: 443
-    uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-    udp: true
-  - name: "俄罗斯+V2CROSS.COM"
-    type: vless
-    server: 185.134.203.106
-    port: 443
-    uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-    udp: true
-  - name: "美国+纽约(Prudential)"
-    type: vless
-    server: 48.102.48.94
-    port: 443
-    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-    udp: true
-  - name: "瑞典+V2CROSS.COM"
-    type: vless
-    server: 94.185.83.38
-    port: 443
-    uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-    udp: true
-  - name: "塞舌尔+V2CROSS.COM"
-    type: vless
-    server: nl.alpheratzz.org
-    port: 8443
-    uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-    udp: true
-    tls: true
-    servername: api-v1-6b10251e.vmagnum.win
-  - name: "塞舌尔+V2CROSS.COM"
-    type: vless
-    server: 196.242.3.9
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-  - name: "菲律宾+V2CROSS.COM"
-    type: vless
-    server: 154.211.8.227
-    port: 2087
-    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-    udp: true
-    tls: true
-    servername: proxy-34l.pages.dev
-  - name: "🇩🇪 机场推荐:dafei.de 德国 14"
-    type: vless
-    server: free.fugui.lol
-    port: 19482
-    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-    udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 15"
-    type: vless
-    server: 212.16.92.54
-    port: 443
-    uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
-    udp: true
-    tls: true
-    servername: mother-earth.fyi
-  - name: "🇩🇪 机场推荐:dafei.de 德国 17"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-193.151.160.9-0166"
     type: ss
-    server: 47.254.171.1
-    port: 443
+    server: 193.151.160.9
+    port: 19999
     cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 20"
-    type: vless
-    server: 196.196.149.18
-    port: 443
-    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-    udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 22"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-193.151.160.18-0167"
     type: ss
-    server: 47.254.149.216
-    port: 443
+    server: 193.151.160.18
+    port: 19999
     cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 27"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-84.20.27.183-0165"
     type: ss
-    server: 47.254.143.169
-    port: 443
+    server: 84.20.27.183
+    port: 19999
     cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 28"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-185.176.206.9-0174"
     type: ss
-    server: 47.254.149.88
-    port: 443
+    server: 185.176.206.9
+    port: 19999
     cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 30"
-    type: vless
-    server: 71b840t.de7.h1clayd.click
-    port: 443
-    uuid: 26843758-24de-4f76-b5d0-624038e353c4
-    udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 31"
-    type: vless
-    server: 46.247.109.135
-    port: 443
-    uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-    udp: true
-  - name: "🇺🇸_机场推荐:dafei.de_美国_03"
-    type: vmess
-    server: 172.67.190.164
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: guanwang.awsno.com
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: "🇺🇸_机场推荐:dafei.de_美国_12"
-    type: vmess
-    server: 172.64.145.93
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: guanwang.awsno.com
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: "🇺🇸_机场推荐:dafei.de_美国_14"
-    type: vmess
-    server: 188.114.99.137
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: guanwang.awsno.com
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: "🇺🇸_机场推荐:dafei.de_美国_17"
-    type: vmess
-    server: 104.18.42.163
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: guanwang.awsno.com
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - name: "🇺🇸 机场推荐:dafei.de 美国 39"
-    type: vless
-    server: 153.56.230.6
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-  - name: "🇺🇸_机场推荐:dafei.de_美国_60"
-    type: vmess
-    server: 172.245.106.236
-    port: 52080
-    uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-    alterId: 0
-    cipher: auto
-    network: tcp
-    servername: down-cdn.dingtalk.com
-  - name: "🇺🇸 机场推荐:dafei.de 美国 62"
-    type: vless
-    server: 83.141.73.90
-    port: 443
-    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-    udp: true
-  - name: "🇺🇸_机场推荐:dafei.de_美国_93"
-    type: vmess
-    server: 107.175.76.215
-    port: 1288
-    uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
-    alterId: 0
-    cipher: auto
-    network: tcp
-    servername: down-cdn.dingtalk.com
-  - name: "🇺🇸_机场推荐:dafei.de_美国_95"
-    type: vmess
-    server: 172.245.106.236
-    port: 23567
-    uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-    alterId: 0
-    cipher: auto
-    network: tcp
-    servername: down-cdn.dingtalk.com
-  - name: "🇺🇸 机场推荐:dafei.de 美国 114"
-    type: vless
-    server: bbbbbb.1111-08.ccwu.cc
-    port: 443
-    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-    udp: true
-    tls: true
-    servername: bbbbbb.1111-08.ccwu.cc
-  - name: "🇺🇸 机场推荐:dafei.de 美国 115"
-    type: vless
-    server: ddd.as2-0.kdns.fr
-    port: 443
-    uuid: da988d4c-540f-4719-896e-a878812bad69
-    udp: true
-    tls: true
-    servername: ddd.as2-0.kdns.fr
-  - name: "🇺🇸 机场推荐:dafei.de 美国 116"
-    type: vless
-    server: qqqqq.99944444.xyz
-    port: 443
-    uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-    udp: true
-    tls: true
-    servername: qqqqq.99944444.xyz
-  - name: "🇺🇸 机场推荐:dafei.de 美国 117"
-    type: vless
-    server: ssss.22299999.xyz
-    port: 443
-    uuid: da988d4c-540f-4719-896e-a878812bad69
-    udp: true
-    tls: true
-    servername: ssss.22299999.xyz
-  - name: "🇺🇸 机场推荐:dafei.de 美国 118"
-    type: vless
-    server: ooo.000-3.kdns.fr
-    port: 443
-    uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-    udp: true
-    tls: true
-    servername: ooo.000-3.kdns.fr
-  - name: "🇺🇸 机场推荐:dafei.de 美国 124"
-    type: vless
-    server: 13.141.36.94
-    port: 443
-    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-    udp: true
-  - name: "🇺🇸 机场推荐:dafei.de 美国 125"
-    type: vless
-    server: 196.196.149.34
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-  - name: "🇺🇸 机场推荐:dafei.de 美国 129"
-    type: vless
-    server: cccc.88-02.kdns.fr
-    port: 443
-    uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-    udp: true
-    tls: true
-    servername: cccc.88-02.kdns.fr
-  - name: "🇺🇸 机场推荐:dafei.de 美国 130"
-    type: vless
-    server: qqqq.99944444.xyz
-    port: 443
-    uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-    udp: true
-    tls: true
-    servername: qqqq.99944444.xyz
-  - name: "🇺🇸 机场推荐:dafei.de 美国 131"
-    type: vless
-    server: c.88-02.kdns.fr
-    port: 443
-    uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-    udp: true
-    tls: true
-    servername: c.88-02.kdns.fr
-  - name: "🇺🇸 机场推荐:dafei.de 美国 132"
-    type: vless
-    server: rrrr.260920-006.ccwu.cc
-    port: 443
-    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-    udp: true
-    tls: true
-    servername: rrrr.260920-006.ccwu.cc
-  - name: "🇺🇸 机场推荐:dafei.de 美国 134"
-    type: vless
-    server: 179.254.92.134
-    port: 443
-    uuid: 7ad63b26-bf70-4872-8fab-ebaf73a1e19d
-    udp: true
-  - name: "🇺🇸 机场推荐:dafei.de 美国 138"
-    type: vless
-    server: 192.255.149.219
-    port: 443
-    uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 18"
-    type: vless
-    server: 196.196.148.85
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 19"
-    type: vless
-    server: 196.242.10.38
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 20"
-    type: vless
-    server: 153.56.231.163
-    port: 443
-    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 28"
-    type: vless
-    server: 185.134.203.106
-    port: 443
-    uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 30"
-    type: vless
-    server: 13.141.36.136
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 31"
-    type: vless
-    server: assets.mediahubcorp.uk
-    port: 443
-    uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
-    udp: true
-    tls: true
-    servername: assets.mediahubcorp.uk
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 32"
-    type: vless
-    server: 196.196.148.225
-    port: 443
-    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 33"
-    type: vless
-    server: 9.247.54.204
-    port: 443
-    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 34"
-    type: vless
-    server: nl.alpheratzz.org
-    port: 8443
-    uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-    udp: true
-    tls: true
-    servername: api-v1-6b10251e.vmagnum.win
-  - name: "🇯🇵 机场推荐:dafei.de 日本 06"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇦🇪AE-151.241.19.36-0173"
     type: ss
-    server: a.xstupid.com
-    port: 443
-    cipher: aes-128-gcm
-    password: nz5ZH0UdJ3ETvoF48hSwtxbp
-  - name: "🇫🇷 机场推荐:dafei.de 法国 14"
-    type: vless
-    server: edge.bookmai.com
-    port: 443
-    uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-    udp: true
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 01"
+    server: 151.241.19.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇳🇱NL-193.29.139.168-0185"
+    type: ss
+    server: 193.29.139.168
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: QCXDxuDlTTMD7jtgHUjIoj
+  - name: "🇬🇧GB-82.38.31.205-0183"
+    type: ss
+    server: 82.38.31.205
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇳🇱NL-193.29.139.198-0192"
+    type: ss
+    server: 193.29.139.198
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.216-0203"
+    type: ss
+    server: 82.38.31.216
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇳🇱NL-193.29.139.147-0228"
+    type: ss
+    server: 193.29.139.147
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.202-0214"
+    type: ss
+    server: 82.38.31.202
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.186-0188"
+    type: ss
+    server: 82.38.31.186
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.203-0187"
+    type: ss
+    server: 82.38.31.203
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.187-0204"
+    type: ss
+    server: 82.38.31.187
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇳🇱NL-193.29.139.223-0216"
+    type: ss
+    server: 193.29.139.223
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.179-0215"
+    type: ss
+    server: 82.38.31.179
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.194-0191"
+    type: ss
+    server: 82.38.31.194
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.193-0231"
+    type: ss
+    server: 82.38.31.193
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.191-0233"
+    type: ss
+    server: 82.38.31.191
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.212-0179"
+    type: ss
+    server: 82.38.31.212
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.207-0223"
+    type: ss
+    server: 82.38.31.207
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.192-0226"
+    type: ss
+    server: 82.38.31.192
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.206-0213"
+    type: ss
+    server: 82.38.31.206
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇮🇹IT-202.50.253.54-0200"
     type: ss
     server: 202.50.253.54
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 02"
+  - name: "🇮🇹IT-202.50.253.99-0211"
     type: ss
     server: 202.50.253.99
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 03"
-    type: ss
-    server: 202.50.253.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 04"
-    type: ss
-    server: 202.50.253.90
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 06"
-    type: ss
-    server: 202.50.253.72
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 07"
-    type: ss
-    server: 202.50.253.63
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 08"
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 09"
+  - name: "🇮🇹IT-202.50.253.27-0208"
     type: ss
     server: 202.50.253.27
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 10"
+  - name: "🇮🇹IT-202.50.253.36-0212"
     type: ss
-    server: 202.50.253.81
+    server: 202.50.253.36
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 11"
-    type: vless
-    server: 217.60.57.76
-    port: 8443
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    udp: true
-  - name: "🇮🇹 机场推荐:dafei.de 意大利 13"
+  - name: "🇬🇧GB-82.110.60.9-0218"
+    type: ss
+    server: 82.110.60.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-82.38.31.213-0186"
+    type: ss
+    server: 82.38.31.213
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.180-0181"
+    type: ss
+    server: 82.38.31.180
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.217-0190"
+    type: ss
+    server: 82.38.31.217
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇬🇧GB-82.38.31.218-0277"
+    type: ss
+    server: 82.38.31.218
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇮🇹IT-202.50.253.90-0220"
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-82.38.31.181-0222"
+    type: ss
+    server: 82.38.31.181
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇺🇸US-137.184.89.151-0262"
+    type: ss
+    server: 137.184.89.151
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-82.38.31.210-0206"
+    type: ss
+    server: 82.38.31.210
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇺🇸US-38.22.17.129-0169"
+    type: ss
+    server: 38.22.17.129
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇦UA-185.164.175.81-0184"
+    type: ss
+    server: 185.164.175.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-82.38.31.190-0217"
+    type: ss
+    server: 82.38.31.190
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇺🇸US-38.121.43.225-0168"
+    type: ss
+    server: 38.121.43.225
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-82.38.31.189-0221"
+    type: ss
+    server: 82.38.31.189
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇮🇹IT-202.50.253.72-0209"
+    type: ss
+    server: 202.50.253.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-38.121.43.18-0189"
+    type: ss
+    server: 38.121.43.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-82.38.31.214-0219"
+    type: ss
+    server: 82.38.31.214
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇺🇸US-216.106.178.169-0178"
+    type: ss
+    server: 216.106.178.169
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇬🇧GB-82.38.31.184-0205"
+    type: ss
+    server: 82.38.31.184
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+  - name: "🇮🇹IT-202.50.253.18-0198"
     type: ss
     server: 202.50.253.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇭🇰 机场推荐:dafei.de 香港 05"
-    type: vless
-    server: free.fugui.lol
-    port: 47396
-    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-    udp: true
-  - name: "🇸🇬 机场推荐:dafei.de 新加坡 03"
-    type: vless
-    server: free.fugui.lol
-    port: 51283
-    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-    udp: true
-  - name: "🇸🇬 机场推荐:dafei.de 新加坡 08"
-    type: trojan
-    server: 173.234.15.84
-    port: 48994
-    password: Z5lvhmLqSc
-    udp: true
-    sni: m.microsoft.com
-  - name: "🇰🇷 机场推荐:dafei.de 韩国 05"
-    type: vless
-    server: 43.200.6.228
+  - name: "🇳🇱NL-109.201.152.181-0194"
+    type: ss
+    server: 109.201.152.181
     port: 443
-    uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-    udp: true
-  - name: "🇪🇪 机场推荐:dafei.de 爱沙尼亚 01"
-    type: vless
-    server: 31.58.212.76
-    port: 8443
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    udp: true
-  - name: "🇪🇸 机场推荐:dafei.de 西班牙 03"
-    type: vless
-    server: 196.242.3.9
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-  - name: "🇩🇰 机场推荐:dafei.de 丹麦 02"
-    type: vless
-    server: 109.176.202.177
-    port: 8080
-    uuid: 5f06d628-56ac-49d0-ad60-99f185796a19
-    udp: true
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 01"
-    type: vless
-    server: 107.150.93.52
-    port: 443
-    uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-    udp: true
-    tls: true
-    servername: 30b206c7.ferrin.uk
+    cipher: aes-128-cfb
+    password: shadowsocks
+  - name: "🇺🇸US-149.40.57.138-0182"
+    type: ss
+    server: 149.40.57.138
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   - name: "🇺🇸US-45.86.51.18-0163"
     type: ss
     server: 45.86.51.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸US-84.20.27.183-0168"
+  - name: "🇺🇸US-149.40.57.134-0193"
     type: ss
-    server: 84.20.27.183
+    server: 149.40.57.134
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-38.128.66.32-0201"
+    type: ss
+    server: 38.128.66.32
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-169.197.142.68-0170"
+    type: ss
+    server: 169.197.142.68
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-38.22.17.219-0224"
+    type: ss
+    server: 38.22.17.219
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-173.244.56.9-0177"
+    type: ss
+    server: 173.244.56.9
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: "🇺🇸US-95.215.201.18-0210"
+    type: ss
+    server: 95.215.201.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-38.91.107.188-0207"
+    type: ss
+    server: 38.91.107.188
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-172.111.36.123-0172"
+    type: ss
+    server: 172.111.36.123
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇸🇬SG-149.88.107.74-0197"
+    type: ss
+    server: 149.88.107.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-167.88.63.99-0176"
+    type: ss
+    server: 167.88.63.99
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇨🇭CH-186.190.215.251-0227"
+    type: ss
+    server: 186.190.215.251
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-38.121.43.231-0175"
+    type: ss
+    server: 38.121.43.231
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-38.91.100.39-0230"
+    type: ss
+    server: 38.91.100.39
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-162.251.62.31-0229"
+    type: ss
+    server: 162.251.62.31
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-23.150.152.38-0225"
+    type: ss
+    server: 23.150.152.38
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸US-173.244.56.6-0171"
+    type: ss
+    server: 173.244.56.6
+    port: 443
+    cipher: aes-128-gcm
+    password: shadowsocks
+  - name: "🇫🇷FR-172.99.189.142-0236"
+    type: ss
+    server: 172.99.189.142
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇫🇷FR-167.17.64.22-0235"
+    type: ss
+    server: 167.17.64.22
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇸🇬SG-149.88.107.47-0239"
+    type: ss
+    server: 149.88.107.47
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
