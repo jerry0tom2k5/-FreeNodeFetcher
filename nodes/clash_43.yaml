@@ -1,45 +1,315 @@
 proxies:
-  - name: "🇩🇪DE-3.123.128.240-7908"
+  - name: "🇳🇱NL-40.114.213.220-7900"
+    type: ss
+    server: 40.114.213.220
+    port: 64504
+    cipher: chacha20-ietf-poly1305
+    password: f7Pj0c73PqQf97lmWYmBbX
+  - name: "🇳🇱NL-40.114.210.138-7902"
+    type: ss
+    server: 40.114.210.138
+    port: 40943
+    cipher: chacha20-ietf-poly1305
+    password: pWqTTV6lrnPApdEAF8Qsm8
+  - name: "🇺🇸US-38.91.107.245-7904"
+    type: ss
+    server: 38.91.107.245
+    port: 1230
+    cipher: chacha20-ietf-poly1305
+    password: H5S0hvcxRi#YLmgU
+  - name: "🇩🇴DO-38.63.0.85-7906"
+    type: vmess
+    server: 38.63.0.85
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/1689935243027
+      headers:
+        Host: 
+  - name: "🇩🇴DO-38.63.0.68-7907"
+    type: vmess
+    server: 38.63.0.68
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/1683715826870
+      headers:
+        Host: 
+  - name: "🇺🇸US-38.59.243.133-7908"
+    type: vmess
+    server: 38.59.243.133
+    port: 80
+    uuid: 58c76d75-563c-4694-84c4-a798d55e90ed
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇺🇸US-38.150.13.140-7910"
+    type: trojan
+    server: 38.150.13.140
+    port: 57063
+    password: Hu4CFM0wJ3
+    udp: true
+    sni: 38.150.13.140
+  - name: "🇬🇧GB-37.235.55.21-7912"
+    type: ss
+    server: 37.235.55.21
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇸🇪SE-37.19.222.214-7913"
+    type: ss
+    server: 37.19.222.214
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇸🇪SE-37.19.222.213-7914"
+    type: ss
+    server: 37.19.222.213
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇸🇪SE-37.19.222.212-7915"
+    type: ss
+    server: 37.19.222.212
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇸🇪SE-37.19.222.211-7916"
+    type: ss
+    server: 37.19.222.211
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇨🇦CA-35.182.28.167-7918"
+    type: trojan
+    server: 35.182.28.167
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.36.215-7920"
+    type: trojan
+    server: 35.180.36.215
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.36.215-7922"
+    type: trojan
+    server: 35.180.36.215
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.202.29-7923"
+    type: trojan
+    server: 35.180.202.29
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.202.29-7925"
+    type: trojan
+    server: 35.180.202.29
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-35.156.35.238-7928"
+    type: trojan
+    server: 35.156.35.238
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-35.156.35.238-7930"
+    type: trojan
+    server: 35.156.35.238
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-34.253.231.7-7931"
+    type: trojan
+    server: 34.253.231.7
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-34.253.231.7-7933"
+    type: trojan
+    server: 34.253.231.7
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-34.223.228.213-7935"
+    type: ss
+    server: 34.223.228.213
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇺🇸US-34.219.52.119-7936"
+    type: trojan
+    server: 34.219.52.119
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-34.219.52.119-7938"
+    type: trojan
+    server: 34.219.52.119
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-34.219.40.74-7940"
+    type: ss
+    server: 34.219.40.74
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇺🇸US-34.217.75.169-7941"
+    type: ss
+    server: 34.217.75.169
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇷🇺RU-31.172.67.43-7942"
+    type: ss
+    server: 31.172.67.43
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇦🇱AL-31.171.153.181-7943"
+    type: ss
+    server: 31.171.153.181
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇨🇦CA-3.96.217.9-7944"
+    type: trojan
+    server: 3.96.217.9
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇬🇧GB-3.8.123.26-7945"
+    type: trojan
+    server: 3.8.123.26
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇬🇧GB-3.8.123.26-7947"
+    type: trojan
+    server: 3.8.123.26
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-3.252.69.131-7948"
+    type: trojan
+    server: 3.252.69.131
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-3.249.15.72-7950"
+    type: trojan
+    server: 3.249.15.72
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-3.249.15.72-7952"
+    type: trojan
+    server: 3.249.15.72
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-3.21.104.170-7953"
+    type: trojan
+    server: 3.21.104.170
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.123.22.69-7954"
+    type: trojan
+    server: 3.123.22.69
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.123.22.69-7956"
+    type: trojan
+    server: 3.123.22.69
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.123.128.240-7959"
     type: trojan
     server: 3.123.128.240
     port: 22222
     password: telegram-id-privatevpns
     udp: true
     sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.120.187.229-7909"
+  - name: "🇩🇪DE-3.123.128.240-7961"
+    type: trojan
+    server: 3.123.128.240
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.120.187.229-7962"
     type: trojan
     server: 3.120.187.229
     port: 22222
     password: telegram-id-privatevpns
     udp: true
     sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.120.187.229-7911"
+  - name: "🇩🇪DE-3.120.187.229-7964"
     type: trojan
     server: 3.120.187.229
     port: 22222
     password: telegram-id-privatevpns
     udp: true
     sni: trj.rollingnext.co.uk
-  - name: "🇺🇸US-23.94.122.66-7913"
+  - name: "🇺🇸US-23.94.122.66-7966"
     type: trojan
     server: 23.94.122.66
     port: 38505
     password: dTjHHw2kDE
     udp: true
     sni: telewebion.com
-  - name: "🇸🇨SC-23.92.127.134-7914"
+  - name: "🇸🇨SC-23.92.127.134-7967"
     type: ss
     server: 23.92.127.134
     port: 989
     cipher: aes-256-cfb
     password: f8f7aCzcPKbsF8p3
-  - name: "🇸🇨SC-23.92.127.133-7915"
+  - name: "🇸🇨SC-23.92.127.133-7968"
     type: ss
     server: 23.92.127.133
     port: 989
     cipher: aes-256-cfb
     password: f8f7aCzcPKbsF8p3
-  - name: "🇦🇺AU-23.26.239.163-7916"
+  - name: "🇦🇺AU-23.26.239.163-7969"
     type: vmess
     server: 23.26.239.163
     port: 18420
@@ -51,7 +321,7 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇦🇺AU-23.26.239.163-7918"
+  - name: "🇦🇺AU-23.26.239.163-7971"
     type: vmess
     server: 23.26.239.163
     port: 18420
@@ -63,7 +333,7 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🏁RELAY-23.227.60.184-7919"
+  - name: "🏁RELAY-23.227.60.184-7972"
     type: vmess
     server: 23.227.60.184
     port: 2096
@@ -72,7 +342,7 @@ proxies:
     cipher: auto
     network: grpc
     tls: true
-  - name: "🇺🇸US-23.225.33.173-7920"
+  - name: "🇺🇸US-23.225.33.173-7973"
     type: vmess
     server: 23.225.33.173
     port: 443
@@ -85,7 +355,7 @@ proxies:
       path: /path/1685877796747
       headers:
         Host: 
-  - name: "🇺🇸US-23.224.255.248-7921"
+  - name: "🇺🇸US-23.224.255.248-7974"
     type: vmess
     server: 23.224.255.248
     port: 443
@@ -98,7 +368,7 @@ proxies:
       path: /path/1688289359107
       headers:
         Host: 
-  - name: "🇺🇸US-23.224.110.184-7922"
+  - name: "🇺🇸US-23.224.110.184-7975"
     type: vmess
     server: 23.224.110.184
     port: 443
@@ -111,7 +381,7 @@ proxies:
       path: /path/080712342310
       headers:
         Host: 
-  - name: "🇺🇸US-23.224.110.184-7924"
+  - name: "🇺🇸US-23.224.110.184-7977"
     type: vmess
     server: 23.224.110.184
     port: 443
@@ -124,7 +394,7 @@ proxies:
       path: /path/080712342310
       headers:
         Host: 
-  - name: "🇺🇸US-23.224.110.183-7925"
+  - name: "🇺🇸US-23.224.110.183-7978"
     type: vmess
     server: 23.224.110.183
     port: 443
@@ -137,7 +407,7 @@ proxies:
       path: /path/080712342310
       headers:
         Host: 
-  - name: "🇺🇸US-23.224.110.183-7927"
+  - name: "🇺🇸US-23.224.110.183-7980"
     type: vmess
     server: 23.224.110.183
     port: 443
@@ -150,7 +420,7 @@ proxies:
       path: /path/080712342310
       headers:
         Host: 
-  - name: "🇺🇸US-23.224.110.182-7928"
+  - name: "🇺🇸US-23.224.110.182-7981"
     type: vmess
     server: 23.224.110.182
     port: 443
@@ -163,7 +433,7 @@ proxies:
       path: /path/080712342310
       headers:
         Host: 
-  - name: "🇺🇸US-23.108.100.103-7930"
+  - name: "🇺🇸US-23.108.100.103-7983"
     type: vmess
     server: 23.108.100.103
     port: 443
@@ -176,7 +446,7 @@ proxies:
       path: /footers
       headers:
         Host: 
-  - name: "🇺🇸US-23.108.100.101-7931"
+  - name: "🇺🇸US-23.108.100.101-7984"
     type: vmess
     server: 23.108.100.101
     port: 443
@@ -189,7 +459,7 @@ proxies:
       path: /footers
       headers:
         Host: 
-  - name: "🇺🇸US-23.108.100.101-7933"
+  - name: "🇺🇸US-23.108.100.101-7986"
     type: vmess
     server: 23.108.100.101
     port: 443
@@ -202,7 +472,7 @@ proxies:
       path: /footers
       headers:
         Host: 
-  - name: "🇭🇰HK-218.255.149.45-7935"
+  - name: "🇭🇰HK-218.255.149.45-7988"
     type: vmess
     server: 218.255.149.45
     port: 80
@@ -214,241 +484,217 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇵🇱PL-217.30.10.70-7937"
+  - name: "🇵🇱PL-217.30.10.70-7990"
     type: ss
     server: 217.30.10.70
     port: 9044
     cipher: aes-256-cfb
     password: KBGjZYcy4SyRShmA
-  - name: "🇵🇱PL-217.30.10.68-7938"
+  - name: "🇵🇱PL-217.30.10.68-7991"
     type: ss
     server: 217.30.10.68
     port: 9057
     cipher: aes-256-cfb
     password: wjTugX3ZtHMB9c3Z
-  - name: "🇵🇱PL-217.30.10.68-7939"
+  - name: "🇵🇱PL-217.30.10.68-7992"
     type: ss
     server: 217.30.10.68
     port: 9038
     cipher: aes-256-cfb
     password: gYCYXfkUQEs2TaJQ
-  - name: "🇵🇱PL-217.30.10.68-7940"
+  - name: "🇵🇱PL-217.30.10.68-7993"
     type: ss
     server: 217.30.10.68
     port: 9000
     cipher: aes-256-cfb
     password: a3GFYt36Sm82Vys9
-  - name: "🇵🇱PL-217.30.10.68-7941"
+  - name: "🇵🇱PL-217.30.10.68-7994"
     type: ss
     server: 217.30.10.68
     port: 9010
     cipher: aes-256-cfb
     password: f63gg8EruDnUrmz4
-  - name: "🇵🇱PL-217.30.10.68-7942"
+  - name: "🇵🇱PL-217.30.10.68-7995"
     type: ss
     server: 217.30.10.68
     port: 9019
     cipher: aes-256-cfb
     password: GA9KzeEgvfxNrgmM
-  - name: "🇵🇱PL-217.30.10.68-7943"
+  - name: "🇵🇱PL-217.30.10.68-7996"
     type: ss
     server: 217.30.10.68
     port: 9007
     cipher: aes-256-cfb
     password: kSPmvwdFzGMMW5pY
-  - name: "🇵🇱PL-217.30.10.68-7944"
+  - name: "🇵🇱PL-217.30.10.68-7997"
     type: ss
     server: 217.30.10.68
     port: 9045
     cipher: aes-256-cfb
     password: Lp27rqyJq72bZsqX
-  - name: "🇵🇱PL-217.30.10.68-7945"
+  - name: "🇵🇱PL-217.30.10.68-7998"
     type: ss
     server: 217.30.10.68
     port: 9011
     cipher: aes-256-cfb
     password: M3t2ZEQcMGRWBjRa
-  - name: "🇵🇱PL-217.30.10.68-7946"
+  - name: "🇵🇱PL-217.30.10.68-7999"
     type: ss
     server: 217.30.10.68
     port: 9079
     cipher: aes-256-cfb
     password: TPqX8edgbAURcAMb
-  - name: "🇵🇱PL-217.30.10.68-7947"
+  - name: "🇵🇱PL-217.30.10.68-8000"
     type: ss
     server: 217.30.10.68
     port: 9027
     cipher: aes-256-cfb
     password: EXN3S3eQpjE7EJu8
-  - name: "🇹🇼TW-104.29.64.24-5193"
-    type: vmess
-    server: 104.29.64.24
-    port: 80
-    uuid: 3f421e27-5bf8-40c9-86cb-7b8c41dddea2
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /lXvA0Vse/
-      headers:
-        Host: 
-  - name: "🇵🇱PL-217.30.10.68-7949"
+  - name: "🇵🇱PL-217.30.10.68-8002"
     type: ss
     server: 217.30.10.68
     port: 9073
     cipher: aes-256-cfb
     password: daFYagqDdBdA6VTX
-  - name: "🇵🇱PL-217.30.10.68-7950"
+  - name: "🇵🇱PL-217.30.10.68-8003"
     type: ss
     server: 217.30.10.68
     port: 9033
     cipher: aes-256-cfb
     password: UTJA57ypk2XKQpnm
-  - name: "🇵🇱PL-217.30.10.68-7951"
+  - name: "🇵🇱PL-217.30.10.68-8004"
     type: ss
     server: 217.30.10.68
     port: 9031
     cipher: aes-256-cfb
     password: BwcAUZk8hUFAkDGN
-  - name: "🇵🇱PL-217.30.10.68-7952"
+  - name: "🇵🇱PL-217.30.10.68-8005"
     type: ss
     server: 217.30.10.68
     port: 9014
     cipher: aes-256-cfb
     password: KnJGad3FqTvjqbaX
-  - name: "🇵🇱PL-217.30.10.68-7953"
+  - name: "🇵🇱PL-217.30.10.68-8006"
     type: ss
     server: 217.30.10.68
     port: 9026
     cipher: aes-256-cfb
     password: QWDDvVE9npNurQfA
-  - name: "🇵🇱PL-217.30.10.68-7954"
+  - name: "🇵🇱PL-217.30.10.68-8007"
     type: ss
     server: 217.30.10.68
     port: 9093
     cipher: aes-256-cfb
     password: wfLC2y7rzZyCmuyt
-  - name: "🇵🇱PL-217.30.10.68-7955"
+  - name: "🇵🇱PL-217.30.10.68-8008"
     type: ss
     server: 217.30.10.68
     port: 9018
     cipher: aes-256-cfb
     password: fG2artUmHfNT2cX7
-  - name: "🇵🇱PL-217.30.10.68-7956"
+  - name: "🇵🇱PL-217.30.10.68-8009"
     type: ss
     server: 217.30.10.68
     port: 9070
     cipher: aes-256-cfb
     password: bf7v334KKDV3YDhH
-  - name: "🇵🇱PL-217.30.10.68-7957"
+  - name: "🇵🇱PL-217.30.10.68-8010"
     type: ss
     server: 217.30.10.68
     port: 9001
     cipher: aes-256-cfb
     password: UkXRsXvR6buDMG2Y
-  - name: "🇵🇱PL-217.30.10.68-7958"
+  - name: "🇵🇱PL-217.30.10.68-8011"
     type: ss
     server: 217.30.10.68
     port: 9097
     cipher: aes-256-cfb
     password: Sn5B7jTqr76aCJT8
-  - name: "🇵🇱PL-217.30.10.68-7959"
+  - name: "🇵🇱PL-217.30.10.68-8012"
     type: ss
     server: 217.30.10.68
     port: 9053
     cipher: aes-256-cfb
     password: SBM7R883jBmnqe6C
-  - name: "🇵🇱PL-217.30.10.68-7960"
+  - name: "🇵🇱PL-217.30.10.68-8013"
     type: ss
     server: 217.30.10.68
     port: 9006
     cipher: aes-256-cfb
     password: FAdUvMJUq5vDgKEq
-  - name: "🇸🇬SG-217.197.161.138-7961"
+  - name: "🇸🇬SG-217.197.161.138-8014"
     type: ss
     server: 217.197.161.138
     port: 805
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-7962"
+  - name: "🇸🇬SG-217.197.161.138-8015"
     type: ss
     server: 217.197.161.138
     port: 811
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-7963"
+  - name: "🇸🇬SG-217.197.161.138-8016"
     type: ss
     server: 217.197.161.138
     port: 807
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-7964"
+  - name: "🇸🇬SG-217.197.161.138-8017"
     type: ss
     server: 217.197.161.138
     port: 802
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-7965"
-    type: ss
-    server: 217.197.161.138
-    port: 800
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-7966"
+  - name: "🇸🇬SG-217.197.161.138-8019"
     type: ss
     server: 217.197.161.138
     port: 804
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7967"
-    type: ss
-    server: 217.197.161.136
-    port: 810
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7968"
+  - name: "🇸🇬SG-217.197.161.136-8021"
     type: ss
     server: 217.197.161.136
     port: 803
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7969"
+  - name: "🇸🇬SG-217.197.161.136-8022"
     type: ss
     server: 217.197.161.136
     port: 806
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7970"
+  - name: "🇸🇬SG-217.197.161.136-8023"
     type: ss
     server: 217.197.161.136
     port: 808
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7971"
+  - name: "🇸🇬SG-217.197.161.136-8024"
     type: ss
     server: 217.197.161.136
     port: 805
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7972"
+  - name: "🇸🇬SG-217.197.161.136-8025"
     type: ss
     server: 217.197.161.136
     port: 809
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7973"
+  - name: "🇸🇬SG-217.197.161.136-8026"
     type: ss
     server: 217.197.161.136
     port: 801
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-7974"
+  - name: "🇸🇬SG-217.197.161.136-8027"
     type: ss
     server: 217.197.161.136
     port: 807
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇫🇷FR-217.182.76.202-7975"
+  - name: "🇫🇷FR-217.182.76.202-8028"
     type: vmess
     server: 217.182.76.202
     port: 443
@@ -461,441 +707,39 @@ proxies:
       path: /
       headers:
         Host: 
-  - name: "🇪🇸ES-212.227.146.33-7976"
+  - name: "🇪🇸ES-212.227.146.33-8029"
     type: ss
     server: 212.227.146.33
     port: 443
     cipher: chacha20-ietf-poly1305
     password: GvsjQ0OZ5nGQXDGfzfWZf5
-  - name: "🇦🇹AT-212.113.106.243-7977"
+  - name: "🇦🇹AT-212.113.106.243-8030"
     type: ss
     server: 212.113.106.243
     port: 13022
     cipher: chacha20-ietf-poly1305
     password: w5drAL7PfCIwQ2ycUuoDsV2Ls
-  - name: "🇦🇹AT-212.113.106.243-7978"
+  - name: "🇦🇹AT-212.113.106.243-8031"
     type: ss
     server: 212.113.106.243
     port: 12949
     cipher: chacha20-ietf-poly1305
     password: P2zxXPewlV3BlfqqYiSthvtLc
-  - name: "🇬🇧GB-212.102.53.196-7982"
+  - name: "🇬🇧GB-212.102.53.196-8035"
     type: ss
     server: 212.102.53.196
     port: 443
     cipher: aes-128-gcm
     password: shadowsocks
-  - name: "🇨🇿CZ-212.102.38.88-7983"
+  - name: "🇨🇿CZ-212.102.38.88-8036"
     type: ss
     server: 212.102.38.88
     port: 443
     cipher: aes-256-cfb
     password: asdKkaskJKfnsa
-  - name: "🇨🇿CZ-212.102.38.41-7984"
+  - name: "🇨🇿CZ-212.102.38.41-8037"
     type: ss
     server: 212.102.38.41
     port: 443
     cipher: aes-256-cfb
     password: asdKkaskJKfnsa
-  - name: "🇩🇪DE-209.250.236.93-7985"
-    type: trojan
-    server: 209.250.236.93
-    port: 443
-    password: Cl150MQWlG
-    udp: true
-    sni: irancell-ir-4.mmdruby13.store
-  - name: "🇺🇸US-206.168.190.219-7986"
-    type: trojan
-    server: 206.168.190.219
-    port: 8443
-    password: 1d4ddd40-3134-11ee-8623-1239d0255272
-    udp: true
-    sni: ba24.ir
-  - name: "🇺🇸US-206.168.190.218-7987"
-    type: vmess
-    server: 206.168.190.218
-    port: 2087
-    uuid: 68bd0ca0-3131-11ee-b032-205c6d5f5d78
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /V2RayyNGvpn
-      headers:
-        Host: 
-  - name: "🇺🇸US-206.168.190.218-7988"
-    type: vmess
-    server: 206.168.190.218
-    port: 2083
-    uuid: dadc15c0-3169-11ee-b437-205c6d5f5d78
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /V2RayyNGvpn
-      headers:
-        Host: 
-  - name: "🇺🇸US-205.134.180.151-7990"
-    type: ss
-    server: 205.134.180.151
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: 5cp9Z3iWnJZ2
-  - name: "🇺🇸US-205.134.180.147-7991"
-    type: ss
-    server: 205.134.180.147
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: 9Bvkw5aupNy8
-  - name: "🇺🇸US-205.134.180.145-7992"
-    type: ss
-    server: 205.134.180.145
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: hgLCgfLRgB6d
-  - name: "🇺🇸US-205.134.180.143-7993"
-    type: ss
-    server: 205.134.180.143
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: R9Xc4dHXGv3c
-  - name: "🇺🇸US-205.134.180.137-7994"
-    type: ss
-    server: 205.134.180.137
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: g13S7doXar0A
-  - name: "🏁RELAY-203.34.80.107-7995"
-    type: vmess
-    server: 203.34.80.107
-    port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.34.80.107-7996"
-    type: vmess
-    server: 203.34.80.107
-    port: 443
-    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss13889
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.28.8.207-7997"
-    type: vmess
-    server: 203.28.8.207
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.24.103.45-7998"
-    type: vmess
-    server: 203.24.103.45
-    port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.26-7999"
-    type: vmess
-    server: 203.23.106.26
-    port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.26-8001"
-    type: vmess
-    server: 203.23.106.26
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.26-8003"
-    type: vmess
-    server: 203.23.106.26
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.157-8006"
-    type: vmess
-    server: 203.23.106.157
-    port: 443
-    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss13889
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.157-8007"
-    type: vmess
-    server: 203.23.106.157
-    port: 443
-    uuid: c13277ce-cda6-4d01-cedc-1e3605a0eb72
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /12796
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.45-8008"
-    type: vmess
-    server: 203.23.104.45
-    port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.242-8009"
-    type: vmess
-    server: 203.23.104.242
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.242-8011"
-    type: vmess
-    server: 203.23.104.242
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.222-8013"
-    type: vmess
-    server: 203.23.104.222
-    port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.190-8014"
-    type: vmess
-    server: 203.23.104.190
-    port: 443
-    uuid: 1af4ba3d-e60f-4f83-b38b-23fc181f676d
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /11201
-      headers:
-        Host: 
-  - name: "🇳🇱NL-199.247.30.45-8015"
-    type: vmess
-    server: 199.247.30.45
-    port: 8080
-    uuid: ca80451e-768a-469f-9913-57a27268fd70
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇩🇪DE-199.247.23.31-8017"
-    type: vmess
-    server: 199.247.23.31
-    port: 443
-    uuid: c13277ce-cda6-4d01-cedc-1e3605a0eb72
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /12796?ed=2048
-      headers:
-        Host: 
-  - name: "🇺🇸US-199.188.111.51-8018"
-    type: vmess
-    server: 199.188.111.51
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/1686728830913
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.222.199-8019"
-    type: vmess
-    server: 198.41.222.199
-    port: 2095
-    uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /hgcefomn
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.221.143-8020"
-    type: vmess
-    server: 198.41.221.143
-    port: 2095
-    uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /hgcefomn
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.214.55-8021"
-    type: vmess
-    server: 198.41.214.55
-    port: 2095
-    uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /hgcefomn
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.212.7-8022"
-    type: vmess
-    server: 198.41.212.7
-    port: 2095
-    uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /hgcefomn
-      headers:
-        Host: 
-  - name: "🏁RELAY-198.41.193.110-8023"
-    type: vmess
-    server: 198.41.193.110
-    port: 2082
-    uuid: 0afb8b2c-149a-49a8-e90f-d77884ac922f
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /blue
-      headers:
-        Host: 
-  - name: "🇺🇸US-198.2.208.69-8024"
-    type: vmess
-    server: 198.2.208.69
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/1689326360096
-      headers:
-        Host: 
-  - name: "🇺🇸US-198.2.208.68-8026"
-    type: vmess
-    server: 198.2.208.68
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/1689068934789
-      headers:
-        Host: 
-  - name: "🇺🇸US-198.2.204.161-8028"
-    type: vmess
-    server: 198.2.204.161
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/1689935243027
-      headers:
-        Host: 
-  - name: "🇺🇸US-198.2.197.72-8029"
-    type: vmess
-    server: 198.2.197.72
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/1689767805929
-      headers:
-        Host: 
