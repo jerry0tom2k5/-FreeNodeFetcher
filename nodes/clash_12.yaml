@@ -1,18 +1,4 @@
 proxies:
-  - name: "🇸🇬SG-188.253.12.93-1072"
-    type: trojan
-    server: 188.253.12.93
-    port: 47909
-    password: 4f4d1167-ef14-4304-9bce-0740472503ef
-    udp: true
-    sni: is.01.naiun.bilibili.com
-  - name: "🇸🇬SG-188.253.12.96-1073"
-    type: trojan
-    server: 188.253.12.96
-    port: 47909
-    password: 4f4d1167-ef14-4304-9bce-0740472503ef
-    udp: true
-    sni: is.01.naiun.bilibili.com
   - name: "🇭🇰HK-216.23.108.78-1074"
     type: trojan
     server: d1.catcat321.com
@@ -205,20 +191,20 @@ proxies:
       path: /cctv13.m3u8
       headers:
         Host: jp02.a0a.xyz
-  - name: "🏁RELAY-172.66.0.1-1101"
+  - name: "🏁RELAY-188.114.99.11-0037"
     type: vmess
-    server: 172.66.0.1
+    server: 188.114.99.11
     port: 443
-    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: vmess.lbw666.dpdns.org
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ws
+      path: /A2DJOPFT
       headers:
-        Host: vmess.lbw666.dpdns.org
+        Host: lg10.cfcdn1.xyz
   - name: "🏁RELAY-141.101.114.31-0036"
     type: vmess
     server: 141.101.114.31
@@ -246,20 +232,6 @@ proxies:
       path: /ray
       headers:
         Host: 37.152.187.109
-  - name: "🇺🇸US-192.9.250.241-1104"
-    type: vmess
-    server: 192.9.250.241
-    port: 443
-    uuid: ee716238-0808-4db5-a6be-145dab475114
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: avgobeat.org
-    ws-opts:
-      path: /linkvws
-      headers:
-        Host: avgobeat.org
   - name: "🏁RELAY-190.93.244.2-0034"
     type: vmess
     server: 190.93.244.2
@@ -288,6 +260,19 @@ proxies:
       path: /VHONOFZ3
       headers:
         Host: lg1.cfcdn2.xyz
+  - name: "🇻🇳VN-103.167.196.48-0029"
+    type: vmess
+    server: 103.167.196.48
+    port: 80
+    uuid: 56716a96-a265-448c-8969-03e626889580
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: 103.167.196.48
+    ws-opts:
+      path: /
+      headers:
+        Host: 103.167.196.48
   - name: "🇭🇰HK-219.76.13.180-1108"
     type: vmess
     server: 219.76.13.180
@@ -596,19 +581,20 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: "🇻🇳VN-103.167.196.48-0029"
+  - name: "🇩🇪DE-216.106.187.137-1175"
     type: vmess
-    server: 103.167.196.48
-    port: 80
-    uuid: 56716a96-a265-448c-8969-03e626889580
+    server: avgobeat.org
+    port: 443
+    uuid: ee716238-0808-4db5-a6be-145dab475114
     alterId: 0
     cipher: auto
     network: ws
-    servername: 103.167.196.48
+    tls: true
+    servername: avgobeat.org
     ws-opts:
-      path: /
+      path: /linkvws
       headers:
-        Host: 103.167.196.48
+        Host: avgobeat.org
   - name: "🏁RELAY-104.18.0.1-1176"
     type: vmess
     server: 104.18.0.1
@@ -623,20 +609,20 @@ proxies:
       path: /lMnsZUN4/
       headers:
         Host: v2ray1.dozapp.xyz
-  - name: "🏁RELAY-203.30.190.192-0026"
+  - name: "🏁RELAY-172.67.167.78-1177"
     type: vmess
-    server: 203.30.190.192
-    port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    server: 172.67.167.78
+    port: 8443
+    uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg10.cfcdn1.xyz
+    servername: v2ray1.dozapp.xyz
     ws-opts:
-      path: /A2DJOPFT
+      path: /lMnsZUN4/
       headers:
-        Host: lg10.cfcdn1.xyz
+        Host: v2ray1.dozapp.xyz
   - name: "🏁RELAY-172.67.153.127-1178"
     type: vmess
     server: www.windowsmsidownloads.com
@@ -733,20 +719,20 @@ proxies:
       path: /ray
       headers:
         Host: lg30.cfcdn3.xyz
-  - name: "🏁RELAY-141.101.114.30-0025"
+  - name: "🏁RELAY-203.30.190.192-0026"
     type: vmess
-    server: 141.101.114.30
+    server: 203.30.190.192
     port: 443
-    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg1.trump2023.us
+    servername: lg10.cfcdn1.xyz
     ws-opts:
-      path: /ECTCJ0DF
+      path: /A2DJOPFT
       headers:
-        Host: lg1.trump2023.us
+        Host: lg10.cfcdn1.xyz
   - name: "🏁RELAY-102.177.189.101-1186"
     type: vmess
     server: 102.177.189.101
@@ -898,20 +884,20 @@ proxies:
       path: /linkvws
       headers:
         Host: aidrivercat.org
-  - name: "🇯🇵JP-47.74.21.73-0023"
+  - name: "🏁RELAY-172.67.172.155-1197"
     type: vmess
-    server: 47.74.21.73
+    server: cf.090227.xyz
     port: 443
-    uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: jp.sharecentre.online
+    servername: vmess.lbw666.dpdns.org
     ws-opts:
-      path: /shirker
+      path: /ws?ed=2048
       headers:
-        Host: jp.sharecentre.online
+        Host: vmess.lbw666.dpdns.org
   - name: "🇭🇰HK-162.141.137.142-1198"
     type: vmess
     server: hk.wawojk.dpdns.org
@@ -1172,3 +1158,31 @@ proxies:
       path: /
       headers:
         Host: buyvm.imkcp.eu.org
+  - name: "🇺🇸US-38.11.7.80-1218"
+    type: vmess
+    server: vau1.0bad.com
+    port: 443
+    uuid: 927094d3-d678-4763-8591-e240d0bcae87
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: vau1.0bad.com
+    ws-opts:
+      path: /
+      headers:
+        Host: vau1.0bad.com
+  - name: "🏁RELAY-162.159.140.220-1219"
+    type: vmess
+    server: speed.cloudflare.com
+    port: 443
+    uuid: 6b00bdb7-0811-421f-9bba-3301b3025d57
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: scenario-dot-hu-optimum.trycloudflare.com
+    ws-opts:
+      path: /
+      headers:
+        Host: scenario-dot-hu-optimum.trycloudflare.com

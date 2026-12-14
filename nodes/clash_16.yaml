@@ -1,32 +1,4 @@
 proxies:
-  - name: "🏁RELAY-23.227.38.22-1518"
-    type: vmess
-    server: 23.227.38.22
-    port: 443
-    uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: oplg1.cfcdn2.xyz
-    ws-opts:
-      path: /AUIKN8AU
-      headers:
-        Host: oplg1.cfcdn2.xyz
-  - name: "🇱🇹LT-2.57.91.92-1519"
-    type: vmess
-    server: v2ray.online
-    port: 443
-    uuid: 00BBF5B8-173E-6818-9927-5AD1AA073C7D
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: Kansas.v2ray.online
-    ws-opts:
-      path: /speedtest
-      headers:
-        Host: Kansas.v2ray.online
   - name: "🏁RELAY-23.227.38.20-1520"
     type: vmess
     server: 23.227.38.20
@@ -1345,6 +1317,27 @@ proxies:
     server: 47.243.187.171
     port: 60808
     uuid: 99c3c1c3-c27c-49a0-9c2c-7c77c3d92bf6
+    alterId: 0
+    cipher: auto
+    network: http
+  - name: "🇦🇺AU-162.4.84.247-1618"
+    type: vmess
+    server: sh-cn-1.dnspro.icu
+    port: 20025
+    uuid: 13ef5f2c-d002-36a2-9e96-a13d5e3ae03b
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: sh-cn-1.dnspro.icu
+    ws-opts:
+      path: /iso
+      headers:
+        Host: sh-cn-1.dnspro.icu
+  - name: "🇭🇰HK-47.243.185.128-1619"
+    type: vmess
+    server: 47.243.185.128
+    port: 47365
+    uuid: fb695171-6b24-4255-9893-8921f53a0548
     alterId: 0
     cipher: auto
     network: http

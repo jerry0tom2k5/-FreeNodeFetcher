@@ -1,16 +1,4 @@
 proxies:
-  - name: "🇨🇳CN-111.6.86.119-7433"
-    type: ss
-    server: 111.6.86.119
-    port: 1171
-    cipher: rc4-md5
-    password: Paofu
-  - name: "🇨🇳CN-120.195.181.82-7434"
-    type: ss
-    server: 120.195.181.82
-    port: 5988
-    cipher: rc4-md5
-    password: Paofu
   - name: "🇨🇳CN-120.195.181.155-7435"
     type: ss
     server: 120.195.181.155
@@ -929,5 +917,29 @@ proxies:
     network: ws
     ws-opts:
       path: /vmess
+      headers:
+        Host: 
+  - name: "🇲🇩MD-94.131.10.5-7751"
+    type: vmess
+    server: 94.131.10.5
+    port: 443
+    uuid: 88d476c1-48f7-4d3d-a0e6-acccbff02db6
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇲🇩MD-94.131.10.5-7753"
+    type: vmess
+    server: 94.131.10.5
+    port: 443
+    uuid: 88d476c1-48f7-4d3d-a0e6-acccbff02db6
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
       headers:
         Host: 

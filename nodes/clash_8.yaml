@@ -1,30 +1,4 @@
 proxies:
-  - name: "🇩🇪DE-89.163.157.147-0605"
-    type: vmess
-    server: 89.163.157.147
-    port: 443
-    uuid: b8aedf50-c4f5-4255-b73d-3779db661d70
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-23.227.38.33-0606"
-    type: vmess
-    server: shopify.com
-    port: 80
-    uuid: 4397d066-f753-4300-e7ed-44797ddfcd24
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: linode.cloudflare.quest
-    ws-opts:
-      path: /aries
-      headers:
-        Host: linode.cloudflare.quest
   - name: "🏁RELAY-172.64.155.200-0608"
     type: vmess
     server: 172.64.155.200
@@ -211,20 +185,20 @@ proxies:
       path: /
       headers:
         Host: www.bing.com
-  - name: "🏁RELAY-188.114.99.11-0037"
+  - name: "🏁RELAY-141.193.213.20-0632"
     type: vmess
-    server: 188.114.99.11
-    port: 443
-    uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+    server: news.zoom.us
+    port: 8443
+    uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: lg10.cfcdn1.xyz
+    servername: matrix.phonicsindia.mobi
     ws-opts:
-      path: /A2DJOPFT
+      path: /
       headers:
-        Host: lg10.cfcdn1.xyz
+        Host: matrix.phonicsindia.mobi
   - name: "🏁RELAY-104.27.0.1-0634"
     type: vmess
     server: 104.27.0.1
@@ -1305,6 +1279,32 @@ proxies:
   - name: "🏁RELAY-172.64.167.35-0759"
     type: vmess
     server: 172.64.167.35
+    port: 2095
+    uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip21.6016725.xyz
+    ws-opts:
+      path: /github.com/Alvin9999
+      headers:
+        Host: ip21.6016725.xyz
+  - name: "🏁RELAY-172.64.166.8-0760"
+    type: vmess
+    server: 172.64.166.8
+    port: 2082
+    uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip26.6929198.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip26.6929198.xyz
+  - name: "🏁RELAY-104.19.21.63-0761"
+    type: vmess
+    server: 104.19.21.63
     port: 2095
     uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
     alterId: 0

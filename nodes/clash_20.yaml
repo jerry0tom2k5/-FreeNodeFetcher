@@ -1,16 +1,4 @@
 proxies:
-  - name: "🇨🇳CN-120.226.39.25-2302"
-    type: trojan
-    server: 120.226.39.25
-    port: 19215
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
-  - name: "🇨🇳CN-120.226.39.25-2304"
-    type: trojan
-    server: 120.226.39.25
-    port: 19243
-    password: 0b2d98a4-25bc-3d9f-9694-9d1e929de8dd
-    udp: true
   - name: "🏁RELAY-172.67.207.209-2308"
     type: vmess
     server: 172.67.207.209
@@ -965,3 +953,17 @@ proxies:
       path: /
       headers:
         Host: 
+  - name: "🇮🇪IE-3.253.67.209-2568"
+    type: trojan
+    server: 3.253.67.209
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-3.239.128.106-2570"
+    type: trojan
+    server: 3.239.128.106
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk

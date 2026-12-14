@@ -1,16 +1,4 @@
 proxies:
-  - name: "🇳🇱NL-40.114.213.220-7900"
-    type: ss
-    server: 40.114.213.220
-    port: 64504
-    cipher: chacha20-ietf-poly1305
-    password: f7Pj0c73PqQf97lmWYmBbX
-  - name: "🇳🇱NL-40.114.210.138-7902"
-    type: ss
-    server: 40.114.210.138
-    port: 40943
-    cipher: chacha20-ietf-poly1305
-    password: pWqTTV6lrnPApdEAF8Qsm8
   - name: "🇺🇸US-38.91.107.245-7904"
     type: ss
     server: 38.91.107.245
@@ -743,3 +731,17 @@ proxies:
     port: 443
     cipher: aes-256-cfb
     password: asdKkaskJKfnsa
+  - name: "🇩🇪DE-209.250.236.93-8038"
+    type: trojan
+    server: 209.250.236.93
+    port: 443
+    password: Cl150MQWlG
+    udp: true
+    sni: irancell-ir-4.mmdruby13.store
+  - name: "🇺🇸US-206.168.190.219-8039"
+    type: trojan
+    server: 206.168.190.219
+    port: 8443
+    password: 1d4ddd40-3134-11ee-8623-1239d0255272
+    udp: true
+    sni: ba24.ir

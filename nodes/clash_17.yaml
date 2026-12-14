@@ -1,25 +1,4 @@
 proxies:
-  - name: "🇦🇺AU-162.4.84.247-1618"
-    type: vmess
-    server: sh-cn-1.dnspro.icu
-    port: 20025
-    uuid: 13ef5f2c-d002-36a2-9e96-a13d5e3ae03b
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: sh-cn-1.dnspro.icu
-    ws-opts:
-      path: /iso
-      headers:
-        Host: sh-cn-1.dnspro.icu
-  - name: "🇭🇰HK-47.243.185.128-1619"
-    type: vmess
-    server: 47.243.185.128
-    port: 47365
-    uuid: fb695171-6b24-4255-9893-8921f53a0548
-    alterId: 0
-    cipher: auto
-    network: http
   - name: "🇺🇸US-49.51.180.214-1620"
     type: vmess
     server: 0121136175176168.xhtk.cc
@@ -1140,3 +1119,30 @@ proxies:
       path: /
       headers:
         Host: 173.82.226.27
+  - name: "🇺🇸US-129.212.146.52-1719"
+    type: vmess
+    server: 422wkl.fans8.xyz
+    port: 443
+    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
+    alterId: 2
+    cipher: auto
+    network: ws
+    tls: true
+    servername: 422wkl.fans8.xyz
+    ws-opts:
+      path: /
+      headers:
+        Host: 422wkl.fans8.xyz
+  - name: "🇻🇳VN-103.176.111.247-1720"
+    type: vmess
+    server: 103.176.111.247
+    port: 80
+    uuid: e982184f-c6e0-4ba4-91cc-71eb6c702588
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: nkpvpn.akamaized.net
+    ws-opts:
+      path: /
+      headers:
+        Host: nkpvpn.akamaized.net

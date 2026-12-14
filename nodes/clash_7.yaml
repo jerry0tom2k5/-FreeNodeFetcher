@@ -1,16 +1,4 @@
 proxies:
-  - name: "🇺🇸US-38.75.136.21-0329"
-    type: ss
-    server: 38.75.136.21
-    port: 5001
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-  - name: "🇦🇺AU-185.167.116.253-0330"
-    type: ss
-    server: 185.167.116.253
-    port: 9050
-    cipher: aes-256-cfb
-    password: FG5ddLsMPbV5CutE
   - name: "🇺🇸US-38.114.114.19-0331"
     type: ss
     server: 38.114.114.19
@@ -628,6 +616,20 @@ proxies:
     port: 8008
     cipher: aes-256-gcm
     password: XKFKl2rULjIp74
+  - name: "🏁RELAY-190.93.246.2-0049"
+    type: vmess
+    server: 190.93.246.2
+    port: 443
+    uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lg1.trump2023.us
+    ws-opts:
+      path: /ECTCJ0DF
+      headers:
+        Host: lg1.trump2023.us
   - name: "🇲🇴MO-45.64.22.55-0047"
     type: trojan
     server: 45.64.22.55
@@ -635,12 +637,6 @@ proxies:
     password: ZDAAFTxBNu5j9pl3Re834a3xSXwOZYeIlE30Dp86qc7yYgKaDCaROCSSnz2FCy
     udp: true
     sni: csharp.protocolbuffer.com
-  - name: "🇨🇦CA-51.222.155.113-0465"
-    type: ss
-    server: 51.222.155.113
-    port: 5601
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
   - name: "🏁RELAY-198.41.212.123-0046"
     type: vmess
     server: 198.41.212.123
@@ -996,3 +992,29 @@ proxies:
       path: /dongtaiwang.com
       headers:
         Host: lg1.zhujicn2.com
+  - name: "🇩🇪DE-89.163.157.147-0605"
+    type: vmess
+    server: 89.163.157.147
+    port: 443
+    uuid: b8aedf50-c4f5-4255-b73d-3779db661d70
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🏁RELAY-23.227.38.33-0606"
+    type: vmess
+    server: shopify.com
+    port: 80
+    uuid: 4397d066-f753-4300-e7ed-44797ddfcd24
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: linode.cloudflare.quest
+    ws-opts:
+      path: /aries
+      headers:
+        Host: linode.cloudflare.quest

@@ -1,32 +1,4 @@
 proxies:
-  - name: "🇺🇸US-38.11.7.80-1218"
-    type: vmess
-    server: vau1.0bad.com
-    port: 443
-    uuid: 927094d3-d678-4763-8591-e240d0bcae87
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: vau1.0bad.com
-    ws-opts:
-      path: /
-      headers:
-        Host: vau1.0bad.com
-  - name: "🏁RELAY-162.159.140.220-1219"
-    type: vmess
-    server: speed.cloudflare.com
-    port: 443
-    uuid: 6b00bdb7-0811-421f-9bba-3301b3025d57
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: scenario-dot-hu-optimum.trycloudflare.com
-    ws-opts:
-      path: /
-      headers:
-        Host: scenario-dot-hu-optimum.trycloudflare.com
   - name: "🇺🇸US-172.245.106.236-1220"
     type: vmess
     server: 172.245.106.236
@@ -1374,3 +1346,31 @@ proxies:
       path: linkvws
       headers:
         Host: edeen.makeup
+  - name: "🏁RELAY-172.67.142.191-1318"
+    type: vmess
+    server: 172.67.142.191
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: edeen.makeup
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: edeen.makeup
+  - name: "🏁RELAY-172.67.197.82-1319"
+    type: vmess
+    server: 172.67.197.82
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: odelia.autos
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: odelia.autos

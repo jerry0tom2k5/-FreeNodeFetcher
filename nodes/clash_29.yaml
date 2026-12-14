@@ -1,16 +1,4 @@
 proxies:
-  - name: "🇯🇵JP-193.38.139.204-5559"
-    type: ss
-    server: 193.38.139.204
-    port: 806
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇺🇸US-167.88.63.99-5560"
-    type: ss
-    server: 167.88.63.99
-    port: 7307
-    cipher: aes-256-gcm
-    password: FoOiGlkAA9yPEGP
   - name: "🇦🇪AE-45.66.134.176-5561"
     type: ss
     server: 45.66.134.176
@@ -204,18 +192,19 @@ proxies:
     port: 9037
     cipher: aes-256-cfb
     password: TN2YqghxeFDKZfLU
+  - name: "🇭🇰HK-219.76.13.181-0020"
+    type: trojan
+    server: 219.76.13.181
+    port: 443
+    password: SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ
+    udp: true
+    sni: arbettp.freetrade.link
   - name: "🇸🇬SG-217.197.161.138-0019"
     type: ss
     server: 217.197.161.138
     port: 800
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇪🇸ES-5.188.181.201-5631"
-    type: ss
-    server: 5.188.181.201
-    port: 9019
-    cipher: aes-256-cfb
-    password: GA9KzeEgvfxNrgmM
   - name: "🇯🇵JP-54.178.60.95-5668"
     type: trojan
     server: 54.178.60.95
@@ -302,18 +291,18 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: 
+  - name: "🇪🇸ES-5.188.181.201-5707"
+    type: ss
+    server: 5.188.181.201
+    port: 9029
+    cipher: aes-256-cfb
+    password: dU3DSNS8wYPXzEKw
   - name: "🇸🇬SG-217.197.161.136-0018"
     type: ss
     server: 217.197.161.136
     port: 810
     cipher: chacha20-ietf-poly1305
     password: G!yBwPWH3Vao
-  - name: "🇪🇸ES-5.188.181.201-5708"
-    type: ss
-    server: 5.188.181.201
-    port: 9042
-    cipher: aes-256-cfb
-    password: S7KwUu7yBy58S3Ga
   - name: "🇸🇬SG-139.162.43.159-0017"
     type: vmess
     server: 139.162.43.159
@@ -423,3 +412,9 @@ proxies:
     port: 3306
     cipher: aes-256-gcm
     password: Y6R9pAtvxxzmGC
+  - name: "🇨🇦CA-196.247.59.154-5854"
+    type: ss
+    server: 196.247.59.154
+    port: 801
+    cipher: chacha20-ietf-poly1305
+    password: G!yBwPWH3Vao

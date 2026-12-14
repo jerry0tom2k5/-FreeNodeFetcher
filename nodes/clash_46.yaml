@@ -1,23 +1,4 @@
 proxies:
-  - name: "🇺🇸US-170.178.179.189-8278"
-    type: vmess
-    server: 170.178.179.189
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/031730091420
-      headers:
-        Host: 
-  - name: "🇫🇷FR-162.19.59.165-8279"
-    type: ss
-    server: 162.19.59.165
-    port: 443
-    cipher: aes-256-cfb
-    password: asdKkaskJKfnsa
   - name: "🇫🇷FR-162.19.59.163-8280"
     type: ss
     server: 162.19.59.163
@@ -1156,3 +1137,17 @@ proxies:
     password: telegram-id-privatevpns
     udp: true
     sni: trj.rollingnext.co.uk
+  - name: "🇸🇬SG-15.235.197.4-8398"
+    type: trojan
+    server: 15.235.197.4
+    port: 80
+    password: 16bcc187-a1a0-4b8a-8b69-627f38b7cc0d
+    udp: true
+    sni: 15.235.197.4
+  - name: "🇸🇬SG-15.235.197.4-8400"
+    type: trojan
+    server: 15.235.197.4
+    port: 80
+    password: 16bcc187-a1a0-4b8a-8b69-627f38b7cc0d
+    udp: true
+    sni: getandroid.com

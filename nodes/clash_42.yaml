@@ -1,28 +1,4 @@
 proxies:
-  - name: "🇲🇩MD-94.131.10.5-7751"
-    type: vmess
-    server: 94.131.10.5
-    port: 443
-    uuid: 88d476c1-48f7-4d3d-a0e6-acccbff02db6
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇲🇩MD-94.131.10.5-7753"
-    type: vmess
-    server: 94.131.10.5
-    port: 443
-    uuid: 88d476c1-48f7-4d3d-a0e6-acccbff02db6
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
   - name: "🇪🇸ES-92.38.171.89-7755"
     type: ss
     server: 92.38.171.89
@@ -967,3 +943,15 @@ proxies:
     port: 443
     cipher: aes-256-cfb
     password: amazonskr05
+  - name: "🇳🇱NL-40.114.213.220-7900"
+    type: ss
+    server: 40.114.213.220
+    port: 64504
+    cipher: chacha20-ietf-poly1305
+    password: f7Pj0c73PqQf97lmWYmBbX
+  - name: "🇳🇱NL-40.114.210.138-7902"
+    type: ss
+    server: 40.114.210.138
+    port: 40943
+    cipher: chacha20-ietf-poly1305
+    password: pWqTTV6lrnPApdEAF8Qsm8

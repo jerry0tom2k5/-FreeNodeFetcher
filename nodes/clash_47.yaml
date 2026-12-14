@@ -1,18 +1,4 @@
 proxies:
-  - name: "🇸🇬SG-15.235.197.4-8398"
-    type: trojan
-    server: 15.235.197.4
-    port: 80
-    password: 16bcc187-a1a0-4b8a-8b69-627f38b7cc0d
-    udp: true
-    sni: 15.235.197.4
-  - name: "🇸🇬SG-15.235.197.4-8400"
-    type: trojan
-    server: 15.235.197.4
-    port: 80
-    password: 16bcc187-a1a0-4b8a-8b69-627f38b7cc0d
-    udp: true
-    sni: getandroid.com
   - name: "🇺🇸US-15.204.210.176-8404"
     type: trojan
     server: 15.204.210.176
@@ -1023,5 +1009,31 @@ proxies:
     tls: true
     ws-opts:
       path: /speedtest
+      headers:
+        Host: 
+  - name: "🏁RELAY-104.31.16.35-8538"
+    type: vmess
+    server: 104.31.16.35
+    port: 443
+    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /wss13889
+      headers:
+        Host: 
+  - name: "🏁RELAY-104.31.16.35-8539"
+    type: vmess
+    server: 104.31.16.35
+    port: 443
+    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /wss51068
       headers:
         Host: 
