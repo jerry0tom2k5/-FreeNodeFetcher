@@ -1,961 +1,1362 @@
 proxies:
-  - name: "🇺🇸US-38.11.77.132-4960"
+  - name: "🇺🇸US-38.54.185.114-2805"
     type: vmess
-    server: tw02.nttkk.com
-    port: 443
-    uuid: 3a9c0d0c-e0fd-3145-a414-ec265e7010b7
+    server: 38.54.185.114
+    port: 30000
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    servername: www.73664999.xyz
+    ws-opts:
+      path: /path/1703755625558
+      headers:
+        Host: www.73664999.xyz
+  - name: "🇺🇸US-137.175.49.209-2806"
+    type: vmess
+    server: 137.175.49.209
+    port: 50000
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    servername: www.36443410.xyz
+    ws-opts:
+      path: /path/1703579900346
+      headers:
+        Host: www.36443410.xyz
+  - name: "🇰🇷KR-43.201.103.12-2807"
+    type: vmess
+    server: 43.201.103.12
+    port: 29930
+    uuid: f46b2e2a-e02c-437a-833c-023410840a80
     alterId: 0
     cipher: auto
     network: ws
-    servername: tw02.nttkk.com
+    servername: 43.201.103.12
+    ws-opts:
+      path: /f46b2e2a-e02c-437a-833c-023410840a80
+      headers:
+        Host: 43.201.103.12
+  - name: "🇰🇷KR-43.201.253.222-2808"
+    type: vmess
+    server: 43.201.253.222
+    port: 26540
+    uuid: c841c903-7657-41f7-bf55-b41dd9456179
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: 43.201.253.222
+    ws-opts:
+      path: /c841c903-7657-41f7-bf55-b41dd9456179
+      headers:
+        Host: 43.201.253.222
+  - name: "🇧🇪BE-37.120.236.251-2809"
+    type: vmess
+    server: 37.120.236.251
+    port: 443
+    uuid: ed162daa-ee20-44ed-830f-b522c501387a
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    servername: www.42088326.xyz
+    ws-opts:
+      path: /path/143013092425
+      headers:
+        Host: www.42088326.xyz
+  - name: "🇸🇬SG-139.180.211.152-2810"
+    type: vmess
+    server: 139.180.211.152
+    port: 16737
+    uuid: 1458e38c-9f71-4c3c-aa70-aaccda6789dd
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: m.twitter.com
     ws-opts:
       path: /
       headers:
-        Host: tw02.nttkk.com
-  - name: "🏁RELAY-172.67.132.199-4961"
+        Host: m.twitter.com
+  - name: "🇸🇬SG-139.180.211.152-2811"
     type: vmess
-    server: tw01.henet.top
-    port: 20000
-    uuid: f522480e-f7e9-4db9-bc4f-d0bd59ebd000
+    server: 139.180.211.152
+    port: 18063
+    uuid: 0d4f647b-0d96-4820-9de8-0186156185dd
     alterId: 0
     cipher: auto
     network: ws
-    servername: cctv.com
+    servername: m.zoom.us
     ws-opts:
-      path: /live
+      path: /Dialog Zoom
       headers:
-        Host: cctv.com
-  - name: "🇹🇼TW-36.224.168.226-4962"
+        Host: m.zoom.us
+  - name: "🏁RELAY-172.67.183.110-2812"
     type: vmess
-    server: tw4.594888.xyz
-    port: 11463
-    uuid: dd7639cf-66dd-3038-ab0e-cefe7e9ef9fb
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: tw4.594888.xyz
-    ws-opts:
-      path: /v2ray
-      headers:
-        Host: tw4.594888.xyz
-  - name: "🇹🇼TW-104.29.64.25-4966"
-    type: vmess
-    server: 104.29.64.25
+    server: 172.67.183.110
     port: 443
-    uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: lg30.cfcdn3.xyz
-    ws-opts:
-      path: /ray
-      headers:
-        Host: lg30.cfcdn3.xyz
-  - name: "🇹🇼TW-104.29.64.5-4967"
-    type: vmess
-    server: 104.29.64.5
-    port: 443
-    uuid: a1b16d10-4f43-4dd9-8c4f-52065b2b0910
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: us3.guolicheng.cyou
+    servername: waynn.makeup
     ws-opts:
-      path: /suti/us3?ed=2048
+      path: linkvws
       headers:
-        Host: us3.guolicheng.cyou
-  - name: "🇯🇵JP-43.206.67.76-4971"
-    type: trojan
-    server: 43.206.67.76
-    port: 36306
-    password: 1b5eff5a-f36b-4149-8001-7c8c0c4ed2eb
-    udp: true
-    sni: sunmoon02.abzoones.xyz
-  - name: "🇯🇵JP-150.230.201.192-4972"
-    type: trojan
-    server: 150.230.201.192
-    port: 443
-    password: f42e1a2e-e650-44f4-8d17-bcb68663da18
-    udp: true
-    sni: www.seetheworldjp.ga
-  - name: "🇰🇷KR-150.230.249.20-4973"
-    type: trojan
-    server: 150.230.249.20
-    port: 443
-    password: b5fc9fa9-796d-4185-a316-395ecac04a85
-    udp: true
-    sni: www.gomacau.gq
-  - name: "🇱🇺LU-107.189.31.41-4974"
+        Host: waynn.makeup
+  - name: "🏁RELAY-104.21.53.12-2813"
     type: vmess
-    server: 107.189.31.41
-    port: 12378
-    uuid: 9e312ef5-6d40-4fcb-ceb3-4c7a69bbe0b3
+    server: 104.21.53.12
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: ophelia.mom
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: ophelia.mom
+  - name: "🏁RELAY-104.21.75.246-2814"
+    type: vmess
+    server: 104.21.75.246
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
     alterId: 0
     cipher: auto
     network: ws
+    tls: true
+    servername: cf.tonyluk.link
     ws-opts:
-      path: /@Backdor_Filter
+      path: /ophelia.mom:443/linkvws
       headers:
-        Host: 
-  - name: "🇯🇵JP-15.168.28.231-4975"
-    type: trojan
-    server: 15.168.28.231
-    port: 443
-    password: c51d3975-a40c-4a5b-929b-c8595ed87850
-    udp: true
-    sni: wel-usgt.optage.moe
-  - name: "🇺🇸US-45.9.10.103-4976"
-    type: trojan
-    server: 45.9.10.103
-    port: 443
-    password: WpfQAbO2wg
-    udp: true
-  - name: "🇩🇪DE-64.190.63.111-4978"
+        Host: cf.tonyluk.link
+  - name: "🏁RELAY-172.67.131.150-2815"
     type: vmess
-    server: gg1.tanglu.xyz
+    server: 172.67.131.150
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oliv.beauty
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: oliv.beauty
+  - name: "🏁RELAY-104.21.91.254-2816"
+    type: vmess
+    server: 104.21.91.254
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: waynn.makeup
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: waynn.makeup
+  - name: "🏁RELAY-104.21.4.29-2817"
+    type: vmess
+    server: 104.21.4.29
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oliv.beauty
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: oliv.beauty
+  - name: "🏁RELAY-172.67.164.184-2818"
+    type: vmess
+    server: 172.67.164.184
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: alvvin.click
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: alvvin.click
+  - name: "🏁RELAY-104.21.50.177-2819"
+    type: vmess
+    server: 104.21.50.177
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: alvvin.click
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: alvvin.click
+  - name: "🏁RELAY-172.67.207.114-2820"
+    type: vmess
+    server: 172.67.207.114
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: ophelia.mom
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: ophelia.mom
+  - name: "🏁RELAY-172.67.215.202-2821"
+    type: vmess
+    server: 172.67.215.202
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: octavi.cfd
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: octavi.cfd
+  - name: "🏁RELAY-172.67.179.37-2822"
+    type: vmess
+    server: 172.67.179.37
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: octavi.cfd
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: octavi.cfd
+  - name: "🏁RELAY-104.21.27.139-2823"
+    type: vmess
+    server: 104.21.27.139
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: edeen.makeup
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: edeen.makeup
+  - name: "🏁RELAY-172.67.142.191-2824"
+    type: vmess
+    server: 172.67.142.191
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: edeen.makeup
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: edeen.makeup
+  - name: "🏁RELAY-172.67.197.82-2825"
+    type: vmess
+    server: 172.67.197.82
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: odelia.autos
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: odelia.autos
+  - name: "🏁RELAY-104.21.31.183-2826"
+    type: vmess
+    server: 104.21.31.183
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: octavi.cfd
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: octavi.cfd
+  - name: "🏁RELAY-104.21.91.73-2827"
+    type: vmess
+    server: 104.21.91.73
+    port: 443
+    uuid: 45f63e92-f782-4cac-84b8-e61cb5a5bfd0
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: adenc35.fixedlfoat.top
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: adenc35.fixedlfoat.top
+  - name: "🏁RELAY-172.67.194.2-2828"
+    type: vmess
+    server: 172.67.194.2
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: alvvin.click
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: alvvin.click
+  - name: "🇺🇸US-103.224.182.210-2829"
+    type: vmess
+    server: ophelia.mom
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: ophelia.mom
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: ophelia.mom
+  - name: "🏁RELAY-104.21.21.88-2830"
+    type: vmess
+    server: 104.21.21.88
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: odelia.autos
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: odelia.autos
+  - name: "🇦🇺AU-103.224.212.213-2831"
+    type: vmess
+    server: rlhrwtqusd.site
+    port: 443
+    uuid: 4fa35ea4-668e-4d7b-9bbc-b83681060617
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: rlhrwtqusd.site
+    ws-opts:
+      path: /kwhmvws
+      headers:
+        Host: rlhrwtqusd.site
+  - name: "🏁RELAY-172.67.206.124-2832"
+    type: vmess
+    server: 172.67.206.124
+    port: 443
+    uuid: 4fa35ea4-668e-4d7b-9bbc-b83681060617
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: rlhrwtqusd.site
+    ws-opts:
+      path: /kwhmvws
+      headers:
+        Host: rlhrwtqusd.site
+  - name: "🏁RELAY-104.21.44.106-2833"
+    type: vmess
+    server: hms04.xmivideo.cfd
+    port: 443
+    uuid: 93ea486a-bada-42a4-ac38-d088b320fa1e
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: xmivideo.cfd
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: xmivideo.cfd
+  - name: "🇺🇸US-103.224.182.215-2834"
+    type: vmess
+    server: afrhms16v.bestxray.buzz
+    port: 443
+    uuid: f584de15-2034-4170-a723-f48c2bae5e0f
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: afrhms16v.bestxray.buzz
+    ws-opts:
+      path: /linkws
+      headers:
+        Host: afrhms16v.bestxray.buzz
+  - name: "🏁RELAY-188.114.96.7-2835"
+    type: vmess
+    server: 188.114.96.7
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: octavi.cfd
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: octavi.cfd
+  - name: "🏁RELAY-188.114.96.58-2836"
+    type: vmess
+    server: 188.114.96.58
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: ophelia.mom
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: ophelia.mom
+  - name: "🏁RELAY-188.114.98.0-2837"
+    type: vmess
+    server: 188.114.98.0
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: odelia.autos
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: odelia.autos
+  - name: "🏁RELAY-188.114.97.7-2838"
+    type: vmess
+    server: 188.114.97.7
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: waynn.makeup
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: waynn.makeup
+  - name: "🏁RELAY-188.114.96.3-2839"
+    type: vmess
+    server: 188.114.96.3
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oliv.beauty
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: oliv.beauty
+  - name: "🏁RELAY-188.114.97.18-2840"
+    type: vmess
+    server: 188.114.97.18
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: odelia.autos
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: odelia.autos
+  - name: "🏁RELAY-188.114.97.3-2841"
+    type: vmess
+    server: 188.114.97.3
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: oliv.beauty
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: oliv.beauty
+  - name: "🏁RELAY-188.114.99.0-2842"
+    type: vmess
+    server: 188.114.99.0
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 1
+    cipher: auto
+    network: ws
+    tls: true
+    servername: ophelia.mom
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: ophelia.mom
+  - name: "🇱🇺LU-202.78.162.5-2843"
+    type: vmess
+    server: 202.78.162.5
+    port: 443
+    uuid: 2ff97c6d-8557-42a4-b43f-19c77c5959ea
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: irsoft.sytes.net
+    ws-opts:
+      path: /
+      headers:
+        Host: irsoft.sytes.net
+  - name: "🏁RELAY-104.21.77.213-2844"
+    type: vmess
+    server: www.darkroom.lol
+    port: 8080
+    uuid: 22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: www.darkroom.lol
+    ws-opts:
+      path: /
+      headers:
+        Host: www.darkroom.lol
+  - name: "🏁RELAY-104.21.82.183-2845"
+    type: vmess
+    server: 104.21.82.183
+    port: 8880
+    uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: server26.beheshtbaneh.com
+    ws-opts:
+      path: /
+      headers:
+        Host: server26.beheshtbaneh.com
+  - name: "🏁RELAY-172.67.75.206-2846"
+    type: vmess
+    server: America.com
+    port: 443
+    uuid: 33f6d8b0-81f8-4fce-b3df-79dc8fd6d8c5
+    alterId: 0
+    cipher: auto
+    network: grpc
+    tls: true
+  - name: "🏁RELAY-172.67.191.103-2847"
+    type: vmess
+    server: twriyfjhhhh1.hfhfb.homes
     port: 80
-    uuid: 0db0a479-8993-4e5b-a002-629e9e0b40e5
+    uuid: 2744bc46-8b19-40a5-9733-5bc819fa9553
     alterId: 0
     cipher: auto
     network: ws
-    servername: o07.tgfaka.com
+    servername: app.dingtalk.com
+    ws-opts:
+      path: /?ed
+      headers:
+        Host: app.dingtalk.com
+  - name: "🇩🇪DE-57.129.25.25-2848"
+    type: vmess
+    server: 57.129.25.25
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: f.khilei.com
+    ws-opts:
+      path: /linkvws
+      headers:
+        Host: f.khilei.com
+  - name: "🏁RELAY-104.16.148.244-2849"
+    type: vmess
+    server: 104.16.148.244
+    port: 2086
+    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip006.freegradely.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip006.freegradely.xyz
+  - name: "🏁RELAY-104.16.164.228-2850"
+    type: vmess
+    server: 104.16.164.228
+    port: 80
+    uuid: e6d76927-edd1-442b-92a4-fa031f522c42
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: sssub.v2.001.ssrsub.com
     ws-opts:
       path: /api/v3/download.getFile
       headers:
-        Host: o07.tgfaka.com
-  - name: "🏁RELAY-23.227.38.33-4979"
+        Host: sssub.v2.001.ssrsub.com
+  - name: "🏁RELAY-104.19.32.46-2851"
     type: vmess
-    server: shopify.com
+    server: 104.19.32.46
+    port: 2086
+    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip006.3196772.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip006.3196772.xyz
+  - name: "🏁RELAY-104.19.38.62-2852"
+    type: vmess
+    server: 104.19.38.62
+    port: 2086
+    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip005.3196772.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip005.3196772.xyz
+  - name: "🏁RELAY-104.19.46.233-2853"
+    type: vmess
+    server: 104.19.46.233
+    port: 2086
+    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip005.3196772.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip005.3196772.xyz
+  - name: "🏁RELAY-104.19.51.232-2854"
+    type: vmess
+    server: 104.19.51.232
+    port: 2086
+    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip005.dtku47.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip005.dtku47.xyz
+  - name: "🏁RELAY-104.26.0.56-2855"
+    type: vmess
+    server: 104.26.0.56
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip14.freegradely.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip14.freegradely.xyz
+  - name: "🏁RELAY-172.64.166.28-2856"
+    type: vmess
+    server: 172.64.166.28
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip2.1457230.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip2.1457230.xyz
+  - name: "🏁RELAY-172.64.166.22-2857"
+    type: vmess
+    server: 172.64.166.22
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip2.1457230.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip2.1457230.xyz
+  - name: "🏁RELAY-172.64.167.5-2858"
+    type: vmess
+    server: 172.64.167.5
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip2.1457230.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip2.1457230.xyz
+  - name: "🏁RELAY-172.64.175.213-2859"
+    type: vmess
+    server: 172.64.175.213
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip2.1457230.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip2.1457230.xyz
+  - name: "🏁RELAY-172.64.198.249-2860"
+    type: vmess
+    server: 172.64.198.249
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip1.1457230.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1457230.xyz
+  - name: "🏁RELAY-23.227.38.3-2861"
+    type: vmess
+    server: 23.227.38.3
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip2.1457230.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip2.1457230.xyz
+  - name: "🏁RELAY-23.227.38.5-2862"
+    type: vmess
+    server: 23.227.38.5
+    port: 2086
+    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip006.freegradely.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip006.freegradely.xyz
+  - name: "🏁RELAY-23.227.38.6-2863"
+    type: vmess
+    server: 23.227.38.6
+    port: 2086
+    uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip006.dtku47.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip006.dtku47.xyz
+  - name: "🏁RELAY-172.66.158.115-2864"
+    type: vmess
+    server: icook.tw
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip1.1789034.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1789034.xyz
+  - name: "🏁RELAY-104.26.12.31-2865"
+    type: vmess
+    server: ip.sb
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip1.1789034.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1789034.xyz
+  - name: "🏁RELAY-104.26.4.60-2866"
+    type: vmess
+    server: japan.com
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip1.1789034.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1789034.xyz
+  - name: "🏁RELAY-104.26.9.156-2867"
+    type: vmess
+    server: malaysia.com
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip1.1789034.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1789034.xyz
+  - name: "🏁RELAY-104.26.12.140-2868"
+    type: vmess
+    server: singapore.com
+    port: 2086
+    uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: ip1.1789034.xyz
+    ws-opts:
+      path: github.com/Alvin9999
+      headers:
+        Host: ip1.1789034.xyz
+  - name: "🇫🇷FR-185.16.110.212-2869"
+    type: vmess
+    server: 185.16.110.212
+    port: 8880
+    uuid: b209dfbf-6bb0-30b2-a77a-286e230466b5
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: TG.WangCai2.s4.db-link02.top
+    ws-opts:
+      path: /dabai
+      headers:
+        Host: TG.WangCai2.s4.db-link02.top
+  - name: "🏁RELAY-162.159.137.178-2870"
+    type: vmess
+    server: 162.159.137.178
     port: 80
-    uuid: 353bbf5f-a264-4731-e735-984e611c2e01
+    uuid: 88a25bf3-18af-486f-b194-d87e976c230b
     alterId: 0
     cipher: auto
     network: ws
-    servername: tgus.cloudflare.quest
+    servername: 165067316419432025062817003642514.s15.chibaba.filegear-sg.me
     ws-opts:
-      path: /aries
+      path: /s15.html
       headers:
-        Host: tgus.cloudflare.quest
-  - name: "🇨🇦CA-149.56.95.159-4982"
+        Host: 165067316419432025062817003642514.s15.chibaba.filegear-sg.me
+  - name: "🏁RELAY-104.21.0.0-2871"
     type: vmess
-    server: 149.56.95.159
-    port: 23784
-    uuid: 1c78909e-18a8-4c7f-f6a0-e092aae6243f
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇨🇳CN-14.29.124.168-4991"
-    type: ss
-    server: 14.29.124.168
-    port: 24009
-    cipher: aes-128-cfb
-    password: QazEdcTgb159@$*
-  - name: "🇮🇩ID-103.176.78.153-4996"
-    type: trojan
-    server: 103.176.78.153
-    port: 443
-    password: idc117okt
-    udp: true
-  - name: "🇻🇳VN-103.173.155.72-4997"
-    type: trojan
-    server: 103.173.155.72
-    port: 28443
-    password: 6f6ae34d-fe7f-4ca1-a912-ecc01386bdc4
-    udp: true
-  - name: "🇺🇸US-5.161.133.65-4999"
-    type: vmess
-    server: 5.161.133.65
-    port: 52317
-    uuid: e8dcd51e-098d-4155-d232-1438c4f40dc6
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇫🇷FR-51.195.219.173-5000"
-    type: trojan
-    server: 51.195.219.173
-    port: 443
-    password: 0f5e6d9a-49af-4bc0-b04b-503102382144
-    udp: true
-    sni: ukt1.sshocean.net
-  - name: "🇬🇧GB-185.44.76.188-5001"
-    type: trojan
-    server: 185.44.76.188
-    port: 443
-    password: 8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
-    udp: true
-  - name: "🇬🇧GB-51.89.22.228-5004"
-    type: trojan
-    server: 51.89.22.228
-    port: 443
-    password: 67e200f1-4ff5-42ca-8425-3f16f7986c29
-    udp: true
-    sni: t1.samsung.bforward2.uk
-  - name: "🇳🇱NL-185.246.155.35-5007"
-    type: ss
-    server: 185.246.155.35
-    port: 9059
-    cipher: aes-256-cfb
-    password: 9XwYyZsK8SNzQDtY
-  - name: "🇮🇳IN-129.227.201.234-5008"
-    type: vmess
-    server: 129.227.201.234
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: aicoo6du.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: aicoo6du.com
-  - name: "🇳🇱NL-213.183.59.211-5009"
-    type: ss
-    server: 213.183.59.211
-    port: 9019
-    cipher: aes-256-cfb
-    password: GA9KzeEgvfxNrgmM
-  - name: "🇩🇪DE-157.90.33.74-5013"
-    type: vmess
-    server: 73hk01.fx6688.top
-    port: 443
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 73hk01.fx6688.top
-    ws-opts:
-      path: /
-      headers:
-        Host: 73hk01.fx6688.top
-  - name: "🇨🇿CZ-46.8.8.220-5014"
-    type: vmess
-    server: aicoo6du.com
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: aicoo6du.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: aicoo6du.com
-  - name: "🇳🇱NL-213.183.59.206-5016"
-    type: ss
-    server: 213.183.59.206
-    port: 9097
-    cipher: aes-256-cfb
-    password: Sn5B7jTqr76aCJT8
-  - name: "🇺🇸US-173.82.226.27-5018"
-    type: vmess
-    server: 173.82.226.27
-    port: 23662
-    uuid: efa2ab76-539d-4b6a-9572-24ba709fb81b
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 173.82.226.27
-    ws-opts:
-      path: /
-      headers:
-        Host: 173.82.226.27
-  - name: "🇳🇱NL-213.183.59.214-5019"
-    type: ss
-    server: 213.183.59.214
-    port: 9098
-    cipher: aes-256-cfb
-    password: aLpQtfEZe445QyHk
-  - name: "🇳🇱NL-213.183.59.206-5021"
-    type: ss
-    server: 213.183.59.206
-    port: 9084
-    cipher: aes-256-cfb
-    password: c3NtHJ5ujV2tGDfj
-  - name: "🇺🇸US-129.212.146.52-5022"
-    type: vmess
-    server: 422wkl.fans8.xyz
-    port: 443
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 422wkl.fans8.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: 422wkl.fans8.xyz
-  - name: "🇻🇳VN-103.176.111.247-5024"
-    type: vmess
-    server: 103.176.111.247
+    server: 104.21.0.0
     port: 80
-    uuid: e982184f-c6e0-4ba4-91cc-71eb6c702588
+    uuid: 0730d4e1-3c84-4e06-8b2c-22ab4f591ff6
     alterId: 0
     cipher: auto
     network: ws
-    servername: nkpvpn.akamaized.net
+    servername: sims-museum-mental-listening.trycloudflare.com
     ws-opts:
-      path: /
+      path: /0730d4e1-3c84-4e06-8b2c-22ab4f591ff6-vm?ed=2048
       headers:
-        Host: nkpvpn.akamaized.net
-  - name: "🇳🇱NL-213.183.59.206-5025"
-    type: ss
-    server: 213.183.59.206
-    port: 9037
-    cipher: aes-256-cfb
-    password: TN2YqghxeFDKZfLU
-  - name: "🇳🇱NL-213.183.59.206-5027"
-    type: ss
-    server: 213.183.59.206
-    port: 9060
-    cipher: aes-256-cfb
-    password: ueLXVkvh4hckhErQ
-  - name: "🇳🇱NL-213.183.59.211-5030"
-    type: ss
-    server: 213.183.59.211
-    port: 9059
-    cipher: aes-256-cfb
-    password: 9XwYyZsK8SNzQDtY
-  - name: "🇦🇺AU-103.224.212.141-5033"
-    type: trojan
-    server: s2.hazz.win
-    port: 12340
-    password: dfbf0d67-f03d-4184-a224-c2d64a571f99
-    udp: true
-  - name: "🇳🇱NL-213.183.59.190-5035"
-    type: ss
-    server: 213.183.59.190
-    port: 9019
-    cipher: aes-256-cfb
-    password: GA9KzeEgvfxNrgmM
-  - name: "🇳🇱NL-213.183.59.190-5036"
-    type: ss
-    server: 213.183.59.190
-    port: 9097
-    cipher: aes-256-cfb
-    password: Sn5B7jTqr76aCJT8
-  - name: "🇳🇱NL-213.183.59.211-5037"
-    type: ss
-    server: 213.183.59.211
-    port: 9026
-    cipher: aes-256-cfb
-    password: QWDDvVE9npNurQfA
-  - name: "🇳🇱NL-213.183.59.190-5038"
-    type: ss
-    server: 213.183.59.190
-    port: 9024
-    cipher: aes-256-cfb
-    password: BejrQvtu9sqUeNuZ
-  - name: "🇺🇸US-45.35.84.162-5042"
+        Host: sims-museum-mental-listening.trycloudflare.com
+  - name: "🏁RELAY-104.21.23.231-2872"
     type: vmess
-    server: 45.35.84.162
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: usa-dallas.lvuft.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: usa-dallas.lvuft.com
-  - name: "🇺🇸US-208.98.48.2-5043"
-    type: vmess
-    server: 208.98.48.2
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: iesei1ei.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: iesei1ei.com
-  - name: "🇻🇳VN-103.151.238.37-5044"
-    type: vmess
-    server: 103.151.238.37
+    server: test3.flha.ru
     port: 80
-    uuid: e982184f-c6e0-4ba4-91cc-71eb6c702588
+    uuid: 0730d4e1-3c84-4e06-8b2c-22ab4f591ff6
     alterId: 0
     cipher: auto
     network: ws
+    servername: sims-museum-mental-listening.trycloudflare.com
     ws-opts:
-      path: /
+      path: /0730d4e1-3c84-4e06-8b2c-22ab4f591ff6-vm?ed=2048
       headers:
-        Host: 
-  - name: "🇯🇵JP-152.69.193.245-5045"
+        Host: sims-museum-mental-listening.trycloudflare.com
+  - name: "🏁RELAY-172.64.158.98-2873"
     type: vmess
-    server: 152.69.193.245
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: 7bc6a98a-b741-40bc-ba58-8dec2a196339
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: wv-bs-portrait-glad.trycloudflare.com
+    ws-opts:
+      path: /7bc6a98a-b741-40bc-ba58-8dec2a196339-vm?ed=2048
+      headers:
+        Host: wv-bs-portrait-glad.trycloudflare.com
+  - name: "🏁RELAY-172.64.146.66-2874"
+    type: vmess
+    server: wto.org
+    port: 443
+    uuid: d57ac173-5615-43db-a3f4-dd1aebb2c6e8
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: us01.secntre.com
+    ws-opts:
+      path: /d57ac173-5615-43db-a3f4-dd1aebb2c6e8-vm?ed=2048
+      headers:
+        Host: us01.secntre.com
+  - name: "🏁RELAY-104.16.61.8-2875"
+    type: vmess
+    server: 104.16.61.8
+    port: 8080
+    uuid: f584de15-2034-4170-a723-f48c2bae5e0f
+    alterId: 0
+    cipher: auto
+    network: ws
+    servername: 6c47-butterfly-6c47.yexoji3749.workers.dev
+    ws-opts:
+      path: /afrhms16v.bestxray.buzz/linkws
+      headers:
+        Host: 6c47-butterfly-6c47.yexoji3749.workers.dev
+  - name: "🏁RELAY-104.16.61.8-2876"
+    type: vmess
+    server: 104.16.61.8
     port: 80
-    uuid: 6697776b-d009-413b-8708-822ee2e02515
+    uuid: 4804f14b-c1f8-452d-a6ec-eff1490aeac9
     alterId: 0
     cipher: auto
     network: ws
+    servername: hdfy6d3.freelines.net
     ws-opts:
-      path: /
+      path: /lRkGCkYS9X5GDNJYMWXN7kCm3lL
       headers:
-        Host: 
-  - name: "🇳🇱NL-213.183.59.214-5046"
-    type: ss
-    server: 213.183.59.214
-    port: 9041
-    cipher: aes-256-cfb
-    password: U6qnYRhfyDmn8sgn
-  - name: "🇳🇱NL-213.183.59.190-5048"
-    type: ss
-    server: 213.183.59.190
-    port: 9038
-    cipher: aes-256-cfb
-    password: gYCYXfkUQEs2TaJQ
-  - name: "🇺🇸US-192.96.204.250-5051"
+        Host: hdfy6d3.freelines.net
+  - name: "🇺🇸US-40.160.16.219-2877"
     type: vmess
-    server: 192.96.204.250
+    server: 40.160.16.219
     port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: usa-washington.lvuft.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: usa-washington.lvuft.com
-  - name: "🇺🇸US-34.215.130.186-5052"
-    type: vmess
-    server: 34.215.130.186
-    port: 10089
-    uuid: 3608c9dc-1eeb-48b0-b570-43074b4a0c9e
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇳🇱NL-213.183.59.211-5056"
-    type: ss
-    server: 213.183.59.211
-    port: 9008
-    cipher: aes-256-cfb
-    password: y9VURyNzJWNRYEGQ
-  - name: "🇳🇱NL-213.183.59.214-5061"
-    type: ss
-    server: 213.183.59.214
-    port: 9060
-    cipher: aes-256-cfb
-    password: ueLXVkvh4hckhErQ
-  - name: "🇳🇱NL-213.183.59.206-5062"
-    type: ss
-    server: 213.183.59.206
-    port: 9006
-    cipher: aes-256-cfb
-    password: FAdUvMJUq5vDgKEq
-  - name: "🇬🇧GB-146.70.46.68-5063"
-    type: vmess
-    server: 146.70.46.68
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: uk-manchester.eiw2eemo.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: uk-manchester.eiw2eemo.com
-  - name: "🇦🇺AU-103.224.212.141-5064"
-    type: trojan
-    server: s4.hazz.win
-    port: 12340
-    password: dfbf0d67-f03d-4184-a224-c2d64a571f99
-    udp: true
-  - name: "🇳🇱NL-213.183.59.206-5067"
-    type: ss
-    server: 213.183.59.206
-    port: 9043
-    cipher: aes-256-cfb
-    password: HSZuyJQcWe8dxNdF
-  - name: "🇸🇬SG-103.253.26.134-5070"
-    type: vmess
-    server: 103.253.26.134
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: eeh7iewe.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: eeh7iewe.com
-  - name: "🇳🇱NL-213.183.59.211-5071"
-    type: ss
-    server: 213.183.59.211
-    port: 9060
-    cipher: aes-256-cfb
-    password: ueLXVkvh4hckhErQ
-  - name: "🇳🇱NL-213.183.59.211-5078"
-    type: ss
-    server: 213.183.59.211
-    port: 9050
-    cipher: aes-256-cfb
-    password: FG5ddLsMPbV5CutE
-  - name: "🇺🇸US-192.186.129.66-5079"
-    type: vmess
-    server: 192.186.129.66
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: usa-buffalo.lvuft.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: usa-buffalo.lvuft.com
-  - name: "🇳🇱NL-213.183.59.214-5080"
-    type: ss
-    server: 213.183.59.214
-    port: 9031
-    cipher: aes-256-cfb
-    password: BwcAUZk8hUFAkDGN
-  - name: "🇦🇺AU-162.4.84.241-5082"
-    type: trojan
-    server: trus.moonfree.top
-    port: 443
-    password: 4863e1b2-ec2f-4c71-b862-ce533028e57e
-    udp: true
-  - name: "🇳🇱NL-213.183.59.206-5084"
-    type: ss
-    server: 213.183.59.206
-    port: 9032
-    cipher: aes-256-cfb
-    password: UWZQeLRWnkqgkseq
-  - name: "🇩🇪DE-157.90.33.74-5086"
-    type: vmess
-    server: 73hk03.fx6688.top
-    port: 443
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 73hk03.fx6688.top
-    ws-opts:
-      path: /
-      headers:
-        Host: 73hk03.fx6688.top
-  - name: "🇺🇸US-15.204.20.229-5087"
-    type: trojan
-    server: 15.204.20.229
-    port: 443
-    password: 7dafe71e-2be6-302f-bdfc-e6319a3299bc
-    udp: true
-  - name: "🇳🇱NL-213.183.59.211-5088"
-    type: ss
-    server: 213.183.59.211
-    port: 9030
-    cipher: aes-256-cfb
-    password: GeregetR8cvQHzYr
-  - name: "🇩🇪DE-157.90.33.73-5089"
-    type: vmess
-    server: 73hk02.fx6688.top
-    port: 443
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 73hk02.fx6688.top
-    ws-opts:
-      path: /ray
-      headers:
-        Host: 73hk02.fx6688.top
-  - name: "🇯🇵JP-147.78.244.7-5090"
-    type: vmess
-    server: 147.78.244.7
-    port: 443
-    uuid: c2907a9a-5024-41fd-be3c-30885585e3ef
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
     alterId: 0
     cipher: auto
     network: ws
     tls: true
-    servername: virmach.qweasdzxc.gq
+    servername: serkat.org
     ws-opts:
-      path: /
+      path: linkvws
       headers:
-        Host: virmach.qweasdzxc.gq
-  - name: "🇳🇱NL-213.183.59.190-5093"
-    type: ss
-    server: 213.183.59.190
-    port: 9005
-    cipher: aes-256-cfb
-    password: ZET59LF6DvCC8KVt
-  - name: "🇳🇱NL-213.183.59.211-5094"
-    type: ss
-    server: 213.183.59.211
-    port: 9032
-    cipher: aes-256-cfb
-    password: UWZQeLRWnkqgkseq
-  - name: "🇳🇱NL-213.183.59.211-5095"
-    type: ss
-    server: 213.183.59.211
-    port: 9014
-    cipher: aes-256-cfb
-    password: KnJGad3FqTvjqbaX
-  - name: "🇳🇱NL-213.183.59.190-5096"
-    type: ss
-    server: 213.183.59.190
-    port: 9003
-    cipher: aes-256-cfb
-    password: JdmRK9gMEqFgs8nP
-  - name: "🇦🇺AU-103.224.212.141-5103"
-    type: trojan
-    server: s1.hazz.win
-    port: 12340
-    password: dfbf0d67-f03d-4184-a224-c2d64a571f99
-    udp: true
-    sni: edge.apple.com
-  - name: "🇳🇱NL-213.183.59.206-5104"
-    type: ss
-    server: 213.183.59.206
-    port: 9057
-    cipher: aes-256-cfb
-    password: wjTugX3ZtHMB9c3Z
-  - name: "🏁RELAY-172.67.220.13-5105"
+        Host: serkat.org
+  - name: "🇫🇷FR-57.128.189.143-2878"
     type: vmess
-    server: lms.uin-antasari.ac.id
+    server: 57.128.189.143
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lammaland.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: lammaland.org
+  - name: "🇩🇪DE-57.129.24.130-2879"
+    type: vmess
+    server: 57.129.24.130
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: serkat.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: serkat.org
+  - name: "🇩🇪DE-57.129.24.131-2880"
+    type: vmess
+    server: 57.129.24.131
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: kampong.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: kampong.org
+  - name: "🇩🇪DE-57.129.25.22-2881"
+    type: vmess
+    server: 57.129.25.22
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: o.metuji.com
+    ws-opts:
+      path: /linkvws
+      headers:
+        Host: o.metuji.com
+  - name: "🇩🇪DE-57.129.25.23-2882"
+    type: vmess
+    server: 57.129.25.23
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: yichueng.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: yichueng.org
+  - name: "🇩🇪DE-57.129.25.24-2883"
+    type: vmess
+    server: 57.129.25.24
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: pelang.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: pelang.org
+  - name: "🇩🇪DE-57.129.25.26-2884"
+    type: vmess
+    server: 57.129.25.26
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: yichueng.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: yichueng.org
+  - name: "🇩🇪DE-57.129.28.214-2885"
+    type: vmess
+    server: 57.129.28.214
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: kampong.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: kampong.org
+  - name: "🇩🇪DE-57.129.28.216-2886"
+    type: vmess
+    server: 57.129.28.216
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: fapeng.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: fapeng.org
+  - name: "🇩🇪DE-57.129.28.213-2887"
+    type: vmess
+    server: 57.129.28.213
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: fapeng.org
+    ws-opts:
+      path: /linkvws
+      headers:
+        Host: fapeng.org
+  - name: "🇩🇪DE-57.129.28.63-2888"
+    type: vmess
+    server: 57.129.28.63
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: fapeng.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: fapeng.org
+  - name: "🇩🇪DE-57.129.28.64-2889"
+    type: vmess
+    server: 57.129.28.64
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: serkat.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: serkat.org
+  - name: "🇩🇪DE-57.129.59.195-2890"
+    type: vmess
+    server: 57.129.59.195
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: kampong.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: kampong.org
+  - name: "🇩🇪DE-57.129.59.199-2891"
+    type: vmess
+    server: 57.129.59.199
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: kampong.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: kampong.org
+  - name: "🇩🇪DE-57.129.59.193-2892"
+    type: vmess
+    server: 57.129.59.193
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: serkat.org
+    ws-opts:
+      path: /linkvws
+      headers:
+        Host: serkat.org
+  - name: "🇩🇪DE-57.129.59.200-2893"
+    type: vmess
+    server: 57.129.59.200
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: serkat.org
+    ws-opts:
+      path: /linkvws
+      headers:
+        Host: serkat.org
+  - name: "🇩🇪DE-57.129.59.201-2894"
+    type: vmess
+    server: 57.129.59.201
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: kampong.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: kampong.org
+  - name: "🇩🇪DE-57.129.59.202-2895"
+    type: vmess
+    server: 57.129.59.202
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: fapeng.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: fapeng.org
+  - name: "🇩🇪DE-57.129.64.157-2896"
+    type: vmess
+    server: 57.129.64.157
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lammaland.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: lammaland.org
+  - name: "🇩🇪DE-57.129.64.199-2897"
+    type: vmess
+    server: 57.129.64.199
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: pelang.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: pelang.org
+  - name: "🇩🇪DE-57.129.64.238-2898"
+    type: vmess
+    server: 57.129.64.238
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: kapelleng.com
+    ws-opts:
+      path: /linkvws
+      headers:
+        Host: kapelleng.com
+  - name: "🇫🇷FR-91.134.8.88-2899"
+    type: vmess
+    server: 91.134.8.88
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: lammaland.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: lammaland.org
+  - name: "🇫🇷FR-91.134.8.92-2900"
+    type: vmess
+    server: 91.134.8.92
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: yichueng.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: yichueng.org
+  - name: "🇫🇷FR-91.134.8.93-2901"
+    type: vmess
+    server: 91.134.8.93
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: pelang.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: pelang.org
+  - name: "🇫🇷FR-91.134.8.100-2902"
+    type: vmess
+    server: 91.134.8.100
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: kampong.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: kampong.org
+  - name: "🇫🇷FR-91.134.8.102-2903"
+    type: vmess
+    server: 91.134.8.102
+    port: 443
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    servername: serkat.org
+    ws-opts:
+      path: linkvws
+      headers:
+        Host: serkat.org
+  - name: "🇫🇮FI-95.216.186.191-2904"
+    type: vmess
+    server: 95.216.186.191
     port: 80
-    uuid: 46bfdb59-83c6-4710-877e-c809b5a90dff
+    uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
     alterId: 0
     cipher: auto
     network: ws
-    servername: exa.nextvpn.cc
+    servername: google.com
     ws-opts:
-      path: /
+      path: /telegram-id-
       headers:
-        Host: exa.nextvpn.cc
-  - name: "🇸🇬SG-103.253.26.20-5106"
-    type: vmess
-    server: 103.253.26.20
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: zecjk.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: zecjk.com
-  - name: "🇻🇳VN-103.173.155.72-5110"
-    type: trojan
-    server: 103.173.155.72
-    port: 38000
-    password: 6711c6cf-847a-4177-b059-55f519b09de4
-    udp: true
-  - name: "🇳🇱NL-213.183.59.214-5115"
-    type: ss
-    server: 213.183.59.214
-    port: 9064
-    cipher: aes-256-cfb
-    password: cp8pRSUAyLhTfVWH
-  - name: "🇸🇬SG-8.214.33.158-5117"
-    type: vmess
-    server: 8.214.33.158
-    port: 80
-    uuid: cb81e6ab-1d83-4ac1-f0ad-ae5c2a7c29ef
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇯🇵JP-124.156.225.184-5119"
-    type: vmess
-    server: 124.156.225.184
-    port: 443
-    uuid: 7a010436-7b4a-4e65-ade4-844ba074ad58
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: azjp.pengui.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: azjp.pengui.xyz
-  - name: "🇦🇺AU-162.4.84.241-5120"
-    type: vmess
-    server: oz.moonfree.top
-    port: 443
-    uuid: 9fbb6122-46e7-413b-b29d-749eef446c8d
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: oz.moonfree.top
-    ws-opts:
-      path: /
-      headers:
-        Host: oz.moonfree.top
-  - name: "🇺🇸US-13.248.255.221-5125"
-    type: vmess
-    server: xr-1.herokuapp.com
-    port: 443
-    uuid: 17af76e1-a5d7-41ab-ae87-b48f185075d1
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: xr-1.herokuapp.com
-    ws-opts:
-      path: /17af76e1-a5d7-41ab-ae87-b48f185075d1-vmess
-      headers:
-        Host: xr-1.herokuapp.com
-  - name: "🇺🇸US-129.212.134.63-5126"
-    type: vmess
-    server: 527hk1.fans8.xyz
-    port: 80
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 527hk1.fans8.xyz
-    ws-opts:
-      path: /
-      headers:
-        Host: 527hk1.fans8.xyz
-  - name: "🇩🇪DE-146.0.42.87-5128"
-    type: vmess
-    server: 146.0.42.87
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: germany-dusseldorf.mah3Hoet.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: germany-dusseldorf.mah3Hoet.com
-  - name: "🇭🇰HK-20.239.179.251-5130"
-    type: vmess
-    server: 20.239.179.251
-    port: 50045
-    uuid: 1617e875-e377-4e4f-85ef-dcf9e5e10df7
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇩🇪DE-157.90.33.73-5131"
-    type: vmess
-    server: 625tw02.fx6688.top
-    port: 443
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 625tw02.fx6688.top
-    ws-opts:
-      path: /
-      headers:
-        Host: 625tw02.fx6688.top
-  - name: "🇺🇸US-154.94.218.130-5134"
-    type: vmess
-    server: 154.94.218.130
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: viibah6u.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: viibah6u.com
-  - name: "🇺🇸US-129.159.33.199-5135"
-    type: vmess
-    server: 129.159.33.199
-    port: 45328
-    uuid: 842c33ff-31b5-410c-a96e-0cb52a99a6da
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 129.159.33.199
-    ws-opts:
-      path: /
-      headers:
-        Host: 129.159.33.199
-  - name: "🇸🇬SG-202.61.141.130-5139"
-    type: vmess
-    server: 202.61.141.130
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 202.61.141.130
-    ws-opts:
-      path: /
-      headers:
-        Host: 202.61.141.130
-  - name: "🇩🇪DE-157.90.33.73-5141"
-    type: vmess
-    server: 625tw01.fx6688.top
-    port: 443
-    uuid: 7f4ff2e1-c08f-35bd-afe7-4a6a386907aa
-    alterId: 2
-    cipher: auto
-    network: ws
-    tls: true
-    servername: 625tw01.fx6688.top
-    ws-opts:
-      path: /
-      headers:
-        Host: 625tw01.fx6688.top
-  - name: "🇳🇱NL-213.183.59.211-5144"
-    type: ss
-    server: 213.183.59.211
-    port: 9001
-    cipher: aes-256-cfb
-    password: UkXRsXvR6buDMG2Y
-  - name: "🇸🇬SG-180.215.130.123-5147"
-    type: vmess
-    server: 180.215.130.123
-    port: 46452
-    uuid: c5414fe0-018b-473a-aa3b-f210f2ba42f5
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇦🇺AU-103.224.212.141-5148"
-    type: trojan
-    server: s3.hazz.win
-    port: 12340
-    password: dfbf0d67-f03d-4184-a224-c2d64a571f99
-    udp: true
-  - name: "🇫🇷FR-104.166.135.10-5149"
-    type: vmess
-    server: 104.166.135.10
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: ahdaeph8.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: ahdaeph8.com
-  - name: "🇸🇬SG-180.215.130.123-5151"
-    type: vmess
-    server: 180.215.130.123
-    port: 11584
-    uuid: 181472ed-0bb7-43be-dccb-74aca2b33ed5
-    alterId: 0
-    cipher: auto
-    network: ws
-    servername: 180.215.130.123
-    ws-opts:
-      path: /
-      headers:
-        Host: 180.215.130.123
-  - name: "🇮🇩ID-41.216.177.41-5154"
-    type: trojan
-    server: 41.216.177.41
-    port: 443
-    password: 274c1b23-2bfe-40ac-943c-ebc1aa044b22
-    udp: true
-  - name: "🇳🇱NL-213.183.59.211-5157"
-    type: ss
-    server: 213.183.59.211
-    port: 9006
-    cipher: aes-256-cfb
-    password: FAdUvMJUq5vDgKEq
-  - name: "🇺🇸US-154.94.214.2-5158"
-    type: vmess
-    server: 154.94.214.2
-    port: 443
-    uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-    alterId: 4
-    cipher: auto
-    network: ws
-    tls: true
-    servername: lvuft.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: lvuft.com
-  - name: "🇸🇬SG-139.99.61.53-5159"
-    type: vmess
-    server: 139.99.61.53
-    port: 80
-    uuid: ce3868a4-e2ca-4a6f-8731-e7e88d098886
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-104.16.89.44-5162"
-    type: vmess
-    server: 104.16.89.44
-    port: 443
-    uuid: 9a18cbb1-81d2-4720-9f09-46ea276b6ddb
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: zhuyong.hucloud-dns.xyz
-    ws-opts:
-      path: /huhublog
-      headers:
-        Host: zhuyong.hucloud-dns.xyz
-  - name: "🇺🇸US-147.135.112.248-5163"
-    type: vmess
-    server: 147.135.112.248
-    port: 80
-    uuid: 973c2639-c9c2-484d-ae9b-3d68b2f30d9e
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
+        Host: google.com
