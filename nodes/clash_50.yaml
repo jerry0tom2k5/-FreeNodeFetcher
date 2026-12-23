@@ -1,833 +1,631 @@
 proxies:
-  - name: "🇺🇸US-34.217.75.169-9719"
+  - name: "🇻🇳VN-103.82.25.106-8584"
+    type: vmess
+    server: 103.82.25.106
+    port: 80
+    uuid: ec7c94b5-6ca6-4289-b44b-c6583f2c5f6c
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /fuzzyng?ed=2048
+      headers:
+        Host: 
+  - name: "🇯🇵JP-103.75.118.27-8585"
     type: ss
-    server: 34.217.75.169
-    port: 443
-    cipher: aes-256-cfb
-    password: amazonskr05
-  - name: "🇷🇺RU-31.172.67.43-9720"
-    type: ss
-    server: 31.172.67.43
-    port: 443
-    cipher: aes-256-cfb
-    password: asdKkaskJKfnsa
-  - name: "🇦🇱AL-31.171.153.181-9721"
-    type: ss
-    server: 31.171.153.181
+    server: 103.75.118.27
     port: 989
     cipher: aes-256-cfb
     password: f8f7aCzcPKbsF8p3
-  - name: "🇨🇦CA-3.96.217.9-9722"
+  - name: "🇭🇰HK-103.234.53.23-8586"
     type: trojan
-    server: 3.96.217.9
-    port: 22222
-    password: telegram-id-directvpn
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇬🇧GB-3.8.123.26-9723"
-    type: trojan
-    server: 3.8.123.26
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇬🇧GB-3.8.123.26-9725"
-    type: trojan
-    server: 3.8.123.26
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇮🇪IE-3.252.69.131-9726"
-    type: trojan
-    server: 3.252.69.131
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇮🇪IE-3.249.15.72-9728"
-    type: trojan
-    server: 3.249.15.72
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇮🇪IE-3.249.15.72-9730"
-    type: trojan
-    server: 3.249.15.72
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇺🇸US-3.21.104.170-9731"
-    type: trojan
-    server: 3.21.104.170
-    port: 22222
-    password: telegram-id-directvpn
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.123.22.69-9732"
-    type: trojan
-    server: 3.123.22.69
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.123.22.69-9734"
-    type: trojan
-    server: 3.123.22.69
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.123.128.240-9737"
-    type: trojan
-    server: 3.123.128.240
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.123.128.240-9739"
-    type: trojan
-    server: 3.123.128.240
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.120.187.229-9740"
-    type: trojan
-    server: 3.120.187.229
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇩🇪DE-3.120.187.229-9742"
-    type: trojan
-    server: 3.120.187.229
-    port: 22222
-    password: telegram-id-privatevpns
-    udp: true
-    sni: trj.rollingnext.co.uk
-  - name: "🇺🇸US-23.94.122.66-9744"
-    type: trojan
-    server: 23.94.122.66
-    port: 38505
-    password: dTjHHw2kDE
+    server: 103.234.53.23
+    port: 50014
+    password: 73658d71-be45-4495-bc3e-e69d36ce73b5
     udp: true
     sni: telewebion.com
-  - name: "🇸🇨SC-23.92.127.134-9745"
+  - name: "🇸🇬SG-103.172.116.79-8614"
     type: ss
-    server: 23.92.127.134
-    port: 989
-    cipher: aes-256-cfb
-    password: f8f7aCzcPKbsF8p3
-  - name: "🇸🇨SC-23.92.127.133-9746"
-    type: ss
-    server: 23.92.127.133
-    port: 989
-    cipher: aes-256-cfb
-    password: f8f7aCzcPKbsF8p3
-  - name: "🇦🇺AU-23.26.239.163-9747"
-    type: vmess
-    server: 23.26.239.163
-    port: 18420
-    uuid: 65578c09-f23e-49cc-abee-4ad2a1850f9a
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇦🇺AU-23.26.239.163-9749"
-    type: vmess
-    server: 23.26.239.163
-    port: 18420
-    uuid: 65578c09-f23e-49cc-abee-4ad2a1850f9a
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🏁RELAY-23.227.60.184-9750"
-    type: vmess
-    server: 23.227.60.184
-    port: 2096
-    uuid: 73376c70-3108-11ee-9710-1239d0255272
-    alterId: 0
-    cipher: auto
-    network: grpc
-    tls: true
-  - name: "🇺🇸US-23.225.33.173-9751"
-    type: vmess
-    server: 23.225.33.173
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/1685877796747
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.224.255.248-9752"
-    type: vmess
-    server: 23.224.255.248
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/1688289359107
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.224.110.184-9753"
-    type: vmess
-    server: 23.224.110.184
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/080712342310
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.224.110.184-9755"
-    type: vmess
-    server: 23.224.110.184
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/080712342310
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.224.110.183-9756"
-    type: vmess
-    server: 23.224.110.183
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/080712342310
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.224.110.183-9758"
-    type: vmess
-    server: 23.224.110.183
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/080712342310
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.224.110.182-9759"
-    type: vmess
-    server: 23.224.110.182
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /path/080712342310
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.108.100.103-9761"
-    type: vmess
-    server: 23.108.100.103
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /footers
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.108.100.101-9762"
-    type: vmess
-    server: 23.108.100.101
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /footers
-      headers:
-        Host: 
-  - name: "🇺🇸US-23.108.100.101-9764"
-    type: vmess
-    server: 23.108.100.101
-    port: 443
-    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-    alterId: 64
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /footers
-      headers:
-        Host: 
-  - name: "🇭🇰HK-218.255.149.45-9766"
-    type: vmess
-    server: 218.255.149.45
-    port: 80
-    uuid: 4a75c3ba-f2e9-11ed-bf1b-f23c91369f2d
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇵🇱PL-217.30.10.70-9768"
-    type: ss
-    server: 217.30.10.70
+    server: 103.172.116.79
     port: 9044
     cipher: aes-256-cfb
     password: KBGjZYcy4SyRShmA
-  - name: "🇵🇱PL-217.30.10.68-9769"
+  - name: "🇻🇳VN-103.163.218.2-8615"
     type: ss
-    server: 217.30.10.68
-    port: 9057
+    server: 103.163.218.2
+    port: 989
     cipher: aes-256-cfb
-    password: wjTugX3ZtHMB9c3Z
-  - name: "🇵🇱PL-217.30.10.68-9770"
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇵🇰PK-103.125.147.48-8616"
     type: ss
-    server: 217.30.10.68
-    port: 9038
-    cipher: aes-256-cfb
-    password: gYCYXfkUQEs2TaJQ
-  - name: "🇵🇱PL-217.30.10.68-9771"
-    type: ss
-    server: 217.30.10.68
-    port: 9000
-    cipher: aes-256-cfb
-    password: a3GFYt36Sm82Vys9
-  - name: "🇵🇱PL-217.30.10.68-9772"
-    type: ss
-    server: 217.30.10.68
-    port: 9010
-    cipher: aes-256-cfb
-    password: f63gg8EruDnUrmz4
-  - name: "🇵🇱PL-217.30.10.68-9773"
-    type: ss
-    server: 217.30.10.68
-    port: 9019
-    cipher: aes-256-cfb
-    password: GA9KzeEgvfxNrgmM
-  - name: "🇵🇱PL-217.30.10.68-9774"
-    type: ss
-    server: 217.30.10.68
-    port: 9007
-    cipher: aes-256-cfb
-    password: kSPmvwdFzGMMW5pY
-  - name: "🇵🇱PL-217.30.10.68-9775"
-    type: ss
-    server: 217.30.10.68
-    port: 9045
-    cipher: aes-256-cfb
-    password: Lp27rqyJq72bZsqX
-  - name: "🇵🇱PL-217.30.10.68-9776"
-    type: ss
-    server: 217.30.10.68
-    port: 9011
-    cipher: aes-256-cfb
-    password: M3t2ZEQcMGRWBjRa
-  - name: "🇵🇱PL-217.30.10.68-9777"
-    type: ss
-    server: 217.30.10.68
-    port: 9079
-    cipher: aes-256-cfb
-    password: TPqX8edgbAURcAMb
-  - name: "🇵🇱PL-217.30.10.68-9778"
-    type: ss
-    server: 217.30.10.68
-    port: 9027
-    cipher: aes-256-cfb
-    password: EXN3S3eQpjE7EJu8
-  - name: "🇵🇱PL-217.30.10.68-9779"
-    type: ss
-    server: 217.30.10.68
-    port: 9043
-    cipher: aes-256-cfb
-    password: HSZuyJQcWe8dxNdF
-  - name: "🇵🇱PL-217.30.10.68-9780"
-    type: ss
-    server: 217.30.10.68
-    port: 9073
-    cipher: aes-256-cfb
-    password: daFYagqDdBdA6VTX
-  - name: "🇵🇱PL-217.30.10.68-9781"
-    type: ss
-    server: 217.30.10.68
-    port: 9033
-    cipher: aes-256-cfb
-    password: UTJA57ypk2XKQpnm
-  - name: "🇵🇱PL-217.30.10.68-9782"
-    type: ss
-    server: 217.30.10.68
-    port: 9031
-    cipher: aes-256-cfb
-    password: BwcAUZk8hUFAkDGN
-  - name: "🇵🇱PL-217.30.10.68-9783"
-    type: ss
-    server: 217.30.10.68
-    port: 9014
-    cipher: aes-256-cfb
-    password: KnJGad3FqTvjqbaX
-  - name: "🇵🇱PL-217.30.10.68-9784"
-    type: ss
-    server: 217.30.10.68
-    port: 9026
-    cipher: aes-256-cfb
-    password: QWDDvVE9npNurQfA
-  - name: "🇵🇱PL-217.30.10.68-9785"
-    type: ss
-    server: 217.30.10.68
-    port: 9093
-    cipher: aes-256-cfb
-    password: wfLC2y7rzZyCmuyt
-  - name: "🇵🇱PL-217.30.10.68-9786"
-    type: ss
-    server: 217.30.10.68
-    port: 9018
-    cipher: aes-256-cfb
-    password: fG2artUmHfNT2cX7
-  - name: "🇵🇱PL-217.30.10.68-9787"
-    type: ss
-    server: 217.30.10.68
-    port: 9070
-    cipher: aes-256-cfb
-    password: bf7v334KKDV3YDhH
-  - name: "🇵🇱PL-217.30.10.68-9788"
-    type: ss
-    server: 217.30.10.68
-    port: 9001
-    cipher: aes-256-cfb
-    password: UkXRsXvR6buDMG2Y
-  - name: "🇵🇱PL-217.30.10.68-9789"
-    type: ss
-    server: 217.30.10.68
-    port: 9097
-    cipher: aes-256-cfb
-    password: Sn5B7jTqr76aCJT8
-  - name: "🇵🇱PL-217.30.10.68-9790"
-    type: ss
-    server: 217.30.10.68
-    port: 9053
-    cipher: aes-256-cfb
-    password: SBM7R883jBmnqe6C
-  - name: "🇵🇱PL-217.30.10.68-9791"
-    type: ss
-    server: 217.30.10.68
-    port: 9006
-    cipher: aes-256-cfb
-    password: FAdUvMJUq5vDgKEq
-  - name: "🇸🇬SG-217.197.161.138-9792"
-    type: ss
-    server: 217.197.161.138
-    port: 805
+    server: 103.125.147.48
+    port: 51348
     cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-9793"
-    type: ss
-    server: 217.197.161.138
-    port: 811
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-9794"
-    type: ss
-    server: 217.197.161.138
-    port: 807
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-9795"
-    type: ss
-    server: 217.197.161.138
-    port: 802
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.138-9797"
-    type: ss
-    server: 217.197.161.138
-    port: 804
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-9799"
-    type: ss
-    server: 217.197.161.136
-    port: 803
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-9800"
-    type: ss
-    server: 217.197.161.136
-    port: 806
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-9801"
-    type: ss
-    server: 217.197.161.136
-    port: 808
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-9802"
-    type: ss
-    server: 217.197.161.136
-    port: 805
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-9803"
-    type: ss
-    server: 217.197.161.136
-    port: 809
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-9804"
-    type: ss
-    server: 217.197.161.136
-    port: 801
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇸🇬SG-217.197.161.136-9805"
-    type: ss
-    server: 217.197.161.136
-    port: 807
-    cipher: chacha20-ietf-poly1305
-    password: G!yBwPWH3Vao
-  - name: "🇫🇷FR-217.182.76.202-9806"
+    password: qe6peFG54F9n4u3x3
+  - name: "🇺🇸_机场推荐:dafei.de_美国_04"
     type: vmess
-    server: 217.182.76.202
-    port: 443
-    uuid: 2e68015f-a8b2-4893-a7a3-4edb19b178d9
+    server: 158.173.6.208
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
     tls: true
-    ws-opts:
-      path: /
-      headers:
-        Host: 
-  - name: "🇪🇸ES-212.227.146.33-9807"
+  - name: "🇺🇸_机场推荐:dafei.de_美国_05"
+    type: vmess
+    server: 173.232.182.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_06"
+    type: vmess
+    server: 173.232.182.114
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_10"
+    type: vmess
+    server: 76.9.109.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_11"
+    type: vmess
+    server: 173.232.182.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_12"
+    type: vmess
+    server: 40.27.216.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_13"
+    type: vmess
+    server: 185.122.130.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_14"
+    type: vmess
+    server: 185.122.130.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 15"
     type: ss
-    server: 212.227.146.33
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: GvsjQ0OZ5nGQXDGfzfWZf5
-  - name: "🇦🇹AT-212.113.106.243-9808"
+    server: 185.122.130.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸_机场推荐:dafei.de_美国_16"
+    type: vmess
+    server: 76.9.109.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_17"
+    type: vmess
+    server: 185.215.133.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_18"
+    type: vmess
+    server: 176.126.194.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 19"
     type: ss
-    server: 212.113.106.243
-    port: 13022
-    cipher: chacha20-ietf-poly1305
-    password: w5drAL7PfCIwQ2ycUuoDsV2Ls
-  - name: "🇦🇹AT-212.113.106.243-9809"
-    type: ss
-    server: 212.113.106.243
-    port: 12949
-    cipher: chacha20-ietf-poly1305
-    password: P2zxXPewlV3BlfqqYiSthvtLc
-  - name: "🇬🇧GB-212.102.53.196-9813"
-    type: ss
-    server: 212.102.53.196
-    port: 443
-    cipher: aes-128-gcm
-    password: shadowsocks
-  - name: "🇨🇿CZ-212.102.38.88-9814"
-    type: ss
-    server: 212.102.38.88
-    port: 443
-    cipher: aes-256-cfb
-    password: asdKkaskJKfnsa
-  - name: "🇨🇿CZ-212.102.38.41-9815"
-    type: ss
-    server: 212.102.38.41
-    port: 443
-    cipher: aes-256-cfb
-    password: asdKkaskJKfnsa
-  - name: "🇩🇪DE-209.250.236.93-9816"
-    type: trojan
-    server: 209.250.236.93
-    port: 443
-    password: Cl150MQWlG
+    server: 185.122.130.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸_机场推荐:dafei.de_美国_20"
+    type: vmess
+    server: 173.232.182.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_机场推荐:dafei.de_美国_21"
+    type: vmess
+    server: 76.9.109.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇪_机场推荐:dafei.de_比利时_01"
+    type: vmess
+    server: 82.152.192.45
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇪_机场推荐:dafei.de_比利时_03"
+    type: vmess
+    server: 188.191.111.58
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇪 机场推荐:dafei.de 比利时 05"
+    type: vless
+    server: 188.191.111.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
-    sni: irancell-ir-4.mmdruby13.store
-  - name: "🇺🇸US-206.168.190.219-9817"
-    type: trojan
-    server: 206.168.190.219
-    port: 8443
-    password: 1d4ddd40-3134-11ee-8623-1239d0255272
+  - name: "🇮🇹_机场推荐:dafei.de_意大利_01"
+    type: vmess
+    server: 202.50.253.141
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 02"
+    type: ss
+    server: 202.50.253.135
+    port: 2999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇮🇹_机场推荐:dafei.de_意大利_03"
+    type: vmess
+    server: 185.164.175.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇮🇹_机场推荐:dafei.de_意大利_04"
+    type: vmess
+    server: 185.164.175.133
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇮🇹 机场推荐:dafei.de 意大利 06"
+    type: vless
+    server: 202.50.253.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
-    sni: ba24.ir
-  - name: "🇺🇸US-206.168.190.218-9818"
-    type: vmess
-    server: 206.168.190.218
-    port: 2087
-    uuid: 68bd0ca0-3131-11ee-b032-205c6d5f5d78
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /V2RayyNGvpn
-      headers:
-        Host: 
-  - name: "🇺🇸US-206.168.190.218-9819"
-    type: vmess
-    server: 206.168.190.218
-    port: 2083
-    uuid: dadc15c0-3169-11ee-b437-205c6d5f5d78
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /V2RayyNGvpn
-      headers:
-        Host: 
-  - name: "🇺🇸US-205.134.180.151-9821"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 01"
     type: ss
-    server: 205.134.180.151
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: 5cp9Z3iWnJZ2
-  - name: "🇺🇸US-205.134.180.147-9822"
+    server: 151.242.31.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇩🇪 机场推荐:dafei.de 德国 02"
     type: ss
-    server: 205.134.180.147
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: 9Bvkw5aupNy8
-  - name: "🇺🇸US-205.134.180.145-9823"
+    server: 151.242.31.198
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇩🇪_机场推荐:dafei.de_德国_03"
+    type: vmess
+    server: 64.204.147.197
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_机场推荐:dafei.de_德国_04"
+    type: vmess
+    server: 151.242.31.141
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 05"
     type: ss
-    server: 205.134.180.145
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: hgLCgfLRgB6d
-  - name: "🇺🇸US-205.134.180.143-9824"
+    server: 151.242.31.180
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇩🇪_机场推荐:dafei.de_德国_06"
+    type: vmess
+    server: 151.242.31.98
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 07"
     type: ss
-    server: 205.134.180.143
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: R9Xc4dHXGv3c
-  - name: "🇺🇸US-205.134.180.137-9825"
+    server: 151.242.31.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇩🇪_机场推荐:dafei.de_德国_08"
+    type: vmess
+    server: 64.204.147.249
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_机场推荐:dafei.de_德国_09"
+    type: vmess
+    server: 87.86.210.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 11"
     type: ss
-    server: 205.134.180.137
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: g13S7doXar0A
-  - name: "🏁RELAY-203.34.80.107-9826"
+    server: 151.242.31.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇩🇪_机场推荐:dafei.de_德国_12"
     type: vmess
-    server: 203.34.80.107
-    port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+    server: 151.242.31.188
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
     tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.34.80.107-9827"
+  - name: "🇩🇪_机场推荐:dafei.de_德国_13"
     type: vmess
-    server: 203.34.80.107
-    port: 443
-    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+    server: 151.242.31.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
     tls: true
-    ws-opts:
-      path: /wss13889
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.28.8.207-9828"
+  - name: "🇩🇪_机场推荐:dafei.de_德国_14"
     type: vmess
-    server: 203.28.8.207
+    server: 151.242.31.179
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_机场推荐:dafei.de_德国_15"
+    type: vmess
+    server: 151.242.31.96
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_机场推荐:dafei.de_德国_16"
+    type: vmess
+    server: 64.204.147.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_机场推荐:dafei.de_德国_17"
+    type: vmess
+    server: 151.242.31.159
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_机场推荐:dafei.de_德国_18"
+    type: vmess
+    server: 64.204.147.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_机场推荐:dafei.de_德国_19"
+    type: vmess
+    server: 151.242.31.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 20"
+    type: vless
+    server: 170.62.194.102
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 21"
+    type: vless
+    server: bsay.de
+    port: 443
+    uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e
+    udp: true
+    tls: true
+    servername: bsay.de
+  - name: "🇩🇪 机场推荐:dafei.de 德国 22"
+    type: vless
+    server: leviko-sg4106.shopingggg.ir
+    port: 443
+    uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e
+    udp: true
+    tls: true
+    servername: bsay.de
+  - name: "🇩🇪_机场推荐:dafei.de_德国_23"
+    type: vmess
+    server: 151.242.31.87
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 29"
+    type: vless
+    server: 64.204.147.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+  - name: "🇸🇪_机场推荐:dafei.de_瑞典_01"
+    type: vmess
+    server: 151.247.88.89
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇸🇪 机场推荐:dafei.de 瑞典 04"
+    type: vless
+    server: 144.31.179.135
     port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.24.103.45-9829"
-    type: vmess
-    server: 203.24.103.45
+    uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 01"
+    type: vless
+    server: 138.16.160.132
     port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+    uuid: Fluffy_VPN-IrUwcGXw
+    udp: true
+  - name: "🇳🇱_机场推荐:dafei.de_荷兰_04"
+    type: vmess
+    server: 82.23.165.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
     tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.26-9830"
+  - name: "🇳🇱_机场推荐:dafei.de_荷兰_05"
     type: vmess
-    server: 203.23.106.26
+    server: 188.221.171.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 10"
+    type: vless
+    server: 138.16.185.27
     port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+    uuid: Fluffy_VPN-31IiMnqX
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 11"
+    type: vless
+    server: foriran.captain-na.com
+    port: 49448
+    uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 12"
+    type: vless
+    server: aws.qorvhex.loc.cc
+    port: 26160
+    uuid: 83faab30-4158-4a21-9594-ecc0fda3f9fe
+    udp: true
+    tls: true
+    servername: aws.qorvhex.loc.cc
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 13"
+    type: trojan
+    server: nl42.x8lab.org
+    port: 9443
+    password: rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n
+    udp: true
+    sni: patch.8ipgames.net
+  - name: "🇦🇹_机场推荐:dafei.de_奥地利_01"
+    type: vmess
+    server: 82.110.60.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
     tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.26-9832"
+  - name: "🇨🇦_机场推荐:dafei.de_加拿大_01"
     type: vmess
-    server: 203.23.106.26
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
+    server: 178.93.212.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
     tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.26-9834"
+  - name: "🇨🇦 机场推荐:dafei.de 加拿大 02"
+    type: ss
+    server: 178.93.212.63
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇨🇦 机场推荐:dafei.de 加拿大 03"
+    type: ss
+    server: 178.93.212.198
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇨🇦 机场推荐:dafei.de 加拿大 04"
+    type: vless
+    server: 178.93.212.106
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+  - name: "🇲🇽 机场推荐:dafei.de 墨西哥 01"
+    type: ss
+    server: 151.242.20.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇲🇽 机场推荐:dafei.de 墨西哥 02"
+    type: ss
+    server: 151.242.20.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇳🇴_机场推荐:dafei.de_挪威_01"
     type: vmess
-    server: 203.23.106.26
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
+    server: 84.75.165.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
     tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.157-9837"
-    type: vmess
-    server: 203.23.106.157
+  - name: "🇷🇺 机场推荐:dafei.de 俄罗斯 01"
+    type: vless
+    server: 82.147.74.6
     port: 443
-    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-    alterId: 0
-    cipher: auto
-    network: ws
+    uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
+    udp: true
     tls: true
-    ws-opts:
-      path: /wss13889
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.106.157-9838"
-    type: vmess
-    server: 203.23.106.157
+    servername: cdn-3.musicboss.eu
+  - name: "🇨🇭 机场推荐:dafei.de 瑞士 02"
+    type: vless
+    server: ch2.skskks.top
+    port: 8010
+    uuid: 43875cea-4940-4e9c-8362-b3858171968f
+    udp: true
+    tls: true
+    servername: ch2.skskks.top
+  - name: "🇪🇸 机场推荐:dafei.de 西班牙 01"
+    type: vless
+    server: es1.efv.me
     port: 443
-    uuid: c13277ce-cda6-4d01-cedc-1e3605a0eb72
-    alterId: 0
-    cipher: auto
-    network: ws
+    uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+    udp: true
     tls: true
-    ws-opts:
-      path: /12796
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.45-9839"
-    type: vmess
-    server: 203.23.104.45
+    servername: es1.efv.me
+  - name: "🇵🇱 机场推荐:dafei.de 波兰 01"
+    type: vless
+    server: dc56f0g.pl6.hopnode.icu
     port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    udp: true
+  - name: "🇫🇮 机场推荐:dafei.de 芬兰 01"
+    type: vless
+    server: moadab-bash-lashi.dunnexa.ir
+    port: 2096
+    uuid: 76603821-674f-4381-9cac-6c1d69d01d76
+    udp: true
     tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.242-9840"
-    type: vmess
-    server: 203.23.104.242
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.242-9842"
-    type: vmess
-    server: 203.23.104.242
-    port: 2053
-    uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /?ed=2048
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.222-9844"
-    type: vmess
-    server: 203.23.104.222
+    servername: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+  - name: "🇷🇺248987 | ⚡️Telegram = t.me/S..."
+    type: hysteria2
+    server: 84.38.185.57
     port: 443
-    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /wss51068
-      headers:
-        Host: 
-  - name: "🏁RELAY-203.23.104.190-9845"
-    type: vmess
-    server: 203.23.104.190
+    password: 1798449136
+    udp: true
+  - name: "@meliproxyy"
+    type: hysteria2
+    server: dl.shayanshopsoftnew.ir
+    port: 27822
+    password: 55sr4jfcmwvaddh4
+    udp: true
+  - name: "@vmesskhodam"
+    type: hysteria2
+    server: us-super.accuratenetworkchecker.ir
+    port: 37842
+    password: StableInternet
+    udp: true
+  - name: "@VPsave #1"
+    type: hysteria2
+    server: 48.102.166.185
     port: 443
-    uuid: 1af4ba3d-e60f-4f83-b38b-23fc181f676d
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    ws-opts:
-      path: /11201
-      headers:
-        Host: 
-  - name: "🇳🇱NL-199.247.30.45-9846"
-    type: vmess
-    server: 199.247.30.45
+    password: aa1277571258a76e3274aa6bb30e38aa
+    udp: true
+  - name: "@OutlineReleasedKey #2"
+    type: hysteria2
+    server: 66.90.116.144
+    port: 443
+    password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+    udp: true
+  - name: "@OutlineReleasedKey #4"
+    type: hysteria2
+    server: 66.90.116.144
+    port: 443
+    password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+    udp: true
+  - name: "🇸🇬[www.v2nodes.com] vless-SG"
+    type: vless
+    server: 104.26.13.31
     port: 8080
-    uuid: ca80451e-768a-469f-9913-57a27268fd70
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 
+    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+    udp: true
+  - name: "🇨🇭[www.v2nodes.com] vless-CH-1..."
+    type: vless
+    server: 82.153.233.70
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
