@@ -1,156 +1,293 @@
 proxies:
-  - name: "🇲🇽_墨西哥_|_MEX"
-    type: vmess
-    server: 151.242.20.24
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇳🇬 尼日利亚 | NGA"
-    type: trojan
-    server: 152.175.12.244
-    port: 55619
-    password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
-    udp: true
-    sni: www.biliimg.com
-  - name: "🇳🇱 荷兰 | NLD"
-    type: vless
-    server: 201.34.142.108
-    port: 443
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-    udp: true
-    tls: true
-    servername: 201.34.142.108
-  - name: "🇳🇱 荷兰 | NLD"
-    type: vless
-    server: renderer-bridge-1-707.mirra.now
-    port: 443
-    uuid: f0797a52-285f-4ef0-98fe-4f24da9cd2d4
-    udp: true
-    tls: true
-    servername: renderer-bridge-1-707.mirra.now
-  - name: "🇳🇱 荷兰 | NLD"
-    type: vless
-    server: 717252g.nl8.h1clayd.click
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-  - name: "🇳🇱 荷兰 | NLD"
-    type: trojan
-    server: 152.175.12.244
-    port: 55619
-    password: 8593e577-fcb1-482d-8f36-33ce460f6ed9
-    udp: true
-    sni: www.biliimg.com
-  - name: "🇳🇴 挪威 | NOR"
-    type: trojan
-    server: 152.175.12.244
-    port: 55619
-    password: 4e9ba37c-f557-4f30-9603-7be27810b617
-    udp: true
-    sni: www.biliimg.com
-  - name: "🇵🇱 波兰 | POL"
-    type: vless
-    server: 5852aax.pl7.fernpath.top
-    port: 443
-    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-    udp: true
-  - name: "🇵🇱 波兰 | POL"
-    type: trojan
-    server: 152.175.12.244
-    port: 55619
-    password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
-    udp: true
-    sni: www.biliimg.com
-  - name: "🇷🇺 俄罗斯 | RUS"
-    type: vless
-    server: 48.102.218.208
-    port: 2086
-    uuid: e15cf973-ea3f-4414-8872-47e886354356
-    udp: true
-  - name: "🇸🇪 瑞典 | SWE"
-    type: vless
-    server: vpnosiris-id-3.avngshop.ir
-    port: 443
-    uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
-    udp: true
-    tls: true
-    servername: office.net
-  - name: "🇸🇪_瑞典_|_SWE"
-    type: vmess
-    server: 151.247.88.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇸🇪 瑞典 | SWE"
-    type: vless
-    server: 151.247.88.34
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-  - name: "🇺🇸 美国 | USA"
+  - name: "🇩🇪 德国 | DEU #9"
     type: ss
-    server: 158.173.4.9
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸 美国 | USA"
+    server: 34.242.86.74
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs=
+  - name: "🇩🇪 德国 | DEU #10"
     type: vless
-    server: 68.67.199.241
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    server: 104.25.240.209
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     udp: true
-  - name: "🇺🇸_美国_|_USA"
-    type: vmess
-    server: 76.9.109.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
     tls: true
-  - name: "🇺🇸_美国_|_USA"
+    servername: xx.jimobenpao.com
+  - name: "🇩🇪 德国 | DEU #11"
+    type: vless
+    server: 172.67.67.89
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇰🇷 韩国 | KOR #1"
+    type: hysteria2
+    server: 52.79.200.27
+    port: 443
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    udp: true
+  - name: "🇳🇱 荷兰 | NLD #1"
+    type: vless
+    server: 212.2.34.190
+    port: 443
+    uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+    udp: true
+    tls: true
+    servername: 3f5607t.nl16.dunmore.icu
+  - name: "🇳🇱 荷兰 | NLD #2"
+    type: vless
+    server: cf.0sm.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇳🇱 荷兰 | NLD #3"
+    type: vless
+    server: 104.21.83.94
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇳🇱 荷兰 | NLD #5"
+    type: vless
+    server: foriran.captain-na.com
+    port: 49448
+    uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+    udp: true
+    tls: true
+    servername: www.cloudflare.com
+  - name: "🇸🇪 瑞典 | SWE #1"
+    type: vless
+    server: 153.56.231.178
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+  - name: "🇸🇪 瑞典 | SWE #2"
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+  - name: "🇸🇬 新加坡 | SGP #1"
+    type: vless
+    server: 172.64.152.138
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇸🇬 新加坡 | SGP #2"
+    type: ss
+    server: 13.229.94.83
+    port: 8443
+    cipher: chacha20-ietf-poly1305
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  - name: "🇸🇬 新加坡 | SGP #3"
+    type: vless
+    server: 188.164.248.18
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇸🇬 新加坡 | SGP #4"
+    type: vless
+    server: www.wto.org
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇸🇬 新加坡 | SGP #5"
+    type: vless
+    server: 172.64.151.178
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇸🇬 新加坡 | SGP #6"
+    type: hysteria2
+    server: 13.229.94.83
+    port: 443
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    udp: true
+  - name: "🇸🇬 新加坡 | SGP #7"
+    type: vless
+    server: 104.18.37.154
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #1"
+    type: vless
+    server: bestcf.030101.xyz
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸_美国_|_USA_2"
     type: vmess
-    server: 76.9.109.35
+    server: 188.208.48.8
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇺🇸 美国 | USA"
-    type: ss
-    server: 40.27.216.36
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇺🇸_美国_|_USA"
+  - name: "🇺🇸 美国 | USA #3"
+    type: vless
+    server: 104.18.93.7
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #4"
+    type: vless
+    server: 162.159.237.72
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸_美国_|_USA_6"
     type: vmess
-    server: 76.9.109.80
+    server: 188.208.48.17
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇻🇳 越南 | VNM"
+  - name: "🇺🇸 美国 | USA #8"
     type: vless
-    server: 103.162.14.250
-    port: 25272
-    uuid: f592a058-bfb6-447e-b849-fd169b65b301
+    server: www.pcmag.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     udp: true
-  - name: "🇿🇦 南非 | ZAF"
-    type: trojan
-    server: 152.175.12.244
-    port: 55619
-    password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #9"
+    type: vless
+    server: www.price.com.hk
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     udp: true
-    sni: www.biliimg.com
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #10"
+    type: ss
+    server: 216.106.176.112
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸 美国 | USA #11"
+    type: vless
+    server: 104.18.125.141
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #12"
+    type: vless
+    server: 104.17.157.168
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #13"
+    type: vless
+    server: 104.17.136.107
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #14"
+    type: vless
+    server: 104.18.99.69
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #15"
+    type: vless
+    server: 104.17.31.117
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #16"
+    type: vless
+    server: 173.245.49.24
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #17"
+    type: vless
+    server: www.fiverr.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇺🇸 美国 | USA #18"
+    type: ss
+    server: 188.208.48.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸 美国 | USA #19"
+    type: vless
+    server: quasarzone.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    udp: true
+    tls: true
+    servername: xx.jimobenpao.com
+  - name: "🇧🇷_巴西_|_BRA_#6"
+    type: vmess
+    server: 151.244.213.62
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_美国_|_USA_#2"
+    type: vmess
+    server: 188.208.48.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇺🇸_美国_|_USA_#5"
+    type: vmess
+    server: 188.208.48.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
   - name: "未知 SS-01 | free-nodes"
     type: ss
     server: 202.50.253.81
