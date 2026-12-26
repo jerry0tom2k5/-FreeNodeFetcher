@@ -1,598 +1,832 @@
 proxies:
-  - name: "🇺🇸 机场推荐:dafei.de 美国 57"
-    type: vless
-    server: us1.relaysurf.icu
-    port: 8443
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    udp: true
-    tls: true
-    servername: us1.relaysurf.icu
-  - name: "🇺🇸 机场推荐:dafei.de 美国 65"
-    type: vless
-    server: 112.121.184.194
-    port: 10002
-    uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
-    udp: true
-  - name: "🇺🇸_机场推荐:dafei.de_美国_68"
-    type: vmess
-    server: 40.27.216.51
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇺🇸 机场推荐:dafei.de 美国 70"
-    type: vless
-    server: 5.161.18.186
-    port: 443
-    uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 12"
-    type: vless
-    server: 13.141.51.162
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 26"
-    type: vless
-    server: 164.5.225.144
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 28"
-    type: vless
-    server: 150.251.142.38
-    port: 8443
-    uuid: ca4edf7b-ae98-46c3-8e80-43aa87e10481
-    udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 29"
-    type: vless
-    server: 138.16.185.27
-    port: 443
-    uuid: Fluffy_VPN-31IiMnqX
-    udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 06"
-    type: trojan
-    server: sclass-c2.catcat321.com
-    port: 20003
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-    udp: true
-    sni: sclass-c2.catcat321.com
-  - name: "🇩🇪_机场推荐:dafei.de_德国_14"
-    type: vmess
-    server: 151.242.31.105
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 15"
-    type: vless
-    server: 170.62.194.103
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 16"
-    type: vless
-    server: de1.relaysurf.icu
-    port: 8443
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    udp: true
-    tls: true
-    servername: de1.relaysurf.icu
-  - name: "🇩🇪 机场推荐:dafei.de 德国 17"
-    type: vless
-    server: de3.relaysurf.icu
-    port: 8443
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    udp: true
-    tls: true
-    servername: de3.relaysurf.icu
-  - name: "🇩🇪 机场推荐:dafei.de 德国 18"
+  - name: "🇭🇷HR-46.183.184.61-8207"
     type: ss
-    server: 18.135.28.130
+    server: 46.183.184.61
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇹🇷TR-45.94.169.142-8208"
+    type: vmess
+    server: 45.94.169.142
     port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 19"
+    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+    alterId: 0
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /wss13889
+      headers:
+        Host: 
+  - name: "🇷🇺RU-45.89.52.66-8209"
     type: ss
-    server: 18.170.86.246
-    port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 20"
-    type: vless
-    server: 45.150.36.56
-    port: 8443
-    uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-    udp: true
-  - name: "🇸🇪 机场推荐:dafei.de 瑞典 03"
-    type: vless
-    server: vpnosiris-id-1.avngshop.ir
-    port: 443
-    uuid: 3f1382ee-c2a4-5fb3-7632-0bcfa694e581
-    udp: true
-    tls: true
-    servername: office.net
-  - name: "🇸🇪 机场推荐:dafei.de 瑞典 04"
-    type: vless
-    server: vpnosiris-id-3.avngshop.ir
-    port: 443
-    uuid: 3f1382ee-c2a4-5fb3-7632-0bcfa694e581
-    udp: true
-    tls: true
-    servername: office.net
-  - name: "🇮🇹_机场推荐:dafei.de_意大利_02"
+    server: 45.89.52.66
+    port: 9043
+    cipher: aes-256-cfb
+    password: HSZuyJQcWe8dxNdF
+  - name: "🇷🇺RU-45.89.52.66-8210"
+    type: ss
+    server: 45.89.52.66
+    port: 9042
+    cipher: aes-256-cfb
+    password: S7KwUu7yBy58S3Ga
+  - name: "🇷🇺RU-45.89.52.66-8211"
+    type: ss
+    server: 45.89.52.66
+    port: 9041
+    cipher: aes-256-cfb
+    password: U6qnYRhfyDmn8sgn
+  - name: "🇷🇺RU-45.89.52.66-8212"
+    type: ss
+    server: 45.89.52.66
+    port: 9040
+    cipher: aes-256-cfb
+    password: p9z5BVADH2YFs3MN
+  - name: "🇷🇺RU-45.89.52.66-8213"
+    type: ss
+    server: 45.89.52.66
+    port: 9037
+    cipher: aes-256-cfb
+    password: TN2YqghxeFDKZfLU
+  - name: "🇷🇺RU-45.89.52.66-8214"
+    type: ss
+    server: 45.89.52.66
+    port: 9031
+    cipher: aes-256-cfb
+    password: BwcAUZk8hUFAkDGN
+  - name: "🇬🇧GB-45.86.8.6-8215"
     type: vmess
-    server: 202.50.253.69
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    server: 45.86.8.6
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/1689935243027
+      headers:
+        Host: 
+  - name: "🇬🇧GB-45.86.8.117-8216"
+    type: vmess
+    server: 45.86.8.117
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/1689935243027
+      headers:
+        Host: 
+  - name: "🇬🇧GB-45.86.8.117-8217"
+    type: vmess
+    server: 45.86.8.117
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/1689767805929
+      headers:
+        Host: 
+  - name: "🏁RELAY-45.85.119.207-8218"
+    type: vmess
+    server: 45.85.119.207
+    port: 443
+    uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
     alterId: 0
     cipher: auto
-    network: tcp
+    network: ws
     tls: true
-  - name: "🇮🇹_机场推荐:dafei.de_意大利_04"
+    ws-opts:
+      path: /wss51068
+      headers:
+        Host: 
+  - name: "🇦🇺AU-45.79.238.129-8219"
+    type: ss
+    server: 45.79.238.129
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: YUWX6COLZYmaHlUGiKwDaN
+  - name: "🇩🇪DE-45.76.88.37-8221"
     type: vmess
-    server: 202.50.253.96
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    server: 45.76.88.37
+    port: 2053
+    uuid: 4134efe7-d935-416c-c2cc-24943e4a80ca
     alterId: 0
     cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇵🇱 机场推荐:dafei.de 波兰 03"
-    type: vless
-    server: pl1.relayhub.icu
-    port: 8443
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    udp: true
-    tls: true
-    servername: pl1.relayhub.icu
-  - name: "🇵🇱 机场推荐:dafei.de 波兰 04"
-    type: vless
-    server: 31.77.56.141
-    port: 8443
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    udp: true
-    tls: true
-    servername: pl2.relaysurf.icu
-  - name: "🇨🇦 机场推荐:dafei.de 加拿大 09"
-    type: vless
-    server: 178.93.212.214
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-  - name: "🇲🇽_机场推荐:dafei.de_墨西哥_01"
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇩🇪DE-45.76.88.37-8222"
     type: vmess
-    server: 151.242.20.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    server: 45.76.88.37
+    port: 2087
+    uuid: d5350465-ab63-4d30-ebda-5cbe0751cbd6
     alterId: 0
     cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 01"
-    type: vless
-    server: fi2.relayhub.icu
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇩🇪DE-45.76.88.37-8223"
+    type: vmess
+    server: 45.76.88.37
     port: 8443
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    udp: true
+    uuid: 3d0c8ee5-3329-4252-aa1c-65f3fdaa0343
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇳🇱NL-45.159.218.111-8225"
+    type: vmess
+    server: 45.159.218.111
+    port: 443
+    uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+    alterId: 0
+    cipher: auto
+    network: ws
     tls: true
-    servername: fi2.relayhub.icu
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 02"
-    type: vless
-    server: fi1.relaysurf.icu
-    port: 8443
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    udp: true
+    ws-opts:
+      path: /wss13889
+      headers:
+        Host: 
+  - name: "🇲🇩MD-45.145.0.31-8226"
+    type: ss
+    server: 45.145.0.31
+    port: 51348
+    cipher: chacha20-ietf-poly1305
+    password: DM0395LVqxyl
+  - name: "🇮🇪IE-45.131.248.228-8227"
+    type: vmess
+    server: 45.131.248.228
+    port: 59102
+    uuid: ac027362-c988-4670-f78f-021b5be6f4e3
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇮🇪IE-45.131.248.228-8229"
+    type: vmess
+    server: 45.131.248.228
+    port: 59102
+    uuid: ac027362-c988-4670-f78f-021b5be6f4e3
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇮🇪IE-45.131.248.140-8230"
+    type: vmess
+    server: 45.131.248.140
+    port: 50068
+    uuid: 557e532e-de4a-4b3e-9fb2-5d355ccb5da9
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇮🇪IE-45.131.248.140-8232"
+    type: vmess
+    server: 45.131.248.140
+    port: 50068
+    uuid: 557e532e-de4a-4b3e-9fb2-5d355ccb5da9
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇨🇾CY-45.12.144.68-8235"
+    type: vmess
+    server: 45.12.144.68
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
     tls: true
-    servername: fi1.relaysurf.icu
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 03"
+    ws-opts:
+      path: /path/1689849487190
+      headers:
+        Host: 
+  - name: "🇺🇸US-44.211.71.82-8236"
     type: trojan
-    server: 6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir
-    port: 4075
-    password: mI7wiFfe88IJluAcsjrTeA
+    server: 44.211.71.82
+    port: 22222
+    password: telegram-id-directvpn
     udp: true
-    sni: e2295065d9dfa0c4.valfena.ir
-  - name: "防范境外势力渗透"
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-44.201.217.130-8238"
+    type: trojan
+    server: 44.201.217.130
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-44.201.217.130-8240"
+    type: trojan
+    server: 44.201.217.130
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇯🇵JP-43.207.83.221-8241"
+    type: ss
+    server: 43.207.83.221
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇰🇷KR-43.202.49.222-8242"
+    type: ss
+    server: 43.202.49.222
+    port: 2333
+    cipher: aes-256-cfb
+    password: doub.io
+  - name: "🇰🇷KR-43.201.108.109-8243"
+    type: ss
+    server: 43.201.108.109
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇳🇱NL-40.114.213.220-8247"
+    type: ss
+    server: 40.114.213.220
+    port: 64504
+    cipher: chacha20-ietf-poly1305
+    password: f7Pj0c73PqQf97lmWYmBbX
+  - name: "🇳🇱NL-40.114.210.138-8249"
+    type: ss
+    server: 40.114.210.138
+    port: 40943
+    cipher: chacha20-ietf-poly1305
+    password: pWqTTV6lrnPApdEAF8Qsm8
+  - name: "🇺🇸US-38.91.107.245-8251"
+    type: ss
+    server: 38.91.107.245
+    port: 1230
+    cipher: chacha20-ietf-poly1305
+    password: H5S0hvcxRi#YLmgU
+  - name: "🇩🇴DO-38.63.0.85-8253"
     type: vmess
-    server: 127.0.0.53
+    server: 38.63.0.85
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/1689935243027
+      headers:
+        Host: 
+  - name: "🇩🇴DO-38.63.0.68-8254"
+    type: vmess
+    server: 38.63.0.68
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/1683715826870
+      headers:
+        Host: 
+  - name: "🇺🇸US-38.59.243.133-8255"
+    type: vmess
+    server: 38.59.243.133
     port: 80
-    uuid: 88888888-8888-8888-8888-888888888888
+    uuid: 58c76d75-563c-4694-84c4-a798d55e90ed
     alterId: 0
     cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#1"
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇺🇸US-38.150.13.140-8257"
+    type: trojan
+    server: 38.150.13.140
+    port: 57063
+    password: Hu4CFM0wJ3
+    udp: true
+    sni: 38.150.13.140
+  - name: "🇬🇧GB-37.235.55.21-8259"
+    type: ss
+    server: 37.235.55.21
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇸🇪SE-37.19.222.214-8260"
+    type: ss
+    server: 37.19.222.214
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇸🇪SE-37.19.222.213-8261"
+    type: ss
+    server: 37.19.222.213
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇸🇪SE-37.19.222.212-8262"
+    type: ss
+    server: 37.19.222.212
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇸🇪SE-37.19.222.211-8263"
+    type: ss
+    server: 37.19.222.211
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇨🇦CA-35.182.28.167-8265"
+    type: trojan
+    server: 35.182.28.167
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.36.215-8267"
+    type: trojan
+    server: 35.180.36.215
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.36.215-8269"
+    type: trojan
+    server: 35.180.36.215
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.202.29-8270"
+    type: trojan
+    server: 35.180.202.29
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇫🇷FR-35.180.202.29-8272"
+    type: trojan
+    server: 35.180.202.29
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-35.156.35.238-8275"
+    type: trojan
+    server: 35.156.35.238
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-35.156.35.238-8277"
+    type: trojan
+    server: 35.156.35.238
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-34.253.231.7-8278"
+    type: trojan
+    server: 34.253.231.7
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-34.253.231.7-8280"
+    type: trojan
+    server: 34.253.231.7
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-34.223.228.213-8282"
+    type: ss
+    server: 34.223.228.213
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇺🇸US-34.219.52.119-8283"
+    type: trojan
+    server: 34.219.52.119
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-34.219.52.119-8285"
+    type: trojan
+    server: 34.219.52.119
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-34.219.40.74-8287"
+    type: ss
+    server: 34.219.40.74
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇺🇸US-34.217.75.169-8288"
+    type: ss
+    server: 34.217.75.169
+    port: 443
+    cipher: aes-256-cfb
+    password: amazonskr05
+  - name: "🇷🇺RU-31.172.67.43-8289"
+    type: ss
+    server: 31.172.67.43
+    port: 443
+    cipher: aes-256-cfb
+    password: asdKkaskJKfnsa
+  - name: "🇦🇱AL-31.171.153.181-8290"
+    type: ss
+    server: 31.171.153.181
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇨🇦CA-3.96.217.9-8291"
+    type: trojan
+    server: 3.96.217.9
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇬🇧GB-3.8.123.26-8292"
+    type: trojan
+    server: 3.8.123.26
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇬🇧GB-3.8.123.26-8294"
+    type: trojan
+    server: 3.8.123.26
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-3.252.69.131-8295"
+    type: trojan
+    server: 3.252.69.131
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-3.249.15.72-8297"
+    type: trojan
+    server: 3.249.15.72
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇮🇪IE-3.249.15.72-8299"
+    type: trojan
+    server: 3.249.15.72
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-3.21.104.170-8300"
+    type: trojan
+    server: 3.21.104.170
+    port: 22222
+    password: telegram-id-directvpn
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.123.22.69-8301"
+    type: trojan
+    server: 3.123.22.69
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.123.22.69-8303"
+    type: trojan
+    server: 3.123.22.69
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.123.128.240-8306"
+    type: trojan
+    server: 3.123.128.240
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.123.128.240-8308"
+    type: trojan
+    server: 3.123.128.240
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.120.187.229-8309"
+    type: trojan
+    server: 3.120.187.229
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇩🇪DE-3.120.187.229-8311"
+    type: trojan
+    server: 3.120.187.229
+    port: 22222
+    password: telegram-id-privatevpns
+    udp: true
+    sni: trj.rollingnext.co.uk
+  - name: "🇺🇸US-23.94.122.66-8313"
+    type: trojan
+    server: 23.94.122.66
+    port: 38505
+    password: dTjHHw2kDE
+    udp: true
+    sni: telewebion.com
+  - name: "🇮🇪IE-23.92.127.134-8314"
+    type: ss
+    server: 23.92.127.134
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇮🇪IE-23.92.127.133-8315"
+    type: ss
+    server: 23.92.127.133
+    port: 989
+    cipher: aes-256-cfb
+    password: f8f7aCzcPKbsF8p3
+  - name: "🇦🇺AU-23.26.239.163-8316"
     type: vmess
-    server: 127.0.0.53
-    port: 81
-    uuid: 88888888-8888-8888-8888-888888888888
+    server: 23.26.239.163
+    port: 18420
+    uuid: 65578c09-f23e-49cc-abee-4ad2a1850f9a
     alterId: 0
     cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#2"
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇦🇺AU-23.26.239.163-8318"
     type: vmess
-    server: 127.0.0.53
-    port: 82
-    uuid: 88888888-8888-8888-8888-888888888888
+    server: 23.26.239.163
+    port: 18420
+    uuid: 65578c09-f23e-49cc-abee-4ad2a1850f9a
     alterId: 0
     cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#3"
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🏁RELAY-23.227.60.184-8319"
     type: vmess
-    server: 127.0.0.53
-    port: 83
-    uuid: 88888888-8888-8888-8888-888888888888
+    server: 23.227.60.184
+    port: 2096
+    uuid: 73376c70-3108-11ee-9710-1239d0255272
     alterId: 0
     cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#4"
-    type: vmess
-    server: 127.0.0.53
-    port: 84
-    uuid: 88888888-8888-8888-8888-888888888888
-    alterId: 0
-    cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#5"
-    type: vmess
-    server: 127.0.0.53
-    port: 85
-    uuid: 88888888-8888-8888-8888-888888888888
-    alterId: 0
-    cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#6"
-    type: vmess
-    server: 127.0.0.53
-    port: 86
-    uuid: 88888888-8888-8888-8888-888888888888
-    alterId: 0
-    cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#7"
-    type: vmess
-    server: 127.0.0.53
-    port: 87
-    uuid: 88888888-8888-8888-8888-888888888888
-    alterId: 0
-    cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#8"
-    type: vmess
-    server: 127.0.0.53
-    port: 88
-    uuid: 88888888-8888-8888-8888-888888888888
-    alterId: 0
-    cipher: auto
-    network: tcp
-  - name: "防范境外势力渗透_#9"
-    type: vmess
-    server: 127.0.0.53
-    port: 89
-    uuid: 88888888-8888-8888-8888-888888888888
-    alterId: 0
-    cipher: auto
-    network: tcp
-  - name: "🇺🇸139909 | ⚡️Telegram = t.me/S..."
-    type: hysteria2
-    server: 54.213.89.22
-    port: 443
-    password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-    udp: true
-  - name: "@monix_shop8 🇳🇱"
-    type: hysteria2
-    server: 171.22.183.158
-    port: 42848
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    udp: true
-  - name: "@OutlineReleasedKey"
-    type: hysteria2
-    server: 91.211.27.231
-    port: 42848
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    udp: true
-  - name: "برای اتصال دائمی جوین شو🎐 Tele..."
-    type: hysteria2
-    server: 91.211.27.231
-    port: 42848
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    udp: true
-  - name: "@meliproxyy"
-    type: hysteria2
-    server: 84.38.185.57
-    port: 443
-    password: 1798449136
-    udp: true
-  - name: "🚹97@v2ray_configs_pools"
-    type: hysteria2
-    server: 108.181.9.242
-    port: 443
-    password: 2c366360-0333-4738-9423-6d5b378e3594
-    udp: true
-  - name: "@OutlineReleasedKey #1"
-    type: hysteria2
-    server: 31.56.184.37
-    port: 37447
-    password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-    udp: true
-  - name: " ⚜️Join ->[Telegram:tik7net_vp..."
-    type: hysteria2
-    server: dl.shayanshopsoftnew.ir
-    port: 27822
-    password: 55sr4jfcmwvaddh4
-    udp: true
-  - name: "Telegram:@v2rayng3"
-    type: hysteria2
-    server: 31.76.80.69
-    port: 443
-    password: 6aab8efdf13945829ae3699c342be406
-    udp: true
-  - name: "@EXPRESSVPN_420"
-    type: hysteria2
-    server: 128.140.7.223
-    port: 30000
-    password: 71rv8razg7dylovi
-    udp: true
-  - name: "🚹100@v2ray_configs_pools"
-    type: hysteria2
-    server: 176.122.142.220
-    port: 8444
-    password: AJ02ZEa6nTedX4HpVsdk
-    udp: true
-  - name: "🩵+@Azarakhsh_Proxy+🩷"
-    type: hysteria2
-    server: 179.61.132.96
-    port: 8443
-    password: KevinZakarian
-    udp: true
-  - name: "@prrofile_purple | ViP ⚡"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 443
-    password: Telegram
-    udp: true
-  - name: "Telegram@vpnjey"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: VPNJEy
-    udp: true
-  - name: "Telegram@vpnjey #1"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: VPNJEy
-    udp: true
-  - name: "Telegram@vpnjey #2"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: VpNJEy
-    udp: true
-  - name: "Telegram@vpnjey #3"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: VpNJEy
-    udp: true
-  - name: "@meliproxyy #1"
-    type: hysteria2
-    server: 45.38.19.76
-    port: 443
-    password: Vpndanger
-    udp: true
-  - name: "@KAFING_2"
-    type: hysteria2
-    server: 181.214.99.162
-    port: 35000
-    password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-    udp: true
-  - name: "@KAFING_2 #1"
-    type: hysteria2
-    server: 5.175.249.174
-    port: 35000
-    password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-    udp: true
-  - name: "@bored_vpn"
-    type: hysteria2
-    server: 193.24.105.201
-    port: 443
-    password: cust-2530ca
-    udp: true
-  - name: "@OutlineReleasedKey #2"
-    type: hysteria2
-    server: 50.7.38.243
-    port: 443
-    password: d4ca9415f0eac7897472e1e5b86d2e96
-    udp: true
-  - name: "@OutlineReleasedKey #3"
-    type: hysteria2
-    server: 66.90.116.144
-    port: 443
-    password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-    udp: true
-  - name: "@confiig_hub #1"
-    type: hysteria2
-    server: 130.49.161.70
-    port: 443
-    password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
-    udp: true
-  - name: "Telegram@vpnjey #4"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vPNJEY
-    udp: true
-  - name: "Telegram@vpnjey #5"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vPNJEY
-    udp: true
-  - name: "Telegram@vpnjey #6"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vPNJEy
-    udp: true
-  - name: "Telegram@vpnjey #7"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vPNJEy
-    udp: true
-  - name: "Telegram@vpnjey #8"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vPNJey
-    udp: true
-  - name: "Telegram@vpnjey #9"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vPNJey
-    udp: true
-  - name: "Telegram@vpnjey #10"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vPNjEy
-    udp: true
-  - name: "Telegram@vpnjey #11"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vPNjEy
-    udp: true
-  - name: "Telegram@vpnjey #12"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vpNJEY
-    udp: true
-  - name: "Telegram@vpnjey #13"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vpNJEY
-    udp: true
-  - name: "Telegram@vpnjey #14"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vpNJEy
-    udp: true
-  - name: "Telegram@vpnjey #15"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vpNJEy
-    udp: true
-  - name: "Telegram@vpnjey #16"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vpNJey
-    udp: true
-  - name: "Telegram@vpnjey #17"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vpNJey
-    udp: true
-  - name: "Telegram@vpnjey #18"
-    type: hysteria2
-    server: 179.61.138.145
-    port: 36264
-    password: vpnJEY
-    udp: true
-  - name: "Telegram@vpnjey #19"
-    type: hysteria2
-    server: 2a0f:5707:aaf1:11a6::1
-    port: 5707
-    password: vpnJEY
-    udp: true
-  - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
-    type: vless
-    server: 95.174.68.188
-    port: 14430
-    uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-    udp: true
-  - name: "🇦🇪[www.v2nodes.com] vless-AE-1... #1"
-    type: vless
-    server: 84.235.244.108
-    port: 22573
-    uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-    udp: true
-  - name: "🇨🇦[www.v2nodes.com] vless-CA-1..."
-    type: vless
-    server: 104.26.14.111
-    port: 8443
-    uuid: 75689fde-9424-4005-aece-5718bb202b8a
-    udp: true
+    network: grpc
     tls: true
-    servername: lfk45ky1.zibayeman.com
-  - name: "🇨🇦[www.v2nodes.com] vless-CA-1... #1"
-    type: vless
-    server: 178.93.212.106
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    tls: true
-    servername: cloudflare.com
-  - name: "🇸🇬[www.v2nodes.com] vless-SG"
-    type: vless
-    server: www.getlucky.com
+  - name: "🇺🇸US-23.225.33.173-8320"
+    type: vmess
+    server: 23.225.33.173
     port: 443
-    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-    udp: true
-  - name: "🏳[www.v2nodes.com] vless- #4"
-    type: vless
-    server: 104.18.109.147
-    port: 2052
-    uuid: c29d39bd-92a4-45db-bb61-56013998617c
-    udp: true
-  - name: "🇨🇿[www.v2nodes.com] vless-CZ-1..."
-    type: vless
-    server: 189.74.118.19
-    port: 443
-    uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-    udp: true
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
     tls: true
-    servername: api.visteno.site
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1..."
-    type: vless
-    server: 170.62.194.102
+    ws-opts:
+      path: /path/1685877796747
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.224.255.248-8321"
+    type: vmess
+    server: 23.224.255.248
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    udp: true
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
     tls: true
-    servername: anytype.io
-  - name: "🇩🇪 德国 | DEU #2"
-    type: vless
-    server: 170.62.194.103
+    ws-opts:
+      path: /path/1688289359107
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.224.110.184-8322"
+    type: vmess
+    server: 23.224.110.184
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    udp: true
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
     tls: true
-    servername: anytype.io
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
-    type: vless
-    server: 170.62.194.101
+    ws-opts:
+      path: /path/080712342310
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.224.110.184-8324"
+    type: vmess
+    server: 23.224.110.184
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    udp: true
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
     tls: true
-    servername: anytype.io
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
-    type: vless
-    server: 170.62.194.104
+    ws-opts:
+      path: /path/080712342310
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.224.110.183-8325"
+    type: vmess
+    server: 23.224.110.183
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    udp: true
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
     tls: true
-    servername: anytype.io
+    ws-opts:
+      path: /path/080712342310
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.224.110.183-8327"
+    type: vmess
+    server: 23.224.110.183
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/080712342310
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.224.110.182-8328"
+    type: vmess
+    server: 23.224.110.182
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /path/080712342310
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.108.100.103-8330"
+    type: vmess
+    server: 23.108.100.103
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /footers
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.108.100.101-8331"
+    type: vmess
+    server: 23.108.100.101
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /footers
+      headers:
+        Host: 
+  - name: "🇺🇸US-23.108.100.101-8333"
+    type: vmess
+    server: 23.108.100.101
+    port: 443
+    uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+    alterId: 64
+    cipher: auto
+    network: ws
+    tls: true
+    ws-opts:
+      path: /footers
+      headers:
+        Host: 
+  - name: "🇭🇰HK-218.255.149.45-8335"
+    type: vmess
+    server: 218.255.149.45
+    port: 80
+    uuid: 4a75c3ba-f2e9-11ed-bf1b-f23c91369f2d
+    alterId: 0
+    cipher: auto
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 
+  - name: "🇵🇱PL-217.30.10.70-8337"
+    type: ss
+    server: 217.30.10.70
+    port: 9044
+    cipher: aes-256-cfb
+    password: KBGjZYcy4SyRShmA
+  - name: "🇵🇱PL-217.30.10.68-8338"
+    type: ss
+    server: 217.30.10.68
+    port: 9057
+    cipher: aes-256-cfb
+    password: wjTugX3ZtHMB9c3Z
+  - name: "🇵🇱PL-217.30.10.68-8339"
+    type: ss
+    server: 217.30.10.68
+    port: 9038
+    cipher: aes-256-cfb
+    password: gYCYXfkUQEs2TaJQ
+  - name: "🇵🇱PL-217.30.10.68-8340"
+    type: ss
+    server: 217.30.10.68
+    port: 9000
+    cipher: aes-256-cfb
+    password: a3GFYt36Sm82Vys9
+  - name: "🇵🇱PL-217.30.10.68-8341"
+    type: ss
+    server: 217.30.10.68
+    port: 9010
+    cipher: aes-256-cfb
+    password: f63gg8EruDnUrmz4
+  - name: "🇵🇱PL-217.30.10.68-8342"
+    type: ss
+    server: 217.30.10.68
+    port: 9019
+    cipher: aes-256-cfb
+    password: GA9KzeEgvfxNrgmM
+  - name: "🇵🇱PL-217.30.10.68-8343"
+    type: ss
+    server: 217.30.10.68
+    port: 9007
+    cipher: aes-256-cfb
+    password: kSPmvwdFzGMMW5pY
+  - name: "🇵🇱PL-217.30.10.68-8344"
+    type: ss
+    server: 217.30.10.68
+    port: 9045
+    cipher: aes-256-cfb
+    password: Lp27rqyJq72bZsqX
+  - name: "🇵🇱PL-217.30.10.68-8345"
+    type: ss
+    server: 217.30.10.68
+    port: 9011
+    cipher: aes-256-cfb
+    password: M3t2ZEQcMGRWBjRa
+  - name: "🇵🇱PL-217.30.10.68-8346"
+    type: ss
+    server: 217.30.10.68
+    port: 9079
+    cipher: aes-256-cfb
+    password: TPqX8edgbAURcAMb
+  - name: "🇵🇱PL-217.30.10.68-8347"
+    type: ss
+    server: 217.30.10.68
+    port: 9027
+    cipher: aes-256-cfb
+    password: EXN3S3eQpjE7EJu8
+  - name: "🇵🇱PL-217.30.10.68-8348"
+    type: ss
+    server: 217.30.10.68
+    port: 9043
+    cipher: aes-256-cfb
+    password: HSZuyJQcWe8dxNdF
+  - name: "🇵🇱PL-217.30.10.68-8349"
+    type: ss
+    server: 217.30.10.68
+    port: 9073
+    cipher: aes-256-cfb
+    password: daFYagqDdBdA6VTX
