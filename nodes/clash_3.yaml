@@ -1,234 +1,325 @@
 proxies:
-  - name: "🇩🇪 德国 | DEU #2"
-    type: ss
-    server: 47.254.141.39
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  - name: "🇩🇪 德国 | DEU #3"
-    type: ss
-    server: 52.215.204.80
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: QZ3CXqhkg4R9gPFkT/NRXEJOBR3UgF9y/o0ZYZH3ul0=
-  - name: "🇷🇺RU_1|1.4MB/s"
-    type: ss
-    server: 31.77.143.194
-    port: 41697
-    cipher: chacha20-ietf-poly1305
-    password: wVLeGJNfDXwqQflLCSryq2
-  - name: "🇫🇮FI_1|2.0MB/s"
-    type: vless
-    server: s.vnexjet.ir
-    port: 2086
-    uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-    udp: true
-  - name: "🇩🇪_德国_|_DEU_#14"
-    type: vmess
-    server: 64.204.147.161
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇩🇪DE_7|1.4MB/s"
-    type: vmess
-    server: 64.204.147.251
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇩🇪_德国_|_DEU_#21"
-    type: vmess
-    server: 82.153.62.44
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇩🇪_德国_|_DEU_#15"
-    type: vmess
-    server: 64.204.147.53
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇨🇦CA_1|1.0MB/s"
-    type: vmess
-    server: scanned-besides-minute-automation.trycloudflare.com
-    port: 443
-    uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-    alterId: 0
-    cipher: auto
-    network: ws
-    tls: true
-    servername: scanned-besides-minute-automation.trycloudflare.com
-    ws-opts:
-      path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-      headers:
-        Host: scanned-besides-minute-automation.trycloudflare.com
-  - name: "🇬🇧GB_1|1.4MB/s"
-    type: vless
-    server: 38.114.120.97
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    tls: true
-    servername: cloudflare.com
-  - name: "🇫🇮FI_2|2.6MB/s"
-    type: vless
-    server: r7.pythonmakemigreat.wiki
-    port: 8443
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-    udp: true
-    tls: true
-    servername: cdn.study.golangwikito.cfd
-  - name: "🇩🇪 德国 | DEU #1"
-    type: vless
-    server: 151.242.31.25
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    tls: true
-    servername: cloudflare.com
-  - name: "🇫🇮FI_3|3.1MB/s"
-    type: vless
-    server: s.vnexjet.ir
-    port: 24109
-    uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-    udp: true
-  - name: "🇩🇪DE_14|2.9MB/s"
-    type: vless
-    server: 103.27.157.212
-    port: 8443
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-    udp: true
-    tls: true
-    servername: de1.relaysurf.icu
-  - name: "🇱🇻LV_1|1.2MB/s"
-    type: vless
-    server: 144.31.174.188
-    port: 2053
-    uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
-    udp: true
-    tls: true
-    servername: www.samsung.com
-  - name: "🇬🇧GB_2|2.9MB/s"
-    type: vless
-    server: smart-api28.maxcdn.cx
-    port: 443
-    uuid: 2407da5e-ab70-47d2-89f6-faf2fc285d00
-    udp: true
-    tls: true
-    servername: smart-api28.maxcdn.cx
-  - name: "🇺🇸US_33|1.8MB/s"
-    type: vless
-    server: 193.202.11.141
-    port: 443
-    uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
-    udp: true
-    tls: true
-    servername: usa68.tcpdoor.net
-  - name: "JP_speednode_0047"
+  - name: "🇫🇷[www.v2nodes.com] trojan-FR-... #3"
     type: trojan
-    server: sclass-c2.catcat321.com
-    port: 20003
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    server: 159.69.25.32
+    port: 2053
+    password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
     udp: true
-  - name: "🇫🇮FI_4|3.2MB/s"
+    sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  - name: "🇬🇧[www.v2nodes.com] trojan-GB-..."
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: e2f2d48f-de70-4854-a877-61accde2ede8
+    udp: true
+    sni: www.biliimg.com
+  - name: "🇮🇹[www.v2nodes.com] trojan-IT-..."
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+    udp: true
+    sni: www.biliimg.com
+  - name: "🇲🇾[www.v2nodes.com] trojan-MY-..."
+    type: trojan
+    server: 47.250.84.25
+    port: 443
+    password: 5931134d1cde66bf83a54acdfebe7ab2
+    udp: true
+  - name: "🇵🇱[www.v2nodes.com] trojan-PL-..."
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+    udp: true
+    sni: www.biliimg.com
+  - name: "🇸🇪[www.v2nodes.com] trojan-SE-..."
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+    udp: true
+    sni: www.biliimg.com
+  - name: "🇹🇷[www.v2nodes.com] trojan-TR-..."
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: 2c9c8720-b76c-4249-a4dc-612732d6a469
+    udp: true
+    sni: www.biliimg.com
+  - name: "日本3|@ripaojiedian"
     type: vless
-    server: 45.88.182.244
-    port: 8443
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    server: 139.162.91.182
+    port: 443
+    uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
     udp: true
     tls: true
-    servername: stream.study.golangwikito.cfd
-  - name: "🇭🇰HK_2|4.4MB/s"
-    type: ss
-    server: e.node001.download
-    port: 26899
-    cipher: chacha20-ietf-poly1305
-    password: aqfNMqGyxRTHwXOy
-  - name: "🇪🇪 爱沙尼亚 | EST #1"
+    servername: itunes.apple.com
+  - name: "美国1|@ripaojiedian"
     type: vless
-    server: 132.243.65.220
-    port: 8443
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    server: 172.233.129.172
+    port: 443
+    uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
     udp: true
     tls: true
-    servername: ee3.relayhub.icu
-  - name: "🇦🇹 奥地利 | AUT #1"
+    servername: itunes.apple.com
+  - name: "🇯🇵 日本4|@ripaojiedian"
     type: vless
-    server: austria3.tofreedom.ru
-    port: 8443
-    uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
+    server: 172.105.197.24
+    port: 443
+    uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
     udp: true
     tls: true
-    servername: austria3.tofreedom.ru
-  - name: "🇧🇷 巴西 | BRA #2"
+    servername: itunes.apple.com
+  - name: "🇺🇸 美国3|@ripaojiedian"
     type: vless
-    server: 151.244.213.52
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    server: 172.235.32.253
+    port: 443
+    uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
     udp: true
     tls: true
-    servername: cloudflare.com
-  - name: "🇧🇷 巴西 | BRA #3"
-    type: ss
-    server: 151.244.213.54
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇧🇷_巴西_|_BRA_4"
+    servername: itunes.apple.com
+  - name: "台湾1|@ripaojiedian"
+    type: trojan
+    server: zhilegelian444.bpca2026.top
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    sni: zhilegelian444.bpca2026.top
+  - name: "日本1|@ripaojiedian"
+    type: vless
+    server: 45.76.100.165
+    port: 443
+    uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "美国|@ripaojiedian"
+    type: vless
+    server: 172.235.51.71
+    port: 443
+    uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "🇺🇸 美国2|@ripaojiedian"
+    type: vless
+    server: 172.236.241.130
+    port: 443
+    uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "日本2|@ripaojiedian"
+    type: vless
+    server: 139.162.91.137
+    port: 443
+    uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "🇯🇵 日本5|@ripaojiedian"
+    type: vless
+    server: 139.162.91.209
+    port: 443
+    uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "🇯🇵 日本|@ripaojiedian"
+    type: vless
+    server: 139.162.91.235
+    port: 443
+    uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "🇸🇬 新加坡|@ripaojiedian"
+    type: vless
+    server: 107.149.188.175
+    port: 443
+    uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "🇯🇵 日本6|@ripaojiedian"
+    type: vless
+    server: 172.81.96.29
+    port: 443
+    uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "🇭🇰 香港|@ripaojiedian"
+    type: vless
+    server: 191.223.39.79
+    port: 443
+    uuid: a406f62a-d043-4660-8ea2-4501462e8032
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "🇸🇬_新加坡|@ripaojiedian_2"
     type: vmess
-    server: 151.244.213.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇧🇷 巴西 | BRA #5"
-    type: vless
-    server: 151.244.213.7
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    tls: true
-    servername: cloudflare.com
-  - name: "🇧🇷_巴西_|_BRA_8"
-    type: vmess
-    server: 151.244.213.33
+    server: 91.124.168.6
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇧🇷_巴西_|_BRA_9"
+  - name: "🇸🇬 新加坡3|@ripaojiedian"
+    type: vless
+    server: 91.124.168.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇺🇸_美国4|@ripaojiedian"
     type: vmess
-    server: 151.244.213.42
+    server: 188.208.49.15
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇧🇷_巴西_|_BRA_10"
+  - name: "美国5|@ripaojiedian"
+    type: trojan
+    server: 38.106.19.247
+    port: 22301
+    password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+    udp: true
+    sni: qwec35.sadmartini.com
+  - name: "🇺🇸 美国6|@ripaojiedian"
+    type: vless
+    server: 137.175.6.35
+    port: 443
+    uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
+    udp: true
+    tls: true
+    servername: www.apple.com
+  - name: "日本|@ripaojiedian"
+    type: vless
+    server: 45.63.127.213
+    port: 443
+    uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "美国2|@ripaojiedian"
+    type: vless
+    server: 172.235.50.209
+    port: 443
+    uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+    udp: true
+    tls: true
+    servername: itunes.apple.com
+  - name: "德国|@ripaojiedian"
+    type: vless
+    server: 46.28.69.209
+    port: 443
+    uuid: f129b529-b45c-4c42-887f-9c311e157b5d
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+  - name: "香港|@ripaojiedian"
+    type: vless
+    server: 181.215.18.22
+    port: 443
+    uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+  - name: "香港2|@ripaojiedian"
+    type: vless
+    server: 191.223.39.187
+    port: 443
+    uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "日本4|@ripaojiedian"
+    type: vless
+    server: 107.148.1.49
+    port: 443
+    uuid: 339189b1-fb91-471d-b868-04e26d5e6906
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "日本5|@ripaojiedian"
+    type: vless
+    server: 172.81.96.32
+    port: 443
+    uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "韩国|@ripaojiedian"
+    type: vless
+    server: 89.19.49.175
+    port: 443
+    uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+  - name: "新加坡|@ripaojiedian"
+    type: vless
+    server: 38.127.216.82
+    port: 443
+    uuid: 89900e62-0bb3-410e-991f-73001837294c
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+  - name: "新加坡2|@ripaojiedian"
+    type: vless
+    server: 107.149.188.183
+    port: 443
+    uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "台湾|@ripaojiedian"
+    type: vless
+    server: 130.94.36.68
+    port: 443
+    uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+    udp: true
+    tls: true
+    servername: www.ubuntu.com
+  - name: "台湾2|@ripaojiedian"
+    type: vless
+    server: 104.192.82.94
+    port: 443
+    uuid: 8313ab67-115b-4256-8fd4-211af22466e0
+    udp: true
+    tls: true
+    servername: www.17173.com
+  - name: "美国4|@ripaojiedian"
     type: vmess
-    server: 151.244.213.62
-    port: 1270
+    server: 188.208.49.6
+    port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
+  - name: "美国6|@ripaojiedian"
+    type: vless
+    server: 137.175.6.36
+    port: 443
+    uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
+    udp: true
+    tls: true
+    servername: www.apple.com
+  - name: "🇧🇷 巴西 | BRA #6"
+    type: vless
+    server: 151.244.213.43
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
   - name: "🇧🇷_巴西_|_BRA_11"
     type: vmess
     server: 151.244.213.53
@@ -238,7 +329,205 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇧🇷_巴西_|_BRA_12"
+  - name: "🇩🇪_德国_|_DEU_4"
+    type: vmess
+    server: 64.204.147.251
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_德国_|_DEU_5"
+    type: vmess
+    server: 64.204.147.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_德国_|_DEU_7"
+    type: vmess
+    server: 64.204.147.89
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇪🇪 爱沙尼亚 | EST #1"
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    udp: true
+    tls: true
+    servername: ee3.relayhub.icu
+  - name: "🇪🇪 爱沙尼亚 | EST #2"
+    type: vless
+    server: 132.243.65.76
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    udp: true
+    tls: true
+    servername: ee2.relaysurf.icu
+  - name: "🇺🇸_美国_|_USA_5"
+    type: vmess
+    server: 38.86.135.39
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪DE_4|2.4MB/s"
+    type: vless
+    server: vroute.noafra.ir
+    port: 80
+    uuid: 333f362a-d02f-4edb-b4da-0341666c6763
+    udp: true
+  - name: "🇩🇪DE_5|3.1MB/s"
+    type: vless
+    server: 510c2143.wetaeach.ir
+    port: 443
+    uuid: 53594aba-9128-4b89-b7c8-43f04dda950b
+    udp: true
+    tls: true
+    servername: up.arvanpc.site
+  - name: "🇩🇪DE_6|2.1MB/s"
+    type: vless
+    server: 37.120.188.7
+    port: 443
+    uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+    udp: true
+  - name: "🇺🇸US_2|2.3MB/s"
+    type: vless
+    server: 188.114.98.0
+    port: 443
+    uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+    udp: true
+    tls: true
+    servername: usir.vgs.net.tr
+  - name: "🇩🇪_德国_|_DEU_#7"
+    type: vmess
+    server: 64.204.147.89
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇷_巴西_|_BRA_#13"
+    type: vmess
+    server: 151.244.213.62
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇷_巴西_|_BRA_#12"
+    type: vmess
+    server: 151.244.213.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇩🇪_德国_|_DEU_#3"
+    type: vmess
+    server: 64.204.147.161
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇷BR_6|1.2MB/s"
+    type: vless
+    server: 151.244.213.61
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇬🇧GB_1|1.8MB/s"
+    type: vless
+    server: 87.82.61.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇩🇪DE_12|1.9MB/s"
+    type: vless
+    server: 151.242.31.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇫🇷FR_4|4.1MB/s"
+    type: vless
+    server: 164.138.2.35
+    port: 8443
+    uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+    udp: true
+    tls: true
+    servername: apple.com
+  - name: "🇿🇦ZA_1|1.7MB/s"
+    type: ss
+    server: 217.217.207.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇧🇪BE_1|1.9MB/s"
+    type: vless
+    server: 82.152.192.168
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇫🇮FI_1|1.7MB/s"
+    type: vless
+    server: r8.pythonmakemigreat.wiki
+    port: 443
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    udp: true
+    tls: true
+    servername: cdn.study.golangwikito.cfd
+  - name: "🇧🇷BR_8|1.9MB/s"
+    type: ss
+    server: 151.244.213.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇩🇪DE_13|2.4MB/s"
+    type: ss
+    server: 64.204.147.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇫🇮FI_2|1.7MB/s"
+    type: vless
+    server: 45.88.182.244
+    port: 8443
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    udp: true
+    tls: true
+    servername: stream.study.golangwikito.cfd
+  - name: "🇦🇹AT_1|2.5MB/s"
+    type: vless
+    server: 82.110.60.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇦🇪_阿联酋_|_ARE"
     type: vmess
     server: 151.244.213.51
     port: 11371
@@ -247,18 +536,60 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇧🇷_巴西_|_BRA_15"
+  - name: "🇧🇷 巴西 | BRA #5"
+    type: vless
+    server: 151.244.213.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇧🇷 巴西 | BRA #7"
+    type: vless
+    server: 151.244.213.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇧🇷 巴西 | BRA #8"
+    type: vless
+    server: 151.244.213.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇧🇷_巴西_|_BRA_9"
     type: vmess
-    server: 151.244.213.24
+    server: 151.244.213.33
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇧🇷_巴西_|_BRA_16"
+  - name: "🇧🇷_巴西_|_BRA_10"
     type: vmess
-    server: 151.244.213.26
+    server: 151.244.213.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇷_巴西_|_BRA_12"
+    type: vmess
+    server: 151.244.213.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇧🇷_巴西_|_BRA_13"
+    type: vmess
+    server: 151.244.213.62
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -267,24 +598,21 @@ proxies:
     tls: true
   - name: "🇨🇭 瑞士 | CHE #1"
     type: vless
-    server: db66aft.ch1.h1clayd.click
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    server: 178.94.213.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
     tls: true
-    servername: db66aft.ch1.h1clayd.click
-  - name: "🇩🇪 德国 | DEU #4"
-    type: ss
-    server: 47.254.142.167
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  - name: "🇩🇪 德国 | DEU #5"
-    type: vless
-    server: bin.khirss.ir
-    port: 80
-    uuid: 0be2a8a5-4f28-4944-d196-799559e02469
-    udp: true
+    servername: cloudflare.com
+  - name: "🇩🇪_德国_|_DEU_3"
+    type: vmess
+    server: 64.204.147.161
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
   - name: "🇩🇪_德国_|_DEU_6"
     type: vmess
     server: 64.204.147.69
@@ -294,86 +622,7 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇩🇪 德国 | DEU #7"
-    type: vless
-    server: 83ba93671d.xorvia.ir
-    port: 2091
-    uuid: 152a0c84-82e4-4013-87f0-9389077dcb70
-    udp: true
-  - name: "🇩🇪 德国 | DEU #8"
-    type: vless
-    server: 64.204.147.25
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    tls: true
-    servername: cloudflare.com
-  - name: "🇩🇪 德国 | DEU #9"
-    type: vless
-    server: r8.pythonmakemigreat.wiki
-    port: 443
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-    udp: true
-    tls: true
-    servername: cdn.study.golangwikito.cfd
-  - name: "🇩🇪 德国 | DEU #10"
-    type: vless
-    server: ab9f61x.de27.hopnode.icu
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-    tls: true
-    servername: ab9f61x.de27.hopnode.icu
-  - name: "🇩🇪 德国 | DEU #12"
-    type: vless
-    server: static1.berluno.ir
-    port: 1155
-    uuid: 276bc563-7acd-4199-9e0b-d19a5ab14ba9
-    udp: true
-    tls: true
-    servername: tgju.org
-  - name: "🇩🇪_德国_|_DEU_15"
-    type: vmess
-    server: 64.204.147.53
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇩🇪 德国 | DEU #16"
-    type: vless
-    server: r8.pythonmakemigreat.wiki
-    port: 8443
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-    udp: true
-    tls: true
-    servername: cdn.study.golangwikito.cfd
-  - name: "🇩🇪 德国 | DEU #17"
-    type: vless
-    server: s.vnexshop.ir
-    port: 2087
-    uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
-    udp: true
-    tls: true
-    servername: s.vnexshop.ir
-  - name: "🇩🇪 德国 | DEU #19"
-    type: vless
-    server: yjs5pg9hf929.dop16.com
-    port: 443
-    uuid: 74930c97-95d3-49f3-bec4-95537d57b44d
-    udp: true
-    tls: true
-    servername: yjs5pg9hf929.dop16.com
-  - name: "🇩🇪 德国 | DEU #20"
-    type: vless
-    server: kx7.pythonmakemigreat.wiki
-    port: 8443
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-    udp: true
-    tls: true
-    servername: cdn.study.golangwikito.cfd
-  - name: "🇩🇪_德国_|_DEU_21"
+  - name: "🇩🇪_德国_|_DEU_8"
     type: vmess
     server: 82.153.62.44
     port: 1270
@@ -382,85 +631,31 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇩🇪 德国 | DEU #22"
+  - name: "🇬🇧 英国 | GBR #1"
     type: vless
-    server: 196.196.148.187
-    port: 443
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    udp: true
-    tls: true
-    servername: 33999at.de22.hopnode.icu
-  - name: "🇪🇪 爱沙尼亚 | EST #2"
-    type: vless
-    server: 132.243.65.76
-    port: 8443
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-    udp: true
-    tls: true
-    servername: ee2.relaysurf.icu
-  - name: "🇪🇪 爱沙尼亚 | EST #3"
-    type: vless
-    server: 132.243.65.36
-    port: 8443
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-    udp: true
-    tls: true
-    servername: ee1.relayhub.icu
-  - name: "🇪🇸 西班牙 | ESP #1"
-    type: vless
-    server: es1.efv.me
-    port: 443
-    uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-    udp: true
-    tls: true
-    servername: es1.efv.me
-  - name: "🇫🇷 法国 | FRA #1"
-    type: vless
-    server: 193.148.253.228
-    port: 443
-    uuid: bfa64ad8-5318-405f-a715-06d5b3479681
-    udp: true
-    tls: true
-    servername: mama7a.baklajann.ru
-  - name: "🇬🇧_英国_|_GBR"
-    type: vmess
     server: 38.114.120.97
-    port: 1270
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    tls: true
+    servername: cloudflare.com
+  - name: "🇮🇹_意大利_|_ITA"
+    type: vmess
+    server: 202.50.253.69
+    port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇬🇧 英国 | GBR #2"
-    type: ss
-    server: 38.114.120.97
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   - name: "🇰🇷 韩国 | KOR #1"
     type: vless
-    server: 5852aax.pl7.fernpath.top
+    server: 19636dx.pl15.hollins.pics
     port: 443
-    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+    uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
     udp: true
     tls: true
-    servername: 5852aax.pl7.fernpath.top
-  - name: "🇱🇻 拉脱维亚 | LVA #1"
-    type: vless
-    server: 195.123.213.218
-    port: 443
-    uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-  - name: "🇱🇻 拉脱维亚 | LVA #2"
-    type: vless
-    server: 144.31.174.188
-    port: 17443
-    uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
-    udp: true
-    tls: true
-    servername: www.samsung.com
+    servername: 19636dx.pl15.hollins.pics
   - name: "🇲🇽_墨西哥_|_MEX"
     type: vmess
     server: 151.242.20.26
@@ -470,75 +665,29 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇳🇱 荷兰 | NLD #1"
+  - name: "🇳🇱 荷兰 | NLD"
+    type: hysteria2
+    server: 172.233.38.91
+    port: 47751
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    udp: true
+  - name: "🇺🇸 美国 | USA #2"
     type: vless
-    server: speedtest.velaroorts.ir
+    server: 146.235.213.231
+    port: 8443
+    uuid: 1a7bd342-f410-4d08-bd52-124ac97f01df
+    udp: true
+  - name: "🇺🇸 美国 | USA #4"
+    type: vless
+    server: 9.247.54.226
     port: 443
-    uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
     udp: true
     tls: true
-    servername: speedtest.velaroorts.ir
-  - name: "🇵🇱 波兰 | POL #1"
-    type: vless
-    server: 19636dx.pl15.hollins.pics
-    port: 443
-    uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
-    udp: true
-    tls: true
-    servername: 19636dx.pl15.hollins.pics
-  - name: "🇸🇪 瑞典 | SWE #1"
-    type: vless
-    server: 6d0d3ct.se5.h1clayd.shop
-    port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    udp: true
-    tls: true
-    servername: 6d0d3ct.se5.h1clayd.shop
-  - name: "🇸🇬 新加坡 | SGP #1"
-    type: vless
-    server: specialforces.asia
-    port: 443
-    uuid: ced310d4-b55a-484a-a048-7d5151347c55
-    udp: true
-    tls: true
-    servername: m.zoom.us
-  - name: "🇹🇷 土耳其 | TUR #2"
-    type: vless
-    server: 164.5.225.111
-    port: 443
-    uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    udp: true
-    tls: true
-    servername: 6eceedt.tr2.safetunn.shop
-  - name: "🇺🇸_美国_|_USA_2"
+    servername: 35295cx.us8.h1clayd.click
+  - name: "🇦🇪_阿联酋_|_ARE_#1"
     type: vmess
-    server: hs.tkgcloud.cn
-    port: 55590
-    uuid: 0ce793cc-4078-4518-960a-892130488fd0
-    alterId: 0
-    cipher: auto
-    network: tcp
-  - name: "🇧🇷_巴西_|_BRA_#1"
-    type: vmess
-    server: 151.244.213.6
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇧🇷_巴西_|_BRA_#4"
-    type: vmess
-    server: 151.244.213.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇧🇷_巴西_|_BRA_#8"
-    type: vmess
-    server: 151.244.213.33
+    server: 151.244.213.51
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -547,7 +696,7 @@ proxies:
     tls: true
   - name: "🇧🇷_巴西_|_BRA_#9"
     type: vmess
-    server: 151.244.213.42
+    server: 151.244.213.33
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -556,8 +705,8 @@ proxies:
     tls: true
   - name: "🇧🇷_巴西_|_BRA_#10"
     type: vmess
-    server: 151.244.213.62
-    port: 1270
+    server: 151.244.213.42
+    port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -572,27 +721,18 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇧🇷_巴西_|_BRA_#12"
+  - name: "🇩🇪_德国_|_DEU_#4"
     type: vmess
-    server: 151.244.213.51
-    port: 11371
+    server: 64.204.147.251
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇧🇷_巴西_|_BRA_#15"
+  - name: "🇩🇪_德国_|_DEU_#5"
     type: vmess
-    server: 151.244.213.24
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇧🇷_巴西_|_BRA_#16"
-    type: vmess
-    server: 151.244.213.26
+    server: 64.204.147.53
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -608,18 +748,9 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇩🇪_德国_|_DEU_#18"
+  - name: "🇩🇪_德国_|_DEU_#8"
     type: vmess
-    server: 64.204.147.89
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    network: tcp
-    tls: true
-  - name: "🇬🇧_英国_|_GBR_#1"
-    type: vmess
-    server: 38.114.120.97
+    server: 82.153.62.44
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -644,14 +775,28 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
-  - name: "🇺🇸_美国_|_USA_#1"
+  - name: "🇳🇱 荷兰 | NLD #1"
+    type: hysteria2
+    server: 172.233.38.91
+    port: 47751
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    udp: true
+  - name: "🇺🇸_美国_|_USA_#5"
     type: vmess
-    server: hs.tkgcloud.cn
-    port: 55590
-    uuid: 0ce793cc-4078-4518-960a-892130488fd0
+    server: 38.86.135.39
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     network: tcp
+    tls: true
+  - name: "JP_speednode_0046"
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    udp: true
+    sni: hk.catxstar.com
   - name: "NL_speednode_0069"
     type: vless
     server: 217.119.143.9
@@ -660,35 +805,3 @@ proxies:
     udp: true
     tls: true
     servername: cloudflare.com
-  - name: "TH_speednode_0150"
-    type: vless
-    server: 119.59.98.52
-    port: 443
-    uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-  - name: "US_speednode_0183"
-    type: vless
-    server: 140.174.60.5
-    port: 443
-    uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-  - name: "US_speednode_0187"
-    type: vless
-    server: 108.181.14.35
-    port: 443
-    uuid: 0c537c79-8bf2-450b-a713-6cbe938df91c
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-  - name: "US_speednode_0273"
-    type: vless
-    server: prsv.space.done.s-keno.ru
-    port: 443
-    uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
-    udp: true
-    tls: true
-    servername: prsv.space.done.s-keno.ru
