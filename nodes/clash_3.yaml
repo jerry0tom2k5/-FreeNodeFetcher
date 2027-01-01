@@ -1,26 +1,4 @@
 proxies:
-  - name: "🇩🇪 德国 | DEU #11"
-    type: vless
-    server: img.lumenassets.top
-    port: 443
-    uuid: ce93f248-c943-497e-800d-670bdaf40366
-    udp: true
-    tls: true
-    servername: img.lumenassets.top
-  - name: "🇩🇪 德国 | DEU #12"
-    type: ss
-    server: 47.245.174.186
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  - name: "🇩🇪 德国 | DEU #13"
-    type: vless
-    server: 31.77.248.237
-    port: 8443
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-    udp: true
-    tls: true
-    servername: fi1.relaysurf.icu
   - name: "🇩🇪 德国 | DEU #15"
     type: ss
     server: 47.254.130.164
@@ -108,6 +86,15 @@ proxies:
     password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
     udp: true
     sni: www.biliimg.com
+  - name: "🇮🇹_意大利_|_ITA"
+    type: vmess
+    server: 202.50.253.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
   - name: "🇮🇹_意大利_|_ITA_2"
     type: vmess
     server: 202.50.253.87
@@ -163,9 +150,9 @@ proxies:
     udp: true
     tls: true
     servername: e60833x.nl7.h1clayd.click
-  - name: "🇳🇱 荷兰 | NLD #5"
+  - name: "🇳🇱 荷兰 | NLD #8"
     type: vless
-    server: 95.155.131.160
+    server: 95.155.131.133
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
@@ -328,128 +315,113 @@ proxies:
     udp: true
     tls: true
     servername: prsv.space.done.s-keno.ru
-  - name: "🇺🇸 机场推荐:dafei.de 美国 45"
+  - name: "🇺🇸 机场推荐:dafei.de 美国 44"
     type: vless
     server: 95.181.173.109
     port: 443
     uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
     udp: true
-  - name: "🇬🇧 机场推荐:dafei.de 英国 04"
+  - name: "🇺🇸 机场推荐:dafei.de 美国 63"
+    type: vless
+    server: 188.114.99.0
+    port: 443
+    uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+    udp: true
+    tls: true
+    servername: usir.vgs.net.tr
+  - name: "🇺🇸 机场推荐:dafei.de 美国 66"
+    type: vless
+    server: 47.85.133.20
+    port: 8900
+    uuid: a348cc34-1655-4cc0-8c31-6ab1992c7ed9
+    udp: true
+  - name: "🇫🇷 机场推荐:dafei.de 法国 09"
+    type: vless
+    server: drdrqex.omegagr.online
+    port: 8443
+    uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+    udp: true
+    tls: true
+    servername: drdrqex.omegagr.online
+  - name: "🇬🇧 机场推荐:dafei.de 英国 03"
     type: vless
     server: uk.soonteam.online
     port: 443
     uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
     udp: true
-  - name: "🇬🇧 机场推荐:dafei.de 英国 07"
-    type: ss
-    server: 172.99.190.111
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇬🇧 机场推荐:dafei.de 英国 08"
-    type: vless
-    server: 60ff28x.uk1.hopnode.icu
-    port: 443
-    uuid: 7a9f0a33-72d4-4aa9-9bf2-d1f7698600bd
-    udp: true
   - name: "🇨🇭 机场推荐:dafei.de 瑞士 03"
-    type: ss
-    server: 186.190.215.194
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 15"
+    type: vless
+    server: 178.83.209.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 13"
     type: vless
     server: 50.7.41.78
     port: 443
     uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
     udp: true
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 16"
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 14"
     type: ss
     server: a-3f5364904830.cuivert.ir
     port: 443
     cipher: chacha20-ietf-poly1305
     password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   - name: "🇳🇱 机场推荐:dafei.de 荷兰 19"
-    type: vless
-    server: 50.7.41.145
-    port: 443
-    uuid: 23364fdf-72c7-4304-6e55-7b72c3c03964
+    type: hysteria2
+    server: 172.239.240.66
+    port: 47751
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
     udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 06"
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 23"
     type: vless
-    server: img.lumenassets.top
+    server: 164.37.224.249
     port: 443
-    uuid: ce93f248-c943-497e-800d-670bdaf40366
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
     udp: true
-    tls: true
-    servername: img.lumenassets.top
-  - name: "🇩🇪 机场推荐:dafei.de 德国 07"
-    type: ss
-    server: 47.87.178.216
-    port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 08"
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 25"
+    type: vless
+    server: 95.155.131.133
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 04"
     type: vless
     server: grs3.camellora1.ir
     port: 80
     uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
     udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 09"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 05"
     type: vless
     server: grs2.camellora1.ir
     port: 80
     uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
     udp: true
-  - name: "🇩🇪 机场推荐:dafei.de 德国 11"
-    type: ss
-    server: 13.37.226.36
-    port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 12"
-    type: ss
-    server: 15.237.50.148
-    port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 13"
-    type: ss
-    server: 54.170.166.197
-    port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 14"
-    type: ss
-    server: 3.250.213.168
-    port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇩🇪 机场推荐:dafei.de 德国 15"
-    type: ss
-    server: 47.87.185.104
-    port: 443
-    cipher: aes-256-gcm
-    password: 2022-blake3-chacha20-poly1305
-  - name: "🇮🇱_机场推荐:dafei.de_以色列_02"
-    type: vmess
-    server: 51.84.234.174
-    port: 443
-    uuid: 0a3515f1-a578-4a45-bd0f-5c6d9762a7c3
-    alterId: 0
-    cipher: auto
-    network: ws
+  - name: "🇩🇪 机场推荐:dafei.de 德国 09"
+    type: vless
+    server: 84.21.189.167
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    udp: true
     tls: true
-    ws-opts:
-      path: /7788/secret
-      headers:
-        Host: 
-  - name: "🇨🇦 机场推荐:dafei.de 加拿大 04"
-    type: hysteria2
-    server: 66.70.179.198
-    port: 8444
-    password: capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl
+    servername: de3.relaysurf.icu
+  - name: "🇩🇪 机场推荐:dafei.de 德国 10"
+    type: vless
+    server: 178.214.109.32
+    port: 443
+    uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
+    udp: true
+  - name: "🇵🇱 机场推荐:dafei.de 波兰 03"
+    type: vless
+    server: 151.115.89.11
+    port: 6658
+    uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+    udp: true
+  - name: "🇵🇱 机场推荐:dafei.de 波兰 04"
+    type: vless
+    server: 151.115.96.26
+    port: 7252
+    uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
     udp: true
   - name: "🇮🇹_机场推荐:dafei.de_意大利_01"
     type: vmess
@@ -469,18 +441,53 @@ proxies:
     cipher: auto
     network: tcp
     tls: true
+  - name: "🇮🇹_机场推荐:dafei.de_意大利_03"
+    type: vmess
+    server: 202.50.253.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇪🇪 机场推荐:dafei.de 爱沙尼亚 01"
+    type: vless
+    server: 31.77.30.239
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    udp: true
+    tls: true
+    servername: ee1.relayhub.icu
+  - name: "🇪🇪 机场推荐:dafei.de 爱沙尼亚 02"
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    udp: true
+    tls: true
+    servername: ee3.relayhub.icu
+  - name: "🇪🇪 机场推荐:dafei.de 爱沙尼亚 03"
+    type: vless
+    server: 31.77.30.236
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    udp: true
+    tls: true
+    servername: ee3.relayhub.icu
   - name: "🇫🇮 机场推荐:dafei.de 芬兰 01"
     type: vless
-    server: fi-outgress.cdn.msemse.ru
-    port: 443
-    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    server: r9.pythonmakemigreat.wiki
+    port: 8443
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
     udp: true
   - name: "🇫🇮 机场推荐:dafei.de 芬兰 02"
     type: vless
-    server: 144.31.150.19
-    port: 443
-    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    server: 31.77.248.237
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
     udp: true
+    tls: true
+    servername: fi1.relaysurf.icu
   - name: "美国|@ripaojiedian"
     type: vless
     server: 172.235.51.71
@@ -547,26 +554,6 @@ proxies:
     port: 443
     uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
     udp: true
-  - name: "德国2|@ripaojiedian"
-    type: vless
-    server: 2a01:4f8:1c1b:1635::1
-    port: 2080
-    uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
-    udp: true
-  - name: "香港|@ripaojiedian"
-    type: vless
-    server: 191.223.39.187
-    port: 443
-    uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
-    udp: true
-  - name: "香港2|@ripaojiedian"
-    type: vless
-    server: 104.17.182.135
-    port: 443
-    uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
-    udp: true
-    tls: true
-    servername: firefly04.pages.dev
   - name: "韩国2|@ripaojiedian"
     type: vless
     server: 124.57.36.207
@@ -575,27 +562,6 @@ proxies:
     udp: true
     tls: true
     servername: firefly-free-nodes.pages.dev
-  - name: "韩国|@ripaojiedian"
-    type: vless
-    server: 152.67.211.114
-    port: 58337
-    uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
-    udp: true
-    tls: true
-    servername: firefly-free-nodes-91k.pages.dev
-  - name: "台湾|@ripaojiedian"
-    type: vless
-    server: 104.192.82.52
-    port: 443
-    uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
-    udp: true
-  - name: "台湾2|@ripaojiedian"
-    type: trojan
-    server: zephyr-tw1.bpca2026.top
-    port: 443
-    password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-    udp: true
-    sni: zephyr-tw1.bpca2026.top
   - name: "美国4|@ripaojiedian"
     type: vmess
     server: guanwang.awsno.com
@@ -610,25 +576,21 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-  - name: "新加坡|@ripaojiedian"
-    type: vless
-    server: 107.149.188.208
+  - name: "德国2|@ripaojiedian"
+    type: ss
+    server: 34.247.66.20
     port: 443
-    uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
-    udp: true
-  - name: "美国5|@ripaojiedian"
+    cipher: 2022-blake3-chacha20-poly1305
+    password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
+  - name: "香港|@ripaojiedian"
     type: vless
-    server: 47.77.185.194
+    server: 191.223.39.205
     port: 443
-    uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+    uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
     udp: true
-    tls: true
-    servername: firefly-free-nodes-91k.pages.dev
   - name: "日本6|@ripaojiedian"
     type: vless
-    server: 152.69.201.51
-    port: 15039
-    uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+    server: 172.81.96.16
+    port: 443
+    uuid: 6130c65b-4c30-4837-986e-bcbafed14344
     udp: true
-    tls: true
-    servername: firefly-free-nodes.pages.dev
