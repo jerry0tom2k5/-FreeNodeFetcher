@@ -1,27 +1,223 @@
 proxies:
-  - name: "韩国|@ripaojiedian"
+  - name: "美国+V2CROSS.COM"
     type: vless
-    server: 107.149.126.51
+    server: cst2423asjhdwgajas.0816bet.top
     port: 443
-    uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
+    uuid: 0656dfce-6bdc-4dec-8c0b-c4a1291678e6
     udp: true
-  - name: "台湾|@ripaojiedian"
+  - name: "美国+V2CROSS.COM"
+    type: ss
+    server: 172.99.189.26
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "德国+V2CROSS.COM"
     type: vless
-    server: 104.192.82.14
+    server: 194.242.46.101
     port: 443
-    uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
     udp: true
-  - name: "美国5|@ripaojiedian"
+  - name: "美国+V2CROSS.COM"
+    type: vless
+    server: 135.126.114.57
+    port: 10443
+    uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+    udp: true
+  - name: "英国+V2CROSS.COM"
+    type: vless
+    server: 2.27.197.1
+    port: 443
+    uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+    udp: true
+  - name: "北美地区+V2CROSS.COM"
+    type: ss
+    server: 169.197.141.136
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "巴西+V2CROSS.COM"
+    type: vless
+    server: 179.254.174.154
+    port: 9471
+    uuid: e619af60-043e-4636-878e-0add35e36791
+    udp: true
+  - name: "西班牙+V2CROSS.COM"
+    type: vless
+    server: 62.83.199.138
+    port: 443
+    uuid: 8add9237-2e97-4c64-9939-7603350940e5
+    udp: true
+  - name: "美国+阿里云"
+    type: ss
+    server: 47.245.170.82
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  - name: "法国+AMEN网络"
+    type: vless
+    server: 85.10.147.85
+    port: 443
+    uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f
+    udp: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 03"
+    type: vless
+    server: 151.101.193.242
+    port: 443
+    uuid: 98483328-76cf-4c1e-bd36-3a57d88727a9
+    udp: true
+    tls: true
+    servername: barbered-mattocks.video-streams.org
+  - name: "🇺🇸 机场推荐:dafei.de 美国 05"
+    type: vless
+    server: 2.27.197.1
+    port: 443
+    uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+    udp: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 06"
+    type: hysteria2
+    server: 198.44.19.125
+    port: 8444
+    password: 9180a5d0c6d210deafd3
+    udp: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 11"
+    type: ss
+    server: 169.197.141.221
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "🇺🇸_机场推荐:dafei.de_美国_15"
     type: vmess
-    server: 172.67.190.164
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    server: 172.245.106.236
+    port: 52080
+    uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
     alterId: 0
     cipher: auto
-    network: ws
+    network: tcp
+    servername: down-cdn.dingtalk.com
+  - name: "🇺🇸 机场推荐:dafei.de 美国 16"
+    type: vless
+    server: 178.214.127.50
+    port: 443
+    uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+    udp: true
+  - name: "🇺🇸 机场推荐:dafei.de 美国 17"
+    type: vless
+    server: fin.linkroute.ru
+    port: 443
+    uuid: 755fc463-e20f-40ee-88c6-2783f85da778
+    udp: true
+  - name: "🇳🇱_机场推荐:dafei.de_荷兰_02"
+    type: vmess
+    server: 82.23.165.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
     tls: true
-    servername: guanwang.awsno.com
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 03"
+    type: vless
+    server: gcgliii.figlimigli.ink
+    port: 8443
+    uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
+    udp: true
+    tls: true
+    servername: gcgliii.figlimigli.ink
+  - name: "🇩🇪 机场推荐:dafei.de 德国 03"
+    type: vless
+    server: sub2.veylr.org
+    port: 8443
+    uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
+    udp: true
+    tls: true
+    servername: sub2.veylr.org
+  - name: "🇩🇪 机场推荐:dafei.de 德国 04"
+    type: vless
+    server: grs2.camellora1.ir
+    port: 80
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 05"
+    type: vless
+    server: 178.20.209.45
+    port: 2053
+    uuid: 781d4ed2-43fa-4d15-8215-97a92b25e7c2
+    udp: true
+  - name: "🇩🇪 机场推荐:dafei.de 德国 06"
+    type: vless
+    server: 48.102.236.10
+    port: 2083
+    uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+    udp: true
+    tls: true
+    servername: speedtestmark.com
+  - name: "🇩🇪 机场推荐:dafei.de 德国 07"
+    type: vless
+    server: static5.cnavippanel.com
+    port: 6655
+    uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+    udp: true
+  - name: "🇧🇬_机场推荐:dafei.de_保加利亚_01"
+    type: vmess
+    server: 82.22.99.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇷🇴 机场推荐:dafei.de 罗马尼亚 01"
+    type: vless
+    server: 82.148.239.211
+    port: 443
+    uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+    udp: true
+    tls: true
+    servername: de10-ru.node.aleque-cdn.net
+  - name: "🇵🇱 机场推荐:dafei.de 波兰 01"
+    type: vless
+    server: 82.22.41.57
+    port: 443
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    udp: true
+  - name: "🇵🇱 机场推荐:dafei.de 波兰 02"
+    type: vless
+    server: 82.41.162.99
+    port: 443
+    uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+    udp: true
+  - name: "🇷🇺 机场推荐:dafei.de 俄罗斯 01"
+    type: vless
+    server: 193.111.204.15
+    port: 8444
+    uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+    udp: true
+    tls: true
+    servername: ru-370-ebky.tunel-to-russia.site
+  - name: "🇫🇮 机场推荐:dafei.de 芬兰 01"
+    type: vless
+    server: 49.13.185.107
+    port: 6070
+    uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
+    udp: true
+  - name: "🇫🇮 机场推荐:dafei.de 芬兰 02"
+    type: vless
+    server: 5da348t.fi21.h1clayd.shop
+    port: 443
+    uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+    udp: true
+  - name: "🇦🇹_机场推荐:dafei.de_奥地利_01"
+    type: vmess
+    server: 82.110.60.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    network: tcp
+    tls: true
+  - name: "🇸🇪 机场推荐:dafei.de 瑞典 01"
+    type: vless
+    server: 212.2.36.103
+    port: 443
+    uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+    udp: true
